@@ -227,6 +227,27 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42965791/"
   },
   {
+    "pmid": "43107008",
+    "title": "A long-acting naltrexone microsphere, IVL4002, ameliorates experimental autoimmune encephalomyelitis by attenuating TLR4-associated neuroinflammation and blood-brain barrier dysfunction.",
+    "date": "2027",
+    "journal": "Theranostics",
+    "authors": [
+      "Kwon TW",
+      "Youm S",
+      "Jo HS",
+      "Ha Y",
+      "Park DY",
+      "Lee S",
+      "Lee Y",
+      "Cha J",
+      "Kim J",
+      "Cho IH"
+    ],
+    "abstract": "Multiple sclerosis (MS) involves immune-mediated demyelination and neurodegeneration, together with impairment of blood-brain barrier (BBB) function. Current disease-modifying therapies effectively reduce relapses but provide limited control over persistent CNS innate immune activation and neurovascular injury. We therefore investigated the therapeutic activity and underlying mechanisms of IVL4002, a DrugFluidics®-manufactured, sustained-release microsphere formulation of naltrexone, in experimental autoimmune encephalomyelitis (EAE). EAE mice received a single subcutaneous administration of IVL4002 at 3 days after immunization. Clinical severity, motor function, spinal cord demyelination, inflammatory cell infiltration, and glial activation were assessed. Peripheral immune responses were evaluated by analyzing lymphoid organ hypertrophy and CD4⁺ T-cell subsets. Mechanistic analyses examined activation of the TLR4/MyD88/NF-κB/MAPKs signaling pathway in the spinal cord. Complementary IVL4002 significantly ameliorated clinical severity, motor dysfunction, and lumbar spinal cord demyelination in EAE mice. Maximal efficacy was observed at an intermediate dose (1 mg/head), which maintained plasma naltrexone concentrations within an optimal exposure range, whereas higher doses conferred no additional benefit. Within this therapeutic window, IVL4002 reduced inflammatory cell infiltration, microglial and astrocytic activation, and pro-inflammatory mediator expression in the spinal cord. It also suppressed lymphoid organ hypertrophy, limited pathogenic CD4⁺ Th1 and Th17 cell expansion, and reduced their CNS infiltration without broad immunosuppression. Mechanistically, IVL4002 inhibited activation of the TLR4/MyD88/NF-κB/MAPKs signaling cascade. Maintaining naltrexone exposure within an effective systemic exposure range was associated with coordinated suppression of peripheral pathogenic T-cell responses, CNS innate immune activation, and BBB dysfunction, supporting IVL4002 as a promising long-acting drug-repurposing strategy for MS.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107008/"
+  },
+  {
     "pmid": "43104523",
     "title": "Effectiveness of a social cognitive theory-based oral health education programme among people with multiple sclerosis: study protocol for a three-arm randomised controlled trial.",
     "date": "2026 Sep 7",
@@ -617,6 +638,45 @@
     "abstract": "[This corrects the article DOI: 10.1177/20552173261471723.].",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43054516/"
+  },
+  {
+    "pmid": "43106995",
+    "title": "Cognitive worsening over time independent of relapse and MRI activity.",
+    "date": "2026 Oct-Dec",
+    "journal": "Multiple sclerosis journal - experimental, translational and clinical",
+    "authors": [
+      "Morrow SA",
+      "Rosehart H",
+      "Hancock LM",
+      "Everest M"
+    ],
+    "abstract": "Progression independent of relapse and/or MRI activity (PIRA/PIRMA) is now understood to drive progression in persons with MS (PwMS). Worsening of cognition over time, cognitive PIRA or PIRMA, is understudied. Examine change in cognition over 2 years in PwMS without relapse and/or MRI activity. This study was a retrospective analysis of a prospective cohort assessing subjects at baseline and 2 years later; Symbol Digit Modalities Test (SDMT) and MRI were performed at both visits. PwMS aged ≥ 18 years were recruited consecutively, from November 2020 to August 2022. We identified subjects who did not experienced a relapse and/or new lesions on MRI yet demonstrated worsened on SDMT over time (cognitive PIRA and/or PIRMA). One hundred subjects completed the baseline visit, 95 subjects completed year 2. Four subjects had relapses. 29 (31.9%) had any decrease on SDMT: 17 (18.7%) decrease of ≥ four points; 6 (6.6%) a decrease of ≥ eight points. An additional 11 subjects had new lesions on MRI. In this remaining cohort, 25 (31.3%) had a decrease on SDMT: 14 (17.5%) ≥ four points; 4 (5.0%) ≥ eight points. Cognitive PIRA/PIRMA is common in PwMS. More studies are needed to better understand this phenomenon.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106995/"
+  },
+  {
+    "pmid": "43106972",
+    "title": "Clinical and radiological features of fifteen patients presenting with concentric lesions like Baló's concentric sclerosis.",
+    "date": "2026 Oct-Dec",
+    "journal": "Multiple sclerosis journal - experimental, translational and clinical",
+    "authors": [
+      "Iwao K",
+      "Masaki K",
+      "Shinoda K",
+      "Watanabe M",
+      "Kira YI",
+      "Tanaka E",
+      "Takeuchi H",
+      "Matsuyoshi A",
+      "Inamori Y",
+      "Kikuchi K",
+      "Yamashita K",
+      "Togao O",
+      "Isobe N"
+    ],
+    "abstract": "Baló's concentric sclerosis (BCS) is a rare demyelinating disorder defined by alternating rings of demyelinated and preserved myelin. We retrospectively reviewed the medical records of 15 Japanese patients with BCS lesions seen at our institution over a 15-year period. The median age at onset was 29 years, with a female predominance (67%). All patients fulfilled the 2024 McDonald criteria for multiple sclerosis (MS), and 83% exhibited cerebrospinal fluid oligoclonal bands (OCBs). In patients who underwent susceptibility-weighted imaging, peripheral hypointensity was frequently observed, whereas classic lamellar architecture was not clearly visualized. Over long-term follow-up, new BCS lesions were detected during treatment with interferon beta, dimethyl fumarate, fingolimod, or siponimod, whereas no new BCS lesions were observed during natalizumab or ofatumumab exposure, except shortly after switching to natalizumab. These findings support the concept that BCS constitutes a clinical variant within the MS spectrum. Some patients appeared to benefit from natalizumab or ofatumumab, although the optimal DMT remains uncertain. The frequent presence of OCBs and MS-like radiological features may indicate overlap with classical MS. BCS may thus represent a common and distinct immune-mediated demyelinating phenotype at the interface between classical MS and atypical demyelination.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106972/"
   },
   {
     "pmid": "42942479",
@@ -3429,6 +3489,32 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43007891/"
   },
   {
+    "pmid": "43106071",
+    "title": "Plasma 24-Hydroxycholesterol Is Associated With White Matter Water Content, Myelin Water Fraction, and T(1) Relaxation in Multiple Sclerosis Subtypes.",
+    "date": "2026 Nov-Dec",
+    "journal": "Journal of neuroimaging : official journal of the American Society of Neuroimaging",
+    "authors": [
+      "Marini N",
+      "Becquart P",
+      "Dyer RA",
+      "Traboulsee A",
+      "Carruthers RL",
+      "Kolind SH",
+      "Schabas AJ",
+      "Sayao AL",
+      "Devonshire V",
+      "Tam R",
+      "Moore GRW",
+      "Li DKB",
+      "Quandt JA",
+      "Vavasour IM",
+      "Laule C"
+    ],
+    "abstract": "Multiple sclerosis (MS) is routinely monitored using conventional MRI. Quantitative MRI methods offer improved sensitivity and specificity for characterizing abnormalities in both lesions and normal-appearing white matter (NAWM). Plasma biomarkers that reflect quantitative MRI metrics may provide novel insight into the use and interpretation of quantitative MRI in MS. This exploratory study investigated whether blood 24-hydroxycholesterol (24S-HC), a marker of neuronal metabolism, was associated with quantitative brain MRI metrics across MS subtypes. A total of 103 MS participants (clinically isolated syndrome [CIS], n = 20; relapsing-remitting [RRMS], n = 33; secondary progressive [SPMS], n = 30; primary progressive [PPMS], n = 20) underwent 3T MRI and same-day venous blood sampling. Associations between 24S-HC and brain MRI metrics (water content [WC], myelin water fraction [MWF], T In CIS, higher 24S-HC was associated with higher lesion WC (R Plasma 24S-HC showed exploratory, subtype-specific associations with quantitative MRI metrics, most evident in nonprogressive MS (CIS, RRMS). These initial findings require validation in larger, longitudinal studies before 24S-HC can be considered for disease monitoring.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106071/"
+  },
+  {
     "pmid": "43002380",
     "title": "Comorbidity Burden and Social Determinants of Health Among U.S. Hospitalizations for Multiple Sclerosis: A National Inpatient Sample Analysis.",
     "date": "2026 Nov 9",
@@ -4594,6 +4680,37 @@
     "abstract": "Trigeminal neuralgia associated with multiple sclerosis (TN-MS) represents a challenging pain disorder that is frequently refractory to pharmacological treatment. Gamma Knife stereotactic radiosurgery (GKRS) has emerged as a minimally invasive therapeutic option; however, evidence from Latin American centers remains scarce. To our knowledge, this study reports the first dedicated Latin American case series specifically evaluating TN-MS. This retrospective single-center case series included 12 consecutive patients with TN-MS treated with GKRS between 2017 and 2025. Pain and sensory outcomes were assessed using the Barrow Neurological Institute (BNI) scales. Primary outcomes were pain relief, assessed using the best BNI pain score during follow-up (FU) and the BNI pain score at last FU; facial sensory outcomes, assessed using the patient-reported BNI Facial Numbness Score and hypoesthesia detected on neurological examination. Secondary outcomes included time to best pain response, duration at best pain BNI, and the need for repeat GKRS. Twelve patients were included (66.7% female), with a mean age at last FU of 53.8 ± 11.2 years. All patients presented with severe baseline pain (BNI V). During FU, 91.7% of cases achieved satisfactory pain relief (BNI I-IIIA) at the time of best response, whereas 41.7% maintained satisfactory pain relief at last FU. The mean time to best pain response was 4.7 ± 3.6 months (n: 9), and the median duration at best pain BNI was 15.5 months (IQR: 7.25-33.50). Among patients who achieved satisfactory pain relief during FU, 54.5% had unsatisfactory pain control at their final assessment. Mild patient-reported facial numbness (BNI II) was recorded in 3 patients (25%), while hypoesthesia on neurological examination was identified in 4 patients (33.3%). No patient reported bothersome facial numbness. Repeat GKRS was required in 33.3% of patients, and one patient received a third contralateral procedure. GKRS showed satisfactory pain relief in most patients with TN-MS at some point during FU. However, fewer than half maintained satisfactory pain control at their final assessment, highlighting the limitations in treatment durability. GKRS remains a minimally invasive and repeatable treatment option for refractory cases, although larger prospective studies with standardized long-term FU are needed to better establish its efficacy and durability.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43104140/"
+  },
+  {
+    "pmid": "43106623",
+    "title": "Neuroborreliosis in B cell depleted multiple sclerosis patients-a case series and systematic literature review.",
+    "date": "2026 Nov 28",
+    "journal": "Journal of neurology",
+    "authors": [
+      "Winkel JS",
+      "Andersen NS",
+      "Bramow S",
+      "Jensen HB",
+      "Jensen AV",
+      "Kjærup DNH",
+      "Langkilde A",
+      "Lund EL",
+      "Mens H",
+      "Maersk-Moller C",
+      "Nilsson C",
+      "Poulsen MB",
+      "Prakash S",
+      "Rasmussen PV",
+      "Roug L",
+      "Sellebjerg F",
+      "Stilund M",
+      "Storr L",
+      "Lebech AM",
+      "Christensen JR"
+    ],
+    "abstract": "To describe the clinical presentation, diagnostic approach, and treatment outcomes of Lyme neuroborreliosis (LNB) in patients with multiple sclerosis (MS) receiving B cell-depleting therapies (BCDT), through a retrospective case series and a systematic literature review. Retrospective multicenter case series and systematic review. Eight MS patients receiving BCDT with LNB in Denmark between 2020 and 2024. A systematic search of EMBASE, Google Scholar, and PubMed, identifying one systematic review and 15 case reports describing 16 BCDT treated patients with various diseases. Eight patients were diagnosed with LNB in the case series. They all presented atypically, with clinical and/or laboratory signs of systemic inflammation. Some patients had symptoms mimicking MS disease activity, resulting in a median diagnostic delay of 73 days. Diagnosis was confirmed by pleocytosis in cerebrospinal fluid (CSF) and detection of Borrelia burgdorferi (Bb) sensu lato DNA in CSF by real time polymerase chain reaction (PCR) (5/5 tested cases), and positive Bb intrathecal antibody index (3/8 tested cases). CXCL13 was highly elevated (3/3 tested cases). Antibiotic treatment led to clinical improvement in all cases. Residual symptoms remained in 5/8 cases. Similar patterns were observed in the 16 patients from the systematic review. In MS patients receiving BCDT, LNB may present atypically and mimic MS disease activity. Despite frequently negative Bb antibody testing, CSF pleocytosis, Bb specific PCR and CSF-CXCL13 showed high diagnostic utility in the tested patients. LNB and early lumbar puncture should be considered in BCDT-treated MS patients with new neurological symptoms.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106623/"
   },
   {
     "pmid": "43099265",
@@ -9368,6 +9485,22 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43008258/"
   },
   {
+    "pmid": "43105776",
+    "title": "Exposome-guided precision neurorehabilitation: A scoping review of biology, circuits, exposure, and recovery.",
+    "date": "2026 Dec 22",
+    "journal": "iScience",
+    "authors": [
+      "Calabrò RS",
+      "Calderone A",
+      "Rossato E",
+      "Molteni F",
+      "Quartarone A"
+    ],
+    "abstract": "Neurorehabilitation is an exposure-rich intervention in which treatment dose, behavioral practice, neuromodulation, and environmental conditions act on biologically heterogeneous patients. We conducted a scoping review of same-study evidence linking genetic, epigenetic, or molecular factors with rehabilitation, lifestyle, or exposome-related exposures and recovery outcomes. Searches identified 21 eligible studies, predominantly in stroke, with smaller multiple sclerosis and traumatic brain injury clusters. Candidate-gene analyses, especially brain-derived neurotrophic factor (BDNF) Val66Met, dominated a heterogeneous literature with domain-specific, mixed, or null findings. Current evidence does not support routine genotype-based treatment selection. We propose a four-level research architecture linking biological state, measurable exposures, circuit engagement, and recovery phenotypes. This framework is not a validated clinical decision tool. Its nearer-term purpose is to guide exposure measurement and mechanistic trial design, with prospective interaction testing and external validation required before clinical use.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105776/"
+  },
+  {
     "pmid": "42918252",
     "title": "Physical and psychological burden in RRMS: depression and fatigue beyond disease duration.",
     "date": "2026 Dec",
@@ -11934,5 +12067,21 @@
     "abstract": "To identify physical activity-related health competence (PAHCO) elements associated with physical activity (PA) volume and health in persons with multiple sclerosis (pwMS), and to examine whether these elements can be modified through a competence-oriented PA intervention. Secondary analyses combined data from a cross-sectional survey and a randomized controlled waitlist trial. Structural equation modeling identified PAHCO elements associated with PA volume and health among 475 pwMS. Intervention effects on these elements were examined using repeated-measures multivariate analysis of variance. PwMS who were clinically stable and met digital participation requirements were randomized ( \"Manageability of endurance demands\", \"body awareness\", \"affect regulation\", and \"PA-specific self-control\" showed the strongest associations with PA volume and health. Compared with the CG, the intervention improved \"manageability of endurance demands\" and \"PA-specific self-control\" (analytical sample: IG = 24; CG = 26) in the IG, while \"affect regulation\" showed a non-significant trend favoring the IG. A competence-oriented PA intervention improved two of four PAHCO elements relevant to PA volume and health in pwMS. These findings support targeting specific PAHCO elements as potential active ingredients of PA promotion interventions in pwMS. https://clinicaltrials.gov/, identifier NCT04367389.",
     "category": "Другие исследования",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43100874/"
+  },
+  {
+    "pmid": "43105371",
+    "title": "HIF-1α expression in choroid plexus epithelial cells may be associated with structural enlargement in progressive multiple sclerosis: an exploratory study.",
+    "date": "2026",
+    "journal": "Frontiers in immunology",
+    "authors": [
+      "Chen X",
+      "Luo Q",
+      "Zhang X",
+      "Li Y",
+      "Zheng Q"
+    ],
+    "abstract": "Previous studies have reported activation of the hypoxia-inducible factor-1α (HIF-1α) pathway in the choroid plexus (ChP) of progressive multiple sclerosis (PMS) patients at the transcriptomic level. However, HIF-1α protein expression in ChP tissue has not been directly demonstrated, and its relationship with ChP structural changes remains unclear. Therefore, this study aimed to examine HIF-1α protein expression in ChP epithelial cells in an experimental autoimmune encephalomyelitis (EAE) model and ChP morphological changes in patients with PMS. Publicly available raw RNA-Seq data from post-mortem ChP tissue of patients with PMS (n=6) and normal controls (NC, n=6) (GEO: GSE137619) were reanalyzed using pyDESeq2 to identify significantly upregulated genes with focus on hypoxia-related pathways. Immunofluorescence co-staining of HIF-1α and AQP1 was performed in EAE mice (n=4) and NC (n=4) to examine HIF-1α protein immunoreactivity and its localization in ChP epithelial cells. Epithelial cell height and stromal thickness were quantified on matched HE-stained sections, and Iba1/CD68 immunofluorescence was performed to assess positive cell accumulation. Additionally, ChP volume was assessed by MRI in a separate cohort of patients with PMS (n=9) and healthy controls (HC, n=30) to examine ChP structural alteration in human PMS. Transcriptomic reanalysis identified 15 genes significantly upregulated in the ChP of patients with PMS (p<0.05), with hypoxia-pathway genes prominently represented, including ADM, SERPINE1, STC2, SNHG15, and HIF1A-AS3. In EAE mice, HIF-1α immunoreactivity was significantly increased in the nuclei of AQP1-positive ChP epithelial cells compared to NC (p=0.029, Mann-Whitney U test). Annotated ChP area was also significantly larger in EAE mice, and was strongly correlated with HIF-1α expression across all three quantitative metrics (Spearman ρ=0.838-0.886, all p<0.01). Epithelial height and stromal thickness were both increased, accompanied by increased Iba1- and CD68-positive cell accumulation. Independently, normalized ChP volume was significantly increased in patients with PMS compared to HC (p=0.003, adjusted for age and sex), consistent with prior reports of ChP enlargement in MS. This pilot study provides complementary preliminary evidence of increased HIF-1α immunoreactivity in ChP epithelial cells under chronic neuroinflammatory conditions, accompanied by epithelial and stromal structural alterations and increased Iba1- and CD68-positive cell accumulation.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105371/"
   }
 ]
