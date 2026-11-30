@@ -1,5 +1,135 @@
 [
   {
+    "nct_id": "NCT07932262",
+    "title": "An Open-label Phase I/II Safety and Feasibility Basket Study of UKT-CART19.1",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2027-01",
+    "last_update": "2026-11-30",
+    "interventions": [
+      "CAR-T cells targeting CD19"
+    ],
+    "summary": "An open-label phase I/II, single-center, interventional single-arm basket trial of UKT-CART19.1 in patients with relapsed/refractory autoimmune diseases",
+    "url": "https://clinicaltrials.gov/study/NCT07932262"
+  },
+  {
+    "nct_id": "NCT06433752",
+    "title": "A Study Evaluating the Real World Experience of Participants Treated With BRIUMVI® (Ublituximab-xiiy) for Relapsing Multiple Sclerosis (RMS)",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2024-07-22",
+    "last_update": "2026-11-30",
+    "interventions": [
+      "No Intervention"
+    ],
+    "summary": "The purpose of this study is to evaluate safety, effiectiveness, and to gain insight into the treatment experience of participants prescribed BRIUMVI® (ublituximab-xiiy) in the real-world setting",
+    "url": "https://clinicaltrials.gov/study/NCT06433752"
+  },
+  {
+    "nct_id": "NCT06675955",
+    "title": "An Extension Study to Assess Impact of Multiple Sclerosis (MS) on Physical Function and Provide Continued Ocrelizumab Treatment",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2024-12-13",
+    "last_update": "2026-11-30",
+    "interventions": [
+      "Ocrelizumab"
+    ],
+    "summary": "The study will evaluate the physical impact of MS from participant's perspective, provide continued access to ocrelizumab and assess the safety and tolerability of ocrelizumab.\n\nFrom Protocol Version 6 onwards, treatment within this study will be limited to the currently approved doses of ocrelizumab, 600 milligrams (mg), intravenous (IV) infusion or 920 mg, subcutaneous (SC) injection.",
+    "url": "https://clinicaltrials.gov/study/NCT06675955"
+  },
+  {
+    "nct_id": "NCT06680037",
+    "title": "A Study to Assess the Safety and Clinical Activity of Azer-cel in Participants With B-cell Mediated Autoimmune Disorders",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE1"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-05-06",
+    "last_update": "2026-11-30",
+    "interventions": [
+      "Azercabtagene zapreleucel (azer-cel)"
+    ],
+    "summary": "The main objective of the study is to determine the recommended phase 2 dose (RP2D) of Azercabtagene zapreleucel (azer-cel).",
+    "url": "https://clinicaltrials.gov/study/NCT06680037"
+  },
+  {
+    "nct_id": "NCT07325292",
+    "title": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-01-14",
+    "last_update": "2026-11-30",
+    "interventions": [
+      "Frexalimab",
+      "Frexalimab",
+      "MRI contrast-enhancing preparations"
+    ],
+    "summary": "This is a randomized, open-label, parallel, Phase 3 study with 2-arms for treatment.\n\nThe purpose of this study is to evaluate SC administration of frexalimab every 4 weeks (q4w) compared to IV administration of frexalimab q4w in male and female participants with RMS and nrSPMS (aged 18 to 60 years at the time of enrollment). People diagnosed with MS are eligible for enrollment as long as they meet all the inclusion criteria and none of the exclusion criteria.\n\nStudy details include:\n\nThe study intervention duration will be 48 weeks (12 months) for Parts A and B combined. Optional Part C will last until the initiation of a long term safety study for Frexalimab.The follow up duration after the end of study intervention (in case of discontinuation) will be 6 months.\n\nThe number of scheduled visits (Parts A and B) will be 17 for participants receiving frexalimab SC or IV, with an on-site visit frequency of every month between Week 4 and Week 24 in Part A, then every 1 to 3 months in Part B, then every 6 months in Part C. Participants discontinuing treatment before the End of Study will have an additional 3 follow-up visits.",
+    "url": "https://clinicaltrials.gov/study/NCT07325292"
+  },
+  {
+    "nct_id": "NCT05809986",
+    "title": "Ofatumumab in Portuguese Multiple Sclerosis Patients - an Observational Study",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2023-11-27",
+    "last_update": "2026-11-30",
+    "interventions": [
+      "Ofatumumab"
+    ],
+    "summary": "This non-interventional study will compare the effect of Ofatumumab treatment between patients that began Ofatumumab within the 3 years after Multiple Sclerosis diagnosis and patients that began Ofatumumab with more than 3 years of Multiple Sclerosis diagnosis in a real-world setting in Portugal.",
+    "url": "https://clinicaltrials.gov/study/NCT05809986"
+  },
+  {
+    "nct_id": "NCT07225868",
+    "title": "Prepare the Mind: Can Coaching in Goal-directed Behaviour Increase the Success of Cognitive Rehabilitation in People With MS?",
+    "status": "RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-12-11",
+    "last_update": "2026-11-30",
+    "interventions": [
+      "Conscientiousness Coaching Before Cognitive Rehabilitation",
+      "Sham Intervention Before Cognitive Rehabilitation"
+    ],
+    "summary": "People with Multiple Sclerosis (MS) often experience cognitive difficulties such as memory problems, concentration issues, and reduced processing speed. These symptoms can have a negative impact on daily functioning and overall quality of life. Previous research on cognitive rehabilitation has shown that regular training focused on memory and concentration can have positive effects on cognitive functioning, including processing speed, memory, and executive functions that support daily activities. Moreover, fMRI studies (brain scans that measure brain activity) have revealed changes in brain activation following cognitive rehabilitation.\n\nRecently, the idea has emerged that a more personalized approach could improve treatment outcomes. Specifically, researchers have identified a link between personality traits and cognitive functioning. Since every individual is different, current cognitive rehabilitation programs often fail to take these personal differences into account.\n\nIn this project, the investigators aim to enhance the effectiveness of cognitive rehabilitation by focusing more closely on individual characteristics through an app-based training program. Participants will complete a 12-week app training prior to a 6-week cognitive rehabilitation program. The first app focuses on mindset training, supported by a coach. Afterwards, all participants will use a second app designed to train processing speed and memory. In addition to cognitive functioning, the investigators will also examine psychological, (neuro)biological, and social changes using questionnaires and fMRI. This research may provide valuable insights into how cognitive functioning and quality of life in people with MS can be improved.\n\nThis study is funded by the National MS Fund and is a collaboration between several institutions: the Department of Health, Medical and Neuropsychology at Leiden University (The Netherlands), the University at Buffalo (USA), and Reha Rheinfelden (Switzerland).",
+    "url": "https://clinicaltrials.gov/study/NCT07225868"
+  },
+  {
+    "nct_id": "NCT06196866",
+    "title": "Effectiveness of Exergaming in Adittion to Conventional Treatment for Physical Therapy in People With Multiple Sclerosis",
+    "status": "COMPLETED",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2023-09-01",
+    "last_update": "2026-11-30",
+    "interventions": [
+      "Conventional Therapy",
+      "Nintendo Ring Fit Adventure + Conventional Therapy",
+      "Nintendo Wii Fit + Conventional Therapy"
+    ],
+    "summary": "The present study aims to evaluate the effectiveness of two different exergaming systems in addition to conventional treatment on physical functional capacity, balance, muscle strength, spasticity in lower limbs and quality of life compared to an isolated conventional intervention in patients with multiple sclerosis. The secondary aim will be to compare the differences between both exergaming groups.",
+    "url": "https://clinicaltrials.gov/study/NCT06196866"
+  },
+  {
     "nct_id": "NCT04130997",
     "title": "An Extension Study of Ublituximab in Participants With Relapsing Multiple Sclerosis",
     "status": "ACTIVE_NOT_RECRUITING",
@@ -75,6 +205,22 @@
     ],
     "summary": "Multiple sclerosis (MS) has been classically regarded as a chronic inflammatory autoimmune demyelinating disease of the central nervous system, along with a considerable pathological heterogeneity. Neuromyelitis optica (NMO) is a severe inflammatory, demyelinating disease, and its clinical characteristics include recurrent optic neuritis and longitudinally extensive transverse myelitis.\n\nCurrent therapies provide only modest control of progressive Multiple Sclerosis and Neuromyelitis Optica.Stem cell therapy might open a light horizon in approaching to an efficient treatment in progressive MS and NMO. In this study, the safety and efficacy of Human Umbilical Cord Mesenchymal Stem Cells transplantation will be evaluated in patients with progressive MS and NMO.",
     "url": "https://clinicaltrials.gov/study/NCT01364246"
+  },
+  {
+    "nct_id": "NCT05849467",
+    "title": "Central Nervous System Uptake of Anti-CD8+ T Cell Minibodies in Multiple Sclerosis and Progressive Multifocal Leukoencephalopathy",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE1"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2023-10-19",
+    "last_update": "2026-11-27",
+    "interventions": [
+      "89 Zr-Df-crefmirlimab"
+    ],
+    "summary": "Background:\n\nMultiple sclerosis (MS) and progressive multifocal leukoencephalopathy (PML) are disorders that affect the central nervous system (CNS). The CNS includes the brain, spinal cord, and optic nerves. Both diseases can cause muscle weakness and impair vision, speech, and coordination. Researchers are working to better understand how MS and PML affect the CNS.\n\nObjective: To test whether an experimental radioactive tracer (minibody) can help positron emission tomography (PET) scans detect certain immune cells in the CNS of people with MS and PML.\n\nEligibility:\n\nPeople aged 18 years and older with MS, other neuroinflammatory diseases with BBB leakage, or PML.\n\nDesign:\n\nParticipants will come to the clinic for at least 3 visits over 4 to 6 weeks.\n\nParticipants will undergo testing. They will have a physical and neurological exam. They will have blood tests and tests of their heart function. They will have a magnetic resonance imaging (MRI) scan of the brain. They may have a spinal tap: Their lower back will be numbed, and a needle will be inserted between the bones of the spine to withdraw fluid from around the spinal cord.\n\nMinibody is given through a tube with a needle placed in a vein in the arm. This takes 5 to 10 minutes. Participants will have heart function tests before and after receiving the minibody.\n\nParticipants may have a PET scan on the day of the Minibody and will return the next day for another PET scan. They will lie on a table that moves through a doughnut-shaped machine. This scan will take about 1 hour.\n\nParticipants with PML may opt to repeat the minibody infusion and the PET scan within 6 months.",
+    "url": "https://clinicaltrials.gov/study/NCT05849467"
   },
   {
     "nct_id": "NCT07299019",
@@ -1051,23 +1197,6 @@
     "url": "https://clinicaltrials.gov/study/NCT05925049"
   },
   {
-    "nct_id": "NCT07932262",
-    "title": "An Open-label Phase I/II Safety and Feasibility Basket Study of UKT-CART19.1",
-    "status": "NOT_YET_RECRUITING",
-    "phase": [
-      "PHASE1",
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2027-01",
-    "last_update": "2026-11-12",
-    "interventions": [
-      "CAR-T cells targeting CD19"
-    ],
-    "summary": "An open-label phase I/II, single-center, interventional single-arm basket trial of UKT-CART19.1 in patients with relapsed/refractory autoimmune diseases",
-    "url": "https://clinicaltrials.gov/study/NCT07932262"
-  },
-  {
     "nct_id": "NCT07930624",
     "title": "A Study to Investigate Long-term Safety and Tolerability of Frexalimab in Participants With Multiple Sclerosis",
     "status": "NOT_YET_RECRUITING",
@@ -1974,20 +2103,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07827586"
   },
   {
-    "nct_id": "NCT06433752",
-    "title": "A Study Evaluating the Real World Experience of Participants Treated With BRIUMVI® (Ublituximab-xiiy) for Relapsing Multiple Sclerosis (RMS)",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2024-07-22",
-    "last_update": "2026-10-30",
-    "interventions": [
-      "No Intervention"
-    ],
-    "summary": "The purpose of this study is to evaluate safety, effiectiveness, and to gain insight into the treatment experience of participants prescribed BRIUMVI® (ublituximab-xiiy) in the real-world setting",
-    "url": "https://clinicaltrials.gov/study/NCT06433752"
-  },
-  {
     "nct_id": "NCT06310343",
     "title": "ADAs to Alemtuzumab",
     "status": "COMPLETED",
@@ -2135,22 +2250,6 @@
     ],
     "summary": "This trial is a Phase II randomized, double-blind, placebo controlled multi-site study to evaluate the safety and efficacy of early sirolimus to prevent or delay seizure onset in TSC infants.\n\nThis study is supported by research funding from the Office of Orphan Products Division (OOPD) of the US Food and Drug Administration (FDA).",
     "url": "https://clinicaltrials.gov/study/NCT05104983"
-  },
-  {
-    "nct_id": "NCT06675955",
-    "title": "An Extension Study to Assess Impact of Multiple Sclerosis (MS) on Physical Function and Provide Continued Ocrelizumab Treatment",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2024-12-13",
-    "last_update": "2026-10-28",
-    "interventions": [
-      "Ocrelizumab"
-    ],
-    "summary": "The study will evaluate the physical impact of MS from participant's perspective, provide continued access to ocrelizumab and assess the safety and tolerability of ocrelizumab.\n\nFrom Protocol Version 6 onwards, treatment within this study will be limited to the currently approved doses of ocrelizumab, 600 milligrams (mg), intravenous (IV) infusion or 920 mg, subcutaneous (SC) injection.",
-    "url": "https://clinicaltrials.gov/study/NCT06675955"
   },
   {
     "nct_id": "NCT06668324",
@@ -2359,22 +2458,6 @@
     ],
     "summary": "The purpose of this study is to evaluate the efficacy, safety, and tolerability of BMS-986368 in participants with Multiple Sclerosis Spasticity",
     "url": "https://clinicaltrials.gov/study/NCT06782490"
-  },
-  {
-    "nct_id": "NCT06680037",
-    "title": "A Study to Assess the Safety and Clinical Activity of Azer-cel in Participants With B-cell Mediated Autoimmune Disorders",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE1"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-05-06",
-    "last_update": "2026-10-27",
-    "interventions": [
-      "Azercabtagene zapreleucel (azer-cel)"
-    ],
-    "summary": "The main objective of the study is to determine the recommended phase 2 dose (RP2D) of Azercabtagene zapreleucel (azer-cel).",
-    "url": "https://clinicaltrials.gov/study/NCT06680037"
   },
   {
     "nct_id": "NCT05754593",
@@ -3191,24 +3274,6 @@
     ],
     "summary": "This Phase 1b, multicenter, open-label study will evaluate the safety and efficacy of a single infusion of autologous anti-CD20/BCMA chimeric antigen receptor T cells (C-CAR168) following lymphodepleting chemotherapy in participants with refractory Systemic Sclerosis (SSc) who are not responding to standard therapy. Approximately 6-12 participants will undergo leukapheresis, lymphodepletion with fludarabine and cyclophosphamide, and infusion of C-CAR168. Participants will be followed for 24 months (2 years) to evaluate safety, CAR T-cell persistence, pharmacokinetics/pharmacodynamics, biomarkers, and preliminary efficacy results. Long-term safety follow-up for gene therapy-related events will continue for up to 15 years following CAR T-cell infusion.",
     "url": "https://clinicaltrials.gov/study/NCT07854483"
-  },
-  {
-    "nct_id": "NCT07325292",
-    "title": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-01-14",
-    "last_update": "2026-10-13",
-    "interventions": [
-      "Frexalimab",
-      "Frexalimab",
-      "MRI contrast-enhancing preparations"
-    ],
-    "summary": "This is a randomized, open-label, parallel, Phase 3 study with 2-arms for treatment.\n\nThe purpose of this study is to evaluate SC administration of frexalimab every 4 weeks (q4w) compared to IV administration of frexalimab q4w in male and female participants with RMS and nrSPMS (aged 18 to 60 years at the time of enrollment). People diagnosed with MS are eligible for enrollment as long as they meet all the inclusion criteria and none of the exclusion criteria.\n\nStudy details include:\n\nThe study intervention duration will be 48 weeks (12 months) for Parts A and B combined. Optional Part C will last until the initiation of a long term safety study for Frexalimab.The follow up duration after the end of study intervention (in case of discontinuation) will be 6 months.\n\nThe number of scheduled visits (Parts A and B) will be 17 for participants receiving frexalimab SC or IV, with an on-site visit frequency of every month between Week 4 and Week 24 in Part A, then every 1 to 3 months in Part B, then every 6 months in Part C. Participants discontinuing treatment before the End of Study will have an additional 3 follow-up visits.",
-    "url": "https://clinicaltrials.gov/study/NCT07325292"
   },
   {
     "nct_id": "NCT07225504",
@@ -7241,20 +7306,6 @@
     "url": "https://clinicaltrials.gov/study/NCT05715268"
   },
   {
-    "nct_id": "NCT05809986",
-    "title": "Ofatumumab in Portuguese Multiple Sclerosis Patients - an Observational Study",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2023-11-27",
-    "last_update": "2026-07-07",
-    "interventions": [
-      "Ofatumumab"
-    ],
-    "summary": "This non-interventional study will compare the effect of Ofatumumab treatment between patients that began Ofatumumab within the 3 years after Multiple Sclerosis diagnosis and patients that began Ofatumumab with more than 3 years of Multiple Sclerosis diagnosis in a real-world setting in Portugal.",
-    "url": "https://clinicaltrials.gov/study/NCT05809986"
-  },
-  {
     "nct_id": "NCT07326852",
     "title": "Hybrid Assistive Limb Application in Multiple Sclerosis Patients",
     "status": "COMPLETED",
@@ -8423,22 +8474,6 @@
     ],
     "summary": "In multiple sclerosis (MS), the sequence of events leading to irreversible neuro-axonal degeneration, which is a major determinant of clinical disability, is poorly understood. Recently, the key role of neuronal energy dysfunction in driving axonal degeneration has been highlighted. In the neuronal injury pathway triggered by inflammation and myelin disruption, multiple adaptive changes force the neuron to a temporary condition of \"virtual hypoxia\", characterized by a mismatch between energy demand and supply. If this condition of energy dysregulation is not reversed within an appropriate time-window, neurons enter an irreversible axonal degeneration.\n\nTwo key questions on the relationship between early energy dysregulation and neurodegeneration remain unanswered:\n\ni) whether brain energy dysfunction measured at a given time point can predict the subsequent occurrence of neurodegeneration; ii) to what extent and for how long neurons can bear this \"virtual hypoxia\" before undergoing structural damage.\n\nTracking the \"energetic signature\" of MS and defining its temporal distance from irreversible damage is essential for the development of neuroprotective therapies.The recent optimization of innovative magnetic resonance (MR)-based techniques such as sodium (23Na) MRI, phosphorus MR spectroscopy (31P-MRS), and diffusion-weighted 1H MRS (DW-MRS) has allowed the generation of promising in vivo data on cellular energy dysregulation in MS.\n\nThe main objective of this project is to explore whether MR-derived metrics of energy dysregulation predict MR-derived parameters of cortical neurodegeneration developing over 2 years, as reflected by cortical atrophy. To address this key question, the Investigators will use a combination of 23Na MRI, 31P MRS, and DW-MRS associated with advanced MRI sequences to explore energy dysregulation in the sensorimotor region, and measurements of cortical atrophy in the same area after 24 months in 40 patients with either relapsing-remitting or progressive MS and 15 age- and gender-matched healthy controls.\n\nThe Investigators will also test whether MR-derived metrics of energy dysregulation at study entry correlate, both cross-sectionally and longitudinally, with: i) global cortical atrophy; ii) functional cortical reorganization resulting from the condition of energy dysregulation, which precedes the occurrence of structural damage; iii) cortical demyelination and remyelination; iv) clinical, neuropsychological and biological measures.",
     "url": "https://clinicaltrials.gov/study/NCT04532944"
-  },
-  {
-    "nct_id": "NCT05849467",
-    "title": "Central Nervous System Uptake of Anti-CD8+ T Cell Minibodies in Multiple Sclerosis and Progressive Multifocal Leukoencephalopathy",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE1"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2023-10-19",
-    "last_update": "2026-06-05",
-    "interventions": [
-      "89 Zr-Df-crefmirlimab"
-    ],
-    "summary": "Background:\n\nMultiple sclerosis (MS) and progressive multifocal leukoencephalopathy (PML) are disorders that affect the central nervous system (CNS). The CNS includes the brain, spinal cord, and optic nerves. Both diseases can cause muscle weakness and impair vision, speech, and coordination. Researchers are working to better understand how MS and PML affect the CNS.\n\nObjective: To test whether an experimental radioactive tracer (minibody) can help positron emission tomography (PET) scans detect certain immune cells in the CNS of people with MS and PML.\n\nEligibility:\n\nPeople aged 18 years and older with MS, other neuroinflammatory diseases with BBB leakage, or PML.\n\nDesign:\n\nParticipants will come to the clinic for at least 3 visits over 4 to 6 weeks.\n\nParticipants will undergo testing. They will have a physical and neurological exam. They will have blood tests and tests of their heart function. They will have a magnetic resonance imaging (MRI) scan of the brain. They may have a spinal tap: Their lower back will be numbed, and a needle will be inserted between the bones of the spine to withdraw fluid from around the spinal cord.\n\nMinibody is given through a tube with a needle placed in a vein in the arm. This takes 5 to 10 minutes. Participants will have heart function tests before and after receiving the minibody.\n\nParticipants may have a PET scan on the day of the Minibody and will return the next day for another PET scan. They will lie on a table that moves through a doughnut-shaped machine. This scan will take about 1 hour.\n\nParticipants with PML may opt to repeat the minibody infusion and the PET scan within 6 months.",
-    "url": "https://clinicaltrials.gov/study/NCT05849467"
   },
   {
     "nct_id": "NCT02659956",
@@ -14902,23 +14937,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06564311"
   },
   {
-    "nct_id": "NCT07225868",
-    "title": "Prepare the Mind: Can Coaching in Goal-directed Behaviour Increase the Success of Cognitive Rehabilitation in People With MS?",
-    "status": "RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-11-01",
-    "last_update": "2025-11-10",
-    "interventions": [
-      "Conscientiousness Coaching Before Cognitive Rehabilitation",
-      "Sham Intervention Before Cognitive Rehabilitation"
-    ],
-    "summary": "People with Multiple Sclerosis (MS) often experience cognitive difficulties such as memory problems, concentration issues, and reduced processing speed. These symptoms can have a negative impact on daily functioning and overall quality of life. Previous research on cognitive rehabilitation has shown that regular training focused on memory and concentration can have positive effects on cognitive functioning, including processing speed, memory, and executive functions that support daily activities. Moreover, fMRI studies (brain scans that measure brain activity) have revealed changes in brain activation following cognitive rehabilitation.\n\nRecently, the idea has emerged that a more personalized approach could improve treatment outcomes. Specifically, researchers have identified a link between personality traits and cognitive functioning. Since every individual is different, current cognitive rehabilitation programs often fail to take these personal differences into account.\n\nIn this project, the investigators aim to enhance the effectiveness of cognitive rehabilitation by focusing more closely on individual characteristics through an app-based training program. Participants will complete a 12-week app training prior to a 6-week cognitive rehabilitation program. The first app focuses on mindset training, supported by a coach. Afterwards, all participants will use a second app designed to train processing speed and memory. In addition to cognitive functioning, the investigators will also examine psychological, (neuro)biological, and social changes using questionnaires and fMRI. This research may provide valuable insights into how cognitive functioning and quality of life in people with MS can be improved.\n\nThis study is funded by the National MS Fund and is a collaboration between several institutions: the Department of Health, Medical and Neuropsychology at Leiden University (The Netherlands), the University at Buffalo (USA), and Reha Rheinfelden (Switzerland).",
-    "url": "https://clinicaltrials.gov/study/NCT07225868"
-  },
-  {
     "nct_id": "NCT04485104",
     "title": "Assessment of Adjunctive Cannabidiol Oral Solution (GWP42003-P) in Children With Tuberous Sclerosis Complex (TSC), Dravet Syndrome (DS), or Lennox-Gastaut Syndrome (LGS) Who Experience Inadequately-controlled Seizures",
     "status": "TERMINATED",
@@ -19339,24 +19357,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06865274"
   },
   {
-    "nct_id": "NCT06196866",
-    "title": "Effectiveness of Exergaming in Adittion to Conventional Treatment for Physical Therapy in People with Multiple Sclerosis",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2023-09-01",
-    "last_update": "2025-03-07",
-    "interventions": [
-      "Conventional Therapy",
-      "Nintendo Ring Fit Adventure + Conventional Therapy",
-      "Nintendo Wii Fit + Conventional Therapy"
-    ],
-    "summary": "The present study aims to evaluate the effectiveness of two different exergaming systems in addition to conventional treatment on physical functional capacity, balance, muscle strength, spasticity in lower limbs and quality of life compared to an isolated conventional intervention in patients with multiple sclerosis. The secondary aim will be to compare the differences between both exergaming groups.",
-    "url": "https://clinicaltrials.gov/study/NCT06196866"
-  },
-  {
     "nct_id": "NCT06524089",
     "title": "Pilates Versus Eccentric Exercises on Multiple Sclerosis",
     "status": "COMPLETED",
@@ -19545,7 +19545,7 @@
   {
     "nct_id": "NCT06718920",
     "title": "Adverse Childhood Experiences in Patients With MS: Impact on Quality of Life and on Coping Strategies Towards the Disease and Its Treatment",
-    "status": "RECRUITING",
+    "status": "UNKNOWN",
     "phase": [],
     "study_type": "OBSERVATIONAL",
     "start_date": "2024-01-13",
@@ -20734,7 +20734,7 @@
   {
     "nct_id": "NCT06715436",
     "title": "Multiple Sclerosis and the Effects of Ketogenic Diet Therapy",
-    "status": "RECRUITING",
+    "status": "UNKNOWN",
     "phase": [
       "NA"
     ],
@@ -21004,7 +21004,7 @@
   {
     "nct_id": "NCT05451251",
     "title": "Deep Brain Stimulation for Refractory Trigeminal Neuralgia with a Pontine Lesion",
-    "status": "RECRUITING",
+    "status": "UNKNOWN",
     "phase": [
       "PHASE1"
     ],
@@ -21324,7 +21324,7 @@
   {
     "nct_id": "NCT03888924",
     "title": "Bacille Calmette-Guérin (BCG) Vaccine In Radiologically Isolated Syndrome (RIS)",
-    "status": "RECRUITING",
+    "status": "UNKNOWN",
     "phase": [
       "PHASE2"
     ],
@@ -21341,7 +21341,7 @@
   {
     "nct_id": "NCT06709768",
     "title": "Pilot of the Virtual Memory Attention and Problem Solving Skills Intervention for Persons With Multiple Sclerosis (MS)",
-    "status": "NOT_YET_RECRUITING",
+    "status": "UNKNOWN",
     "phase": [
       "NA"
     ],

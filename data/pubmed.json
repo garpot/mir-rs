@@ -263,6 +263,26 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43104523/"
   },
   {
+    "pmid": "43108283",
+    "title": "NET-associated Inflammation Defines a Neutrophil-centered Inflammatory Signature in Multiple Sclerosis.",
+    "date": "2026 Sep 7",
+    "journal": "Inflammation",
+    "authors": [
+      "Hu M",
+      "Wang Q",
+      "Liu C",
+      "Qin D",
+      "Shen Y",
+      "Yi X",
+      "Fu X",
+      "Wang C",
+      "Li P"
+    ],
+    "abstract": "Neutrophil extracellular traps (NETs) have been implicated in autoimmune inflammation, yet their relevance to demyelinating injury and clinical severity in multiple sclerosis (MS) remains insufficiently defined. We integrated bulk transcriptomic datasets to characterize NET-associated inflammatory alterations in MS and used network-based and machine-learning approaches to prioritize candidate genes. Public single-cell RNA sequencing data were reanalyzed to determine the cellular distribution of candidate genes and NET-related activity. Experimental autoimmune encephalomyelitis (EAE) was further used to assess NET formation, demyelinating pathology, and the effects of pharmacological NET-targeting interventions. Clinical relevance was examined in independent MS cohorts. The integrated analyses identified a NET-associated inflammatory program and prioritized four candidate genes: CXCL1, MUC1, FASLG, and CAMP. Single-cell analysis showed that CXCL1 and CAMP were mainly enriched in neutrophils and macrophages, whereas neutrophils exhibited the highest NET-related score. In EAE mice, increased MPO and citrullinated histone H3 were accompanied by reduced myelin basic protein expression and marked spinal cord demyelination. Treatment with the PAD4 inhibitor GSK484, as well as N-acetyl-L-cysteine, alleviated EAE severity, reduced NET markers, and partially restored candidate gene expression patterns. In clinical cohorts, peripheral neutrophil-related indices were associated with Expanded Disability Status Scale scores, while serum MPO-DNA complexes and CXCL1 were elevated in patients with MS and positively correlated with disability severity. These findings support the presence of a NET-associated inflammatory program in MS and identify CXCL1 as a consistently supported inflammatory candidate linked to neutrophil-centered immune dysregulation.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108283/"
+  },
+  {
     "pmid": "43099469",
     "title": "Evaluation of the interthalamic adhesion in patients with multiple sclerosis.",
     "date": "2026 Sep 5",
@@ -677,6 +697,109 @@
     "abstract": "Baló's concentric sclerosis (BCS) is a rare demyelinating disorder defined by alternating rings of demyelinated and preserved myelin. We retrospectively reviewed the medical records of 15 Japanese patients with BCS lesions seen at our institution over a 15-year period. The median age at onset was 29 years, with a female predominance (67%). All patients fulfilled the 2024 McDonald criteria for multiple sclerosis (MS), and 83% exhibited cerebrospinal fluid oligoclonal bands (OCBs). In patients who underwent susceptibility-weighted imaging, peripheral hypointensity was frequently observed, whereas classic lamellar architecture was not clearly visualized. Over long-term follow-up, new BCS lesions were detected during treatment with interferon beta, dimethyl fumarate, fingolimod, or siponimod, whereas no new BCS lesions were observed during natalizumab or ofatumumab exposure, except shortly after switching to natalizumab. These findings support the concept that BCS constitutes a clinical variant within the MS spectrum. Some patients appeared to benefit from natalizumab or ofatumumab, although the optimal DMT remains uncertain. The frequent presence of OCBs and MS-like radiological features may indicate overlap with classical MS. BCS may thus represent a common and distinct immune-mediated demyelinating phenotype at the interface between classical MS and atypical demyelination.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43106972/"
+  },
+  {
+    "pmid": "43109005",
+    "title": "Assessing the influence of biological sex and pregnancy on disability of multiple sclerosis patients.",
+    "date": "2026 Oct-Dec",
+    "journal": "Multiple sclerosis journal - experimental, translational and clinical",
+    "authors": [
+      "Jahan F",
+      "Ullah I",
+      "Jokubaitis V",
+      "Butzkueven H",
+      "Patti F",
+      "Weinstock-Guttman B",
+      "Tomassini V",
+      "Lugaresi A",
+      "Kalincik T",
+      "Khoury SJ",
+      "Sá MJ",
+      "John N",
+      "Altintas A",
+      "Soysal A",
+      "Oreja-Guevara C",
+      "Fabis-Pedrini M",
+      "Lalive P",
+      "Shaw C",
+      "Moore F",
+      "Ozakbas S",
+      "Eichau S",
+      "Girard M",
+      "Alroughani R",
+      "Amato MP",
+      "Grammond P",
+      "Buzzard K",
+      "Gerlach O",
+      "Yamout B",
+      "van Pesch V",
+      "Karabudak R",
+      "Maimone D",
+      "Kuhle J",
+      "Cartechini E",
+      "van der Walt A",
+      "Ampapa R",
+      "Ramo-Tello C",
+      "de Gans K",
+      "Spitaleri D",
+      "Di Gregorio M",
+      "Van Wijmeersch B",
+      "Hughes S",
+      "Laureys G",
+      "Sanchez-Menoyo JL",
+      "Castillo-Triviño T",
+      "Kermode A",
+      "Taylor B",
+      "Deri N",
+      "Sempere AP",
+      "Mengersen KL",
+      "McCombe P"
+    ],
+    "abstract": "Biological sex, hormonal influences and pregnancy-related immune changes may affect disability progression in multiple sclerosis (MS), but large longitudinal evidence is limited. This study examined the association between sex, pregnancy history and disability using MSBase registry data. Data from 537,582 visits across 16 countries were analysed, with 1-126 visits per patient. Disability was measured using the Expanded Disability Status Scale (EDSS), modelled as a standardised z-score. Hierarchical generalised additive mixed models were fitted separately by country, adjusting for confounders, with pooled estimates from random-effects meta-analysis. Analyses compared (1) males vs females and (2) males, females ever pregnant and females never pregnant (reference). Males were associated with higher disability than females (95% CI: 0.103,0.184). In the three-group model, males were associated with higher disability (95% CI: 0.036, 0.146), while females with a history of pregnancy were associated with lower disability (95% CI: -0.238,-0.108) compared with females who had never been pregnant. Differences corresponded to approximately 0.2-0.4 EDSS points, indicating relatively modest differences in absolute disability. Biological sex and pregnancy history were associated with MS disability. Although modest, these differences may accumulate over time, suggesting reproductive history is an important factor in MS outcomes, but one cannot make any causal interpretation from these results.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43109005/"
+  },
+  {
+    "pmid": "43108964",
+    "title": "Automated gait assessment reveals improvements in gait in adults with MS using a functional electrical stimulation sleeve.",
+    "date": "2026 Oct-Dec",
+    "journal": "Multiple sclerosis journal - experimental, translational and clinical",
+    "authors": [
+      "Block VJ",
+      "Bradsby J",
+      "Sisodia N",
+      "Wijangco J",
+      "Henderson K",
+      "Poole S",
+      "Bove R"
+    ],
+    "abstract": "Gait dysfunction is a common impairment in people with multiple sclerosis (PwMS), contributing to falls, reduced mobility, and lower quality of life. Functional electrical stimulation (FES) can address gait challenges but remains underutilized in MS care. This feasibility study evaluated the immediate effects of a novel multimuscle FES sleeve on spatiotemporal gait parameters in PwMS experiencing walking difficulties. Twenty adults with MS participated completed preferred- and fast-speed walking trials on an instrumented walkway with and without a wearable lower-extremity FES sleeve in a single-session study. Usability rating was assessed via survey. Spatiotemporal gait metrics were compared between conditions. Responses indicated strong usability: 85% found the FES useful for self-management of walking symptoms; 95% agreed that FES would positively impact quality of life; 75% found it easy to use. FES use was associated with immediate improvements in gait stability, including reduced stride width variability and step length asymmetry, and increased walk ratio during preferred-speed walking. Reduced stride width variability was also observed during fast walking. This multimuscle wearable FES sleeve was highly acceptable to PwMS and demonstrated immediate improvements in their gait stability. Longitudinal studies are needed to evaluate long-term effectiveness and impact on mobility and participation.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108964/"
+  },
+  {
+    "pmid": "43108949",
+    "title": "Macro- and microstructural changes in the upper cervical spinal cord and their clinical correlates in multiple sclerosis.",
+    "date": "2026 Oct-Dec",
+    "journal": "Multiple sclerosis journal - experimental, translational and clinical",
+    "authors": [
+      "Kaim K",
+      "Ocampo-Pineda M",
+      "Tsagkas C",
+      "Lu PJ",
+      "Weigel M",
+      "Melie-Garcia L",
+      "Schaedelin S",
+      "Benkert P",
+      "Kappos L",
+      "Sormani MP",
+      "Kuhle J",
+      "Granziera C",
+      "Cagol A"
+    ],
+    "abstract": "Spinal cord (SC) damage is central to multiple sclerosis (MS) progression but remains difficult to quantify with conventional magnetic resonance imaging (MRI). To characterize upper cervical SC pathology using quantitative MRI (qMRI) and assess longitudinal changes and predictors of clinical progression and fluid biomarker trajectories. We conducted a prospective study including people with MS (PwMS) and healthy controls (HCs). Participants underwent brain 3T-MRI, clinical assessments, and serum biomarker analyses at baseline and 2 years, with clinical follow-up to a median of 3.0 years. SC lesion burden, morphometry, quantitative T1 (qT1), and magnetization transfer saturation (MTsat) metrics were derived. We enrolled 183 PwMS and 100 HCs at baseline, with follow-up for a subset. PwMS showed widespread SC macro/microstructural damage compared with HCs, with qT1 at C1-C4 and MTsat at C4 providing the highest discrimination (model-area under the curve = 0.81). Disability was most strongly associated with cross-sectional area at C1-C2, and qT1 at C1, C2, and C4 ( Upper cervical SC morphometry and qMRI capture clinically relevant pathology and are linked to disease evolution, supporting their potential prognostic value in MS.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108949/"
   },
   {
     "pmid": "42942479",
@@ -3479,6 +3602,25 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43069884/"
   },
   {
+    "pmid": "43109061",
+    "title": "Documented Statin Exposure and Multiple Sclerosis in Southeast Alabama.",
+    "date": "2026 Oct",
+    "journal": "Cureus",
+    "authors": [
+      "Johnson MA",
+      "Lawrence WD",
+      "Dang T",
+      "Echevarria JE",
+      "Han B",
+      "Patchett BJ",
+      "Evans CK",
+      "Parker RW"
+    ],
+    "abstract": "Background Statins inhibit cholesterol biosynthesis and may influence central nervous system repair through lipid-dependent and immunomodulatory pathways. Preclinical and clinical evidence concerning statins in multiple sclerosis (MS) has been inconsistent. This pilot study examined whether documentation of MS among decedents differed according to documented statin exposure and evaluated the feasibility of an institutional electronic medical record research workflow. Methods We conducted an exploratory retrospective review of 26,710 rows from an Epic-generated report structured as one row per decedent recorded as deceased from February 2021 through July 14, 2025 at a regional health system in southeast Alabama. The rows were treated as unique decedents, although duplicate identifiers were not independently audited. The records were classified according to the presence or absence of documented statin exposure. The clinical outcome was explicit MS documentation in the report. Fisher's exact test was the primary inferential analysis because the outcome was rare. Operational feasibility was described by completion of the institutional approval, secure access, report generation, and record review process. Results Documented statin exposure was present in 3,025 records and absent in 23,685. MS was documented in 10 records, including eight with documented statin exposure (0.264%) and two without documented exposure (0.008%). Fisher's exact test showed an unadjusted association between statin documentation and MS documentation (conditional odds ratio: 31.39, exact 95% confidence interval: 6.26 to 303.58; p = 9.78 × 10⁻⁷). The institutional workflow produced a project-specific report in a secure environment and supported completion of the record review. Only 10 outcome events were available, so adjusted modeling was not performed. Conclusions MS was more frequently documented among decedents whose records also documented statin exposure. Because every record represented a decedent and exposure ascertainment depended on the available documentation, the analysis cannot estimate the effect of statins on mortality, MS onset, or MS progression. The clinical result is hypothesis- generating. This pilot study also demonstrates that a governed pathway for student-led electronic medical record research can be implemented within a regional health system.",
+    "category": "Ремиелинизация и восстановление",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43109061/"
+  },
+  {
     "pmid": "43007891",
     "title": "The Effect of Acupressure on Beta-Endorphin, Hypocretin, Cognition, and Patient-Reported Outcome Measures in Multiple Sclerosis Patients.",
     "date": "2026 Nov-Dec 01",
@@ -4261,6 +4403,20 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43087799/"
   },
   {
+    "pmid": "43108223",
+    "title": "Natalizumab treatment continuum in RRMS: a systematic review and meta-analysis of cessation risks and dosing strategies.",
+    "date": "2026 Nov 30",
+    "journal": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology",
+    "authors": [
+      "Sahu V",
+      "Balakrishnan M",
+      "Jetty DR"
+    ],
+    "abstract": "Natalizumab is a high-efficacy therapy for relapsing-remitting multiple sclerosis (RRMS). While extended interval dosing (EID) may reduce progressive multifocal leukoencephalopathy (PML) risk, optimizing post-cessation outcomes remains critical for long-term management. To compare the efficacy and safety of natalizumab standard interval dosing (SID) versus EID and to quantify relapse and disability risk after cessation in adults with RRMS. We conducted a systematic review and meta-analysis (PROSPERO: CRD420251103014) following PRISMA guidelines. MEDLINE, Cochrane Library, ClinicalTrials.gov, and other sources (2015-2025) were searched for randomized controlled trials and observational studies. Primary outcomes were annualized relapse rate (ARR) and disability progression; secondary outcomes included PML incidence and post-cessation relapse. Risk of bias was assessed using Cochrane RoB 2.0 and ROBINS-I. Data were synthesized narratively or via meta-analysis, with evidence certainty graded using GRADE. Twenty-eight studies (n = 47,987) were included. Pooled relapse risk within 12 months of cessation was 41.7% (95% CI 30.6 to 53.6%) based on 4 studies (n = 861); sensitivity analysis excluding the outlier (Weinstock-Guttman 2016) showed 36.8%. Narrative synthesis of ARR (9 studies) showed no consistent SID versus EID difference (median difference 0.00). Meta-analysis of PML risk (3 studies) found no significant difference (RR 0.70, 95% CI 0.20-2.54). Disability outcomes were too heterogeneous for meta-analysis. Evidence certainty was low for most outcomes. Natalizumab cessation carries a high relapse risk. No consistent efficacy difference between EID and SID was identified, although formal equivalence or non-inferiority was not tested; relapse rates underscore the importance of planning discontinuation.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108223/"
+  },
+  {
     "pmid": "42973234",
     "title": "CGRP levels in autoimmune diseases: a systematic review and meta-analysis of its potential role as a biomarker.",
     "date": "2026 Nov 3",
@@ -4641,6 +4797,18 @@
     "abstract": "Multiple epidemiologic studies, dealing with the temporal and geographic variations of Crohn's disease and ulcerative colitis, as well as their concurrence with other autoimmune diseases in the same patients, suggest that infection with Epstein-Barr virus (EBV) during early lifetime may contribute to the etiology of both inflammatory bowel diseases. Crohn's disease and ulcerative colitis share similar birth-cohort patterns as other diseases known to be caused by EBV infection, such as Hodgkin lymphoma, multiple sclerosis, and systemic lupus erythematosus. Crohn's disease, ulcerative colitis, Hodgkin lymphoma, and multiple sclerosis share a similar geographic distribution within different countries and across the globe. Lastly, Crohn's disease, ulcerative colitis, infectious mononucleosis, Hodgkin lymphoma, multiple sclerosis, and systemic lupus erythematosus tend to coincide in the same patients. The similarities in the epidemiology of Crohn's disease, ulcerative colitis, and other EBV-related diseases may suggest that EBV represents a potential candidate for contributing to the pathogenesis of Crohn's disease and ulcerative colitis as well. However, more epidemiologic, immunologic, and molecular-biologic studies are needed to further clarify the role of EBV as a causal agent in their pathogenesis.",
     "category": "Причины и механизмы РС",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43102464/"
+  },
+  {
+    "pmid": "43108706",
+    "title": "Appeal for a science of cognitive rehabilitation in multiple sclerosis.",
+    "date": "2026 Nov 29",
+    "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+    "authors": [
+      "Sumowski JF"
+    ],
+    "abstract": "Cognitive difficulties are common in multiple sclerosis (MS), but effective cognitive interventions remain elusive. This personal viewpoint begins with a candid evaluation of the cognitive rehabilitation literature; despite positive claims about some treatments, there is actually no convincing (class I) evidence for these or any cognitive interventions in MS. Acknowledging the lack of effective treatments is a necessary first step toward reappraising and repairing MS cognitive rehabilitation research. Discussed herein, progress has been stymied by limited scientific rigor of clinical trials; areas in need of improvement include transparency (i.e., meaningful pre-registration of endpoints), statistical approaches, isolation of treatment effects, interpretation of trial results, and barriers to implementation. Importantly, unlike mandated regulatory approval of pharmaceutical agents, there are no regulatory bodies to weigh empirical support and make approval decisions about cognitive rehabilitation. It is therefore incumbent upon all stakeholders (e.g., journal editors, ad hoc reviewers, etc.) to require that clinical trials demonstrate sufficient scientific rigor, reproducibility, and transparency to justify recommendations for clinical implementation. As another critical obstacle, the field lacks a viable theoretical framework to inform evidence-based testable hypotheses regarding mechanisms of disease-related cognitive changes, which is necessary for development of interventions to target these mechanisms. Moreover, as discussed herein, longstanding assumptions regarding MS cognitive dysfunction are no longer accurate within the modern diagnostic and treatment era. Continued frank discussion of obstacles and remedies for this field is needed to catalyze a science of cognitive rehabilitation capable of yielding effective interventions for people living with MS.",
+    "category": "Ремиелинизация и восстановление",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108706/"
   },
   {
     "pmid": "43104831",
@@ -5120,6 +5288,27 @@
     "abstract": "Physical therapists frequently receive referrals to evaluate patients with suspected mechanical knee pain and associated gait dysfunction. However, atypical examination findings may indicate alternative or coexisting etiologies. This case report describes the physical therapist's clinical reasoning and management of a 28-year-old male referred for gait training and chronic left knee pain. While focused musculoskeletal examination findings correlated with the patient's knee pain, this diagnosis did not explain recurrent falls and gait abnormalities, including wide base of support, increased left hip flexion, and forceful foot contact. Neurological examination revealed abnormal upper motor neuron findings, prompting referral for neurological workup. Imaging revealed lesions in the brain and cervical and thoracic spine that were consistent with relapsing-remitting multiple sclerosis. Neurology initiated disease-specific management, including pharmacological infusions and neurological physical therapy. Knee pain resolved after five physical therapy visits, whereas gait and balance deficits persisted and required neurological rehabilitation. The divergent course was consistent with two coexisting contributors rather than a single misattributed diagnosis. This case demonstrates that testing whether a confirmed mechanical diagnosis accounts for all findings reduces premature diagnostic closure, even when the examination provides a plausible mechanical explanation for part of the presentation.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43095840/"
+  },
+  {
+    "pmid": "43108858",
+    "title": "Myelin content indices differentiate neuropsychiatric lupus from early-stage multiple sclerosis patients.",
+    "date": "2026 Nov 26",
+    "journal": "Rheumatology (Oxford, England)",
+    "authors": [
+      "Papadaki E",
+      "Kavroulakis E",
+      "Kagialis A",
+      "Simichanidou A",
+      "Gratsia E",
+      "Bertsias G",
+      "Mastorodemos V",
+      "Maris T",
+      "Simos P",
+      "Boumpas D"
+    ],
+    "abstract": "To investigate whether quantitative myelin water imaging (MWI) indices, derived from multi-echo spin echo (MESE) MRI sequences, can reliably differentiate neuropsychiatric systemic lupus erythematosus (NPSLE) from early-stage multiple sclerosis (MS), and assess their association with clinical disease features. We examined 34 patients with NPSLE, 52 patients with early MS-spectrum disease (32 with Clinically Isolated Syndrome [CIS], 20 early RR-MS), and 23 healthy controls. Short T2, long T2, and myelin water fraction (MWF) values were obtained from 14 normal-appearing white matter (NAWM) regions using MESE imaging. Group differences were examined via ANCOVA with covariates, and receiver operating characteristic (ROC) analyses assessed discriminatory power. Associations with disease activity indices were examined using Pearson correlations. NPSLE patients and healthy controls exhibited significantly lower short T2 values and higher MWF in all ROIs compared to both early RR-MS and CIS patients (p < 0.001). Long T2 differences were limited to left temporal NAWM. ROC analyses showed excellent discrimination of NPSLE from early-stage MS patients based on short T2 (AUC up to 0.999) and MWF values (AUC up to 0.992). Long T2 in left frontal NAWM correlated with organ damage in NPSLE (p = 0.001). MWI indices, particularly short T2 and MWF, effectively distinguish NPSLE from early-stage MS patients, even in NAWM. These findings support the clinical utility of MESE-derived myelin metrics for differential diagnosis and highlight the need for advanced imaging in cases with overlapping clinical and radiological features.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108858/"
   },
   {
     "pmid": "42980191",
