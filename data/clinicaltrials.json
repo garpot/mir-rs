@@ -1,5 +1,78 @@
 [
   {
+    "nct_id": "NCT07844070",
+    "title": "A Study of Disease Modifying Therapy Use in Women With Multiple Sclerosis Before, During, and After Pregnancy",
+    "status": "COMPLETED",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2026-03-06",
+    "last_update": "2026-12-02",
+    "interventions": [],
+    "summary": "This study aims to assess the real-world patterns of disease modifying therapy (DMT) use before, during, and after pregnancy in women with multiple sclerosis (MS). The study will use a pooled closed claims database containing closed payer medical and pharmacy claims data for patients in the United States (US).",
+    "url": "https://clinicaltrials.gov/study/NCT07844070"
+  },
+  {
+    "nct_id": "NCT06591429",
+    "title": "Smoldering Inflammation in MS",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2024-06-19",
+    "last_update": "2026-12-02",
+    "interventions": [
+      "Radiotracer [11C]-CS1P1",
+      "Radiotracer [11C]-DPA-713",
+      "anti-CD20 MS treatment",
+      "Radiotracer [12F]-FDG"
+    ],
+    "summary": "The goal of this observational study is to learn about inflammation in those with relapsing remitting Multiple Sclerosis (MS). The main questions it aims to answer are:\n\n* How does abnormal neural inflammation compare to cellular and molecular inflammation in MS?\n* Once treated, why does abnormal inflammation persist?",
+    "url": "https://clinicaltrials.gov/study/NCT06591429"
+  },
+  {
+    "nct_id": "NCT06966128",
+    "title": "Transcranial Electrical Stimulation in Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-06-01",
+    "last_update": "2026-12-02",
+    "interventions": [
+      "transcranial Direct Current Stimulation"
+    ],
+    "summary": "First the investigators will examine if the blood flow in the brain is different in patients with Multiple Sclerosis compared to healthy volunteers.\n\nHOW?\n\n\\- The blood flow of the subjects is imaged by use of a special MRI-technique.\n\nSecondly, the investigators will examine if the blood flow can determine disease progression.\n\nHOW? - Multiple Sclerosis patients are asked for a follow-up visit after two years.\n\nThe main goal is to understand the effect of transcranial Direct Current Stimulation (tDCS) on the cerebral blood flow.\n\n* Does tDCS result in a different blood flow, in which brain regions?\n* Is there a difference between healthy volunteers and Multiple Sclerosis patients?\n\nHOW?\n\n\\- Participants get two session of tDCS. Before, during and after stimulation MRI scans are performed.",
+    "url": "https://clinicaltrials.gov/study/NCT06966128"
+  },
+  {
+    "nct_id": "NCT06441448",
+    "title": "potentiALS - Quality of Life Among Patients With Amyotrophic Lateral Sclerosis",
+    "status": "COMPLETED",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2024-01-01",
+    "last_update": "2026-12-02",
+    "interventions": [
+      "case focus groups"
+    ],
+    "summary": "Amyotrophic lateral sclerosis (ALS) is a rapidly progressing and disabling disease with the majority of patients dying 3-5 years after symptom onset. Given the high symptom burden, many patients and its caregivers are highly distressed. However, few programs to improve mental health for this patient group exist, and the sparse research implies that programs effective in other medical conditions may not be feasible in ALS patients. Therefore, it is highly needed to involve ALS patients, caregivers and medical staff as contributors into the development of such programs to meet the needs they really have.\n\nThe envisaged project has two aims: First, the investigators want to examine whether and how it is possible to involve ALS patients in the whole research process despite rapid disease progress and severe functional impairments. Second, the investigators are interested in how contributors (i.e., patients, caregivers and medical staff) would compile a concrete psychotherapeutic program, i.e., how they set priorities in terms of format, content and treatment techniques of such a program.\n\nThe investigators will closely collaborate with contributors across the whole project in designing the research process, planning assessment as well as interpreting and disseminating the findings. At the end of the study, the investigators will gather contributor feedback on their experience with the participatory approach.\n\nResults will provide important information on how ALS patients can be effectively involved in psychosocial intervention research. Identified priorites regarding psychotherapeutic programs will serve as concrete starting points to develop and test a disease-specific program within a subsequent study.",
+    "url": "https://clinicaltrials.gov/study/NCT06441448"
+  },
+  {
+    "nct_id": "NCT05635266",
+    "title": "Tissue Repository Providing Annotated Biospecimens for Approved Investigator-directed Biomedical Research Initiatives",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2021-10-26",
+    "last_update": "2026-12-02",
+    "interventions": [
+      "Specimen sample"
+    ],
+    "summary": "To collect, preserve, and/or distribute annotated biospecimens and associated medical data to institutionally approved, investigator-directed biomedical research to discover and develop new treatments, diagnostics, and preventative methods for specific and complex conditions.",
+    "url": "https://clinicaltrials.gov/study/NCT05635266"
+  },
+  {
     "nct_id": "NCT07673354",
     "title": "Home-based Spinal Cord Stimulation for Hand & Arm Function in MS",
     "status": "ENROLLING_BY_INVITATION",
@@ -61,6 +134,24 @@
     ],
     "summary": "The purpose of this study is to examine the effects of dual-task training and cognitive rehabilitation on gait, balance, fatigue and cognitive performance in individuals with multiple sclerosis.",
     "url": "https://clinicaltrials.gov/study/NCT06949696"
+  },
+  {
+    "nct_id": "NCT07966426",
+    "title": "Multinuclear MRI in Central Nervous System Autoimmune Diseases",
+    "status": "NOT_YET_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-12-01",
+    "last_update": "2026-12-01",
+    "interventions": [
+      "²³Na MRI",
+      "³¹P MRS",
+      "Hyperpolarized Xenon-129 MRI"
+    ],
+    "summary": "This study aims to investigate the clinical value of multinuclear magnetic resonance imaging (MRI) in patients with central nervous system autoimmune diseases, including multiple sclerosis (MS), neuromyelitis optica spectrum disorder (NMOSD), myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD), acute disseminated encephalomyelitis (ADEM), and autoimmune encephalitis.\n\nConventional MRI plays an important role in diagnosing and monitoring these diseases, but it has limitations in detecting subtle tissue injury and assessing changes in brain metabolism. Multinuclear MRI, including sodium-23 MRI (23Na MRI), phosphorus-31 magnetic resonance spectroscopy (31P MRS), and hyperpolarized xenon-129 MRI (129Xe MRI), may provide additional information about brain tissue sodium levels, energy metabolism, and tissue microenvironment.\n\nThis prospective, single-center study plans to enroll 100 patients with central nervous system autoimmune diseases. Participants will undergo conventional MRI and multinuclear MRI examinations according to the study protocol. Hyperpolarized 129Xe MRI will be performed only in eligible participants following appropriate safety assessments.\n\nMRI findings will be analyzed in relation to disease activity, neurological impairment, and clinical characteristics. Participants will be followed up at 3, 6, and 12 months after enrollment.\n\nThe study aims to explore the potential value of multinuclear MRI in lesion detection, assessment of tissue injury, evaluation of disease activity, monitoring of treatment response, and prediction of long-term neurological outcomes.",
+    "url": "https://clinicaltrials.gov/study/NCT07966426"
   },
   {
     "nct_id": "NCT07932262",
@@ -830,18 +921,6 @@
     ],
     "summary": "Reference MRI scan is recommended 6 months after treatment onset in patients with multiple sclerosis (MS), and follow-up scans at 12 months later to monitor subclinical activity. When monitoring treatment response in patients treated with disease modifying treatments (DMTs), the measurement of new or enlarging T2/FLAIR hyperintense lesions (NELs) is the preferred MRI method supplemented by contrast-enhancing lesions (CELs) for monitoring treatment response. However, some studies have suggested the deposition of gadolinium-based contrast agents in the basal ganglia and dentate nucleus of patients who underwent serial MRI acquisitions. Although significant clinical consequences of these deposits have not been demonstrated, further studies are required to better understand the potential long-term biological and clinical effects of gadolinium administration. To circumvent this potential risk, several recommendations suggested avoiding unnecessary use of gadolinium for follow-up scans. New sequences are also developed to replace gadolinium injection for the detection of active lesions. Moreover, MRI remains costly and time-consuming. In addition, systematic yearly MRI monitoring is not adapted to detect silent active lesions. This can delay identification of treatment failure and increase the risk of relapses and disability worsening, especially in the context of escalation therapy.\n\nTherefore, biological markers could allow more frequent analysis of disease activity and detect treatment failure earlier than classical clinical and MRI monitoring. Their use would greatly help clinicians to switch for high efficacy treatments (HET) and avoid potential relapses.\n\nMeasurement of a structural axonal protein, neurofilament, in serum or plasma has shown promise as a marker of neuroaxonal injury and a measure of treatment response. In MS, cerebrospinal fluid (CSF) neurofilament-light chain (NfL) is also increased and is positively associated with MRI lesion load and disability scores and is a marker of treatment response.\n\nWThe study authors hypothesize that monthly plasma neurofilament-light chain (pNfL) monitoring can sensitively highlight subclinical (radiological disease activity) RDA by performing early MRI scans to confirm EDA and lead to timely treatment escalation.\n\nThe main objective of this study is to compare the time to EDA in both arms (monthly pNfL monitoring vs. standard care with regular MRI scans), in patients with EDA.",
     "url": "https://clinicaltrials.gov/study/NCT07292480"
-  },
-  {
-    "nct_id": "NCT07844070",
-    "title": "A Study of Disease Modifying Therapy Use in Women With Multiple Sclerosis Before, During, and After Pregnancy",
-    "status": "COMPLETED",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2026-03-06",
-    "last_update": "2026-11-19",
-    "interventions": [],
-    "summary": "This study aims to assess the real-world patterns of disease modifying therapy (DMT) use before, during, and after pregnancy in women with multiple sclerosis (MS). The study will use a pooled closed claims database containing closed payer medical and pharmacy claims data for patients in the United States (US).",
-    "url": "https://clinicaltrials.gov/study/NCT07844070"
   },
   {
     "nct_id": "NCT04035005",
@@ -10162,23 +10241,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07555379"
   },
   {
-    "nct_id": "NCT06591429",
-    "title": "Smoldering Inflammation in MS",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2024-06-19",
-    "last_update": "2026-04-28",
-    "interventions": [
-      "Radiotracer [11C]-CS1P1",
-      "Radiotracer [11C]-DPA-713",
-      "anti-CD20 MS treatment",
-      "Radiotracer [12F]-FDG"
-    ],
-    "summary": "The goal of this observational study is to learn about inflammation in those with relapsing remitting Multiple Sclerosis (MS). The main questions it aims to answer are:\n\n* How does abnormal neural inflammation compare to cellular and molecular inflammation in MS?\n* Once treated, why does abnormal inflammation persist?",
-    "url": "https://clinicaltrials.gov/study/NCT06591429"
-  },
-  {
     "nct_id": "NCT04415372",
     "title": "Macromolecular Imaging of White and Gray Matter Pathology in Multiple Sclerosis",
     "status": "ENROLLING_BY_INVITATION",
@@ -17916,22 +17978,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06986278"
   },
   {
-    "nct_id": "NCT06966128",
-    "title": "Transcranial Electrical Stimulation in Multiple Sclerosis",
-    "status": "NOT_YET_RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-06-01",
-    "last_update": "2025-05-29",
-    "interventions": [
-      "transcranial Direct Current Stimulation"
-    ],
-    "summary": "First the investigators will examine if the blood flow in the brain is different in patients with Multiple Sclerosis compared to healthy volunteers.\n\nHOW?\n\n\\- The blood flow of the subjects is imaged by use of a special MRI-technique.\n\nSecondly, the investigators will examine if the blood flow can determine disease progression.\n\nHOW? - Multiple Sclerosis patients are asked for a follow-up visit after two years.\n\nThe main goal is to understand the effect of transcranial Direct Current Stimulation (tDCS) on the cerebral blood flow.\n\n* Does tDCS result in a different blood flow, in which brain regions?\n* Is there a difference between healthy volunteers and Multiple Sclerosis patients?\n\nHOW?\n\n\\- Participants get two session of tDCS. Before, during and after stimulation MRI scans are performed.",
-    "url": "https://clinicaltrials.gov/study/NCT06966128"
-  },
-  {
     "nct_id": "NCT06256159",
     "title": "Validity and Reliability of the 12-item Multiple Sclerosis Walking Scale (12-WS) in Subjects With Spinal Cord Injury",
     "status": "COMPLETED",
@@ -19510,7 +19556,7 @@
   {
     "nct_id": "NCT06685744",
     "title": "TeleNEURO-Rehabilitation Systems for Neurodegenerative Conditions: the FIT4TeleNEURO Pragmatic Trial",
-    "status": "RECRUITING",
+    "status": "UNKNOWN",
     "phase": [
       "NA"
     ],
@@ -23627,20 +23673,6 @@
     "url": "https://clinicaltrials.gov/study/NCT02688985"
   },
   {
-    "nct_id": "NCT06441448",
-    "title": "potentiALS - Quality of Life Among Patients With Amyotrophic Lateral Sclerosis",
-    "status": "UNKNOWN",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2024-01-01",
-    "last_update": "2024-06-04",
-    "interventions": [
-      "case focus groups"
-    ],
-    "summary": "Amyotrophic lateral sclerosis (ALS) is a rapidly progressing and disabling disease with the majority of patients dying 3-5 years after symptom onset. Given the high symptom burden, many patients and its caregivers are highly distressed. However, few programs to improve mental health for this patient group exist, and the sparse research implies that programs effective in other medical conditions may not be feasible in ALS patients. Therefore, it is highly needed to involve ALS patients, caregivers and medical staff as contributors into the development of such programs to meet the needs they really have.\n\nThe envisaged project has two aims: First, the investigators want to examine whether and how it is possible to involve ALS patients in the whole research process despite rapid disease progress and severe functional impairments. Second, the investigators are interested in how contributors (i.e., patients, caregivers and medical staff) would compile a concrete psychotherapeutic program, i.e., how they set priorities in terms of format, content and treatment techniques of such a program.\n\nThe investigators will closely collaborate with contributors across the whole project in designing the research process, planning assessment as well as interpreting and disseminating the findings. At the end of the study, the investigators will gather contributor feedback on their experience with the participatory approach.\n\nResults will provide important information on how ALS patients can be effectively involved in psychosocial intervention research. Identified priorites regarding psychotherapeutic programs will serve as concrete starting points to develop and test a disease-specific program within a subsequent study.",
-    "url": "https://clinicaltrials.gov/study/NCT06441448"
-  },
-  {
     "nct_id": "NCT02142192",
     "title": "Natalizumab Subcutaneous Immunogenicity and Safety Study",
     "status": "TERMINATED",
@@ -24044,7 +24076,7 @@
   {
     "nct_id": "NCT06171334",
     "title": "Remote Ischemic Conditioning in PPMS",
-    "status": "NOT_YET_RECRUITING",
+    "status": "UNKNOWN",
     "phase": [
       "NA"
     ],
@@ -24110,7 +24142,7 @@
   {
     "nct_id": "NCT05832515",
     "title": "AHSCT With Fludarabine and Cyclophosphamide Based Conditioning Regimes in Patients With Multiple Sclerosis",
-    "status": "RECRUITING",
+    "status": "UNKNOWN",
     "phase": [
       "PHASE1"
     ],
@@ -24122,20 +24154,6 @@
     ],
     "summary": "One of the possible options for the treatment of MS at present is a high-dose immunosuppressive therapy followed by autologous hematopoietic stem cell transplantation (HIST-AHSCT), which is a highly effective treatment for patients with relapsing-remitting MS.\n\nThis method of MS treatment was introduced in 1997. Significant complications and mortality associated with HIST-ATHSC is an obstacle to broad use of this method. The risk is even greater in patients with advanced disease, long duration of previous treatment and aggressive forms of MS.\n\nDespite toxicity certain progressive cases of MS are still an indication for HIST-autoHSCT.\n\nMost commonly used conditioning regimens for multiple sclerosis include high-dose cyclophosphamide. One of the options to reduce cyclophosphamide-related toxicity and dose is addition of fludarabine. Fludarabine is a cytostatic drug, an antimetabolite from the group of purine antagonists. It has a pronounced immunosuppressive activity and no overlapping toxicity with cyclophosphamide. The study will evaluate the safety and efficacy of this combination.",
     "url": "https://clinicaltrials.gov/study/NCT05832515"
-  },
-  {
-    "nct_id": "NCT05635266",
-    "title": "Tissue Repository Providing Annotated Biospecimens for Approved Investigator-directed Biomedical Research Initiatives",
-    "status": "UNKNOWN",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2021-10-26",
-    "last_update": "2024-05-07",
-    "interventions": [
-      "Specimen sample"
-    ],
-    "summary": "To collect, preserve, and/or distribute annotated biospecimens and associated medical data to institutionally approved, investigator-directed biomedical research to discover and develop new treatments, diagnostics, and preventative methods for specific and complex conditions.",
-    "url": "https://clinicaltrials.gov/study/NCT05635266"
   },
   {
     "nct_id": "NCT06385197",
@@ -24247,7 +24265,7 @@
   {
     "nct_id": "NCT06387043",
     "title": "Effects of Balance Exercises Performed With Different Visual Stimuli",
-    "status": "NOT_YET_RECRUITING",
+    "status": "UNKNOWN",
     "phase": [
       "NA"
     ],
