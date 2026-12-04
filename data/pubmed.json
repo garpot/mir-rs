@@ -204,6 +204,49 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43125580/"
   },
   {
+    "pmid": "43131465",
+    "title": "Comparing the Immune Mechanisms and Efficacy of Lympho-Depleting Therapies in Multiple Sclerosis.",
+    "date": "2027 Jan",
+    "journal": "Neurology(R) neuroimmunology & neuroinflammation",
+    "authors": [
+      "De Matteis E",
+      "Martin R",
+      "Muraro PA"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a chronic autoimmune disorder of the CNS characterized by aberrant immune responses that drive neuroinflammation and neurodegeneration. The central role of adaptive immunity in MS pathogenesis makes T and B cells key targets for immunomodulatory and immunosuppressive therapies, including lympho-depleting therapies. Established lympho-depleting approaches include autologous hematopoietic stem cell transplantation (AHSCT), alemtuzumab, cladribine, and anti-CD20 monoclonal antibodies, while chimeric antigen receptor T-cell therapies targeting B cells and/or plasma cells are emerging as experimental strategies. Lympho-depleting therapies deplete T-cell and B-cell populations to different extents, leading to distinct quantitative and qualitative changes across the innate and adaptive immune compartments. Shared effects include suppression of proinflammatory immune populations and relative expansion of regulatory subsets, whereas the degree of immune renewal seems to differ across therapies. In particular, AHSCT is the only therapy associated with near-complete T-cell and B-cell repertoire renewal, but its efficacy compared with the other lympho-depleting therapies remains to be established. Ongoing head-to-head studies comparing AHSCT with other lympho-depleting therapies are expected to clarify relative efficacy, mechanisms of action, and immunologic correlates of clinical response. The aim of this review is to summarize the available evidence on the immunologic mechanisms of lympho-depleting therapies, including their qualitative and quantitative effects on the innate and adaptive immune compartments and on T-cell and B-cell repertoires, and to discuss how these changes might relate to the extent and durability of clinical response.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131465/"
+  },
+  {
+    "pmid": "43131464",
+    "title": "Frequency and Relevance of IgG, IgM, and IgA Antibodies Against Proteolipid Protein 1 in Patients With CNS Demyelinating Syndromes.",
+    "date": "2027 Jan",
+    "journal": "Neurology(R) neuroimmunology & neuroinflammation",
+    "authors": [
+      "Fonseca EG",
+      "Serafim AB",
+      "Sepulveda M",
+      "Guasp M",
+      "Guerra V",
+      "Ascunce M",
+      "Caballero E",
+      "Olivé-Cirera G",
+      "Kisel BR",
+      "Cabrera-Maqueda JM",
+      "Martinez-Hernandez E",
+      "Llufriu S",
+      "Blanco Y",
+      "Graus F",
+      "Dalmau JO",
+      "Saiz A",
+      "Armangué T",
+      "Sabater L"
+    ],
+    "abstract": "The frequency of proteolipid protein 1 antibodies (PLP1-abs) in CNS acquired demyelinating syndromes (ADS) varies between studies. We aimed to investigate: (1) whether lipids coexpression is required to detect PLP1-abs using live cell-based assays (CBAs) and (2) their frequency, distribution across ADS subtypes, isotype profile, and clinical relevance. Samples from an exploratory cohort (cohort 1; 227 patients with ADS) and 184 controls were analyzed for IgG, IgM, and IgA PLP1-abs using a CBA of PLP1 coexpressed with lipid microdomains (CBA1). Positive samples and 90 random negatives were retested using a CBA expressing PLP1 alone (CBA2). Given complete agreement with CBA1 and greater simplicity, CBA2 was applied to a confirmatory cohort (cohort 2; 293 patients with ADS) and used to assess complement-dependent cytotoxicity (CDC). Patients had multiple sclerosis (MS), myelin oligodendrocyte antibody-associated disease (MOGAD), AQP4-IgG-positive neuromyelitis optica spectrum disorder (AQP4+NMOSD), or double-seronegative ADS. CBA1 was positive in 20/227 (9%) patients with ADS and 1/184 (<1%) controls. CBA2 detected all 21 positives and none of the CBA1-negatives cases, indicating that lipid coexpression is not required. Cohort 2 showed similar PLP1-abs isotypes and distribution across ADS subtypes. In pooled analysis (n = 520), PLP1-abs were identified in 70 (13%) patients with ADS: 43/169 (25%) MOGAD, 17/85 (20%) double-seronegative ADS, 10/226 (4%) MS, and 0/40 (0%) AQP4+NMOSD ( PLP1-abs are reliably detected by CBA without lipid coexpression and are predominantly IgM. They occur more frequently in MOGAD, followed by double-seronegative ADS and MS. Although their presence does not define a distinct clinical phenotype, their identification in 20% of double-seronegative ADS supports their potential value as a diagnostic biomarker in an otherwise diagnostically challenging group.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131464/"
+  },
+  {
     "pmid": "43014980",
     "title": "Central Nervous System Inflammatory and Infectious Disease.",
     "date": "2027 Feb",
@@ -264,6 +307,45 @@
     "abstract": "Reactive astrocytes are drivers of neuroinflammation and neuronal injury, yet the mechanisms sustaining their phenotypes remain incompletely understood. Mixed lineage kinase domain-like protein (MLKL), the terminal executor of necroptosis, has been implicated in non-lytic functions; however, its role in astrocyte reactivity remains unknown. Here, using in vitro systems, mouse models of neuroinflammation and Alzheimer's disease, and human neurodegenerative disease datasets, we show that conditioned medium from activated microglia upregulates MLKL in mouse astrocytes and human iPSC-derived astrocytes, with C3-associated inflammatory gene signatures. siRNA-mediated Mlkl silencing reduced astrocyte-mediated neuronal toxicity, IL-6 and TNF-α secretion, and inflammatory programs encompassing cytokines, chemokines, complement, inflammasome, and NF-κB/JAK-STAT signaling. MLKL upregulation occurred without increased cell death or detectable MLKL or RIPK3 phosphorylation and was not prevented by the RIPK3 inhibitor GSK872, supporting independence from canonical necroptotic signaling. Transcriptomic and ultrastructural analyses linked MLKL to mitochondrial homeostasis: Mdivi-1 attenuated inflammatory gene induction, whereas MLKL depletion mitigated mitochondrial morphological alterations. In vivo, MLKL was enriched in C3-positive reactive astrocytes following intracerebroventricular LPS injection and in 5 × FAD mice. Across single-nucleus RNA-sequencing datasets of Alzheimer's disease, Huntington's disease, multiple sclerosis, and Parkinson's disease, MLKL-high astrocytes exhibited inflammatory and reactive transcriptional programs. These findings implicate MLKL in inflammatory astrocyte reactivity and astrocyte-mediated neurotoxicity through a mechanism distinct from canonical RIPK3-MLKL necroptotic signaling, highlighting non-necroptotic MLKL functions and potential therapeutic relevance in neurological disorders.",
     "category": "Безопасность лечения",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43122467/"
+  },
+  {
+    "pmid": "43131496",
+    "title": "Effectiveness and Safety of Cladribine Tablets in RRMS After First-Line DMTs: CLAD CROSS Real-World Study.",
+    "date": "2027 Feb",
+    "journal": "Neurology. Clinical practice",
+    "authors": [
+      "Maniscalco GT",
+      "Kułakowska A",
+      "Celius EG",
+      "Gobbi C",
+      "Mendes MI",
+      "Antonakopoulou A",
+      "Sayegh S",
+      "Colli S",
+      "Grigoryan B",
+      "Deftereos SN",
+      "Grigoriadis N"
+    ],
+    "abstract": "Cladribine, a synthetic purine nucleoside analogue approved for the treatment of highly active relapsing multiple sclerosis (MS), exhibited sizable reductions in annualized relapse rate (ARR) and MRI disease activity and delay disability progression. However, participants enrolled in pivotal trials were either treatment naïve or switched from injectable drugs. Hence, we evaluated the efficacy of cladribine tablets in patients who switched from oral and injectable first-line disease-modifying therapies (DMTs) to cladribine tablets. The CLAD CROSS study is a prospective, noninterventional, multicenter Phase IV study conducted across 61 sites in 6 European countries. Patients were enrolled according to the decision of the treating physician and followed for 24 months postinitiation of cladribine tablets treatment. Data on ARR, disability progression, safety, quality of life, and treatment satisfaction were collected through routine clinical visits. Two hundred fifty-six patients were enrolled, with a median follow-up duration of 24.4 months. The study demonstrated a considerable reduction in ARR from 1.14 at baseline to 0.04 in year 2 ( CLAD CROSS provides real-world evidence supporting the effectiveness and safety of cladribine tablets in patients with relapsing-remitting multiple sclerosis transitioning from first-line DMTs. The observed decline in ARR, with stable disability scores and high adherence, highlights the role of cladribine tablets in current MS treatment. ClinicalTrials.gov ID NCT04934800. First Submitted: 2021-06-17. Study Start (Actual): 2019-12-10.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131496/"
+  },
+  {
+    "pmid": "43128930",
+    "title": "Nanocarrier-based nose-to-brain drug delivery for multiple sclerosis: current advances and therapeutic perspectives.",
+    "date": "2027 Feb",
+    "journal": "Cytotechnology",
+    "authors": [
+      "Sharma T",
+      "Kaur S",
+      "Sharma JB",
+      "Sharma SK",
+      "Wahab S",
+      "Kapoor DU"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a chronic immune-mediated neurodegenerative disorder characterized by neuroinflammation, demyelination, and progressive axonal damage, while effective therapy remains constrained by the blood-brain barrier (BBB), which limits central nervous system drug delivery. Although current disease-modifying therapies reduce relapse frequency and delay disease progression, they are associated with limited brain targeting, systemic adverse effects, and poor long-term adherence. Nasal-to-brain administration has surfaced as a viable non-invasive approach that circumvents the blood-brain barrier via olfactory and trigeminal routes, facilitating the direct conveyance of medicines to the brain. This critique thoroughly examines the anatomical and physiological foundations of intranasal drug administration, transport processes, and constraints.Particular emphasis is placed on advanced nanocarrier platforms, including polymeric nanoparticles, nanostructured lipid carriers, nanoemulsions, polymeric micelles, and extracellular vesicles, highlighting their ability to improve drug solubility, stability, mucoadhesion, controlled release, and brain targeting. Recent preclinical evidence demonstrates enhanced brain bioavailability, reduced systemic toxicity, improved remyelination, neuroprotection, and immunomodulation following nanocarrier-mediated intranasal delivery. The evaluation moreover discusses translational obstacles, regulatory factors, and prospects related to stimuli-responsive nanocarriers and AI-assisted formulation development. In aggregate, the utilisation of nanocarrier-facilitated nose-to-brain transport signifies a hopeful approach for enhancing multiple sclerosis treatment and expediting the practical use of targeted neurotherapies. These innovations might revolutionise the management of diseases in the future. Nanocarrier-enabled nasal delivery is presented as a way to transport drugs to the brain for multiple sclerosis. The olfactory and trigeminal pathways lead to the brain, while the systemic pathway leads to the bloodstream. Listed advantages include bypassing the blood-brain barrier, rapid onset, non-invasive administration, and reduced systemic exposure and side effects. Proposed outcomes include improved brain drug delivery and efficacy, reduced relapse and inflammation, neuroprotection, reduced demyelination, and better quality of life.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128930/"
   },
   {
     "pmid": "42965793",
@@ -4505,6 +4587,22 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43087799/"
   },
   {
+    "pmid": "43131133",
+    "title": "Breaking new ground: nanocarrier-based strategies for neurodegenerative and neuroinflammatory disorders.",
+    "date": "2026 Nov 4",
+    "journal": "The Journal of pharmacy and pharmacology",
+    "authors": [
+      "Mehta D",
+      "Kumar D",
+      "Dhiman S",
+      "Singh TG",
+      "Kumar M"
+    ],
+    "abstract": "Neurological disorders represent a major global health burden and include progressive conditions such as Alzheimer's disease, Parkinson's disease, Huntington's disease, and multiple sclerosis. Their treatment remains challenging because the blood-brain barrier (BBB) and blood-cerebrospinal fluid barrier restrict the delivery of many therapeutic agents to the central nervous system (CNS). This review evaluates nanocarrier-based strategies developed to overcome these barriers and improve therapeutic delivery in neurodegenerative and neuroinflammatory disorders. A structured literature search was performed using PubMed, Scopus, Web of Science, ScienceDirect, SpringerLink, and Google Scholar for studies published between 1993 and 2026. Relevant peer-reviewed research and review articles were screened and analysed according to disease, nanocarrier type, therapeutic payload, administration route, experimental model, targeting mechanism, pharmacokinetics, safety, and therapeutic outcomes. Polymeric, lipid-based, inorganic, magnetic, and biomimetic nanocarriers demonstrated potential to improve drug solubility, stability, controlled release, BBB transport, brain accumulation, and cellular uptake. Preclinical studies reported improvements in oxidative stress, neuroinflammation, pathological protein aggregation, neuronal injury, and behavioural outcomes, with disease-specific findings involving amyloid-β and tau pathology, α-synuclein-associated pathology, mutant huntingtin aggregation, synaptic dysfunction, and demyelination. Nanocarriers offer versatile approaches for CNS drug delivery; however, most evidence remains preclinical. Long-term safety, immunogenicity, biodistribution, clearance, manufacturing reproducibility, scalability, and regulatory considerations require further investigation before clinical translation.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131133/"
+  },
+  {
     "pmid": "43108223",
     "title": "Natalizumab treatment continuum in RRMS: a systematic review and meta-analysis of cessation risks and dosing strategies.",
     "date": "2026 Nov 30",
@@ -4517,19 +4615,6 @@
     "abstract": "Natalizumab is a high-efficacy therapy for relapsing-remitting multiple sclerosis (RRMS). While extended interval dosing (EID) may reduce progressive multifocal leukoencephalopathy (PML) risk, optimizing post-cessation outcomes remains critical for long-term management. To compare the efficacy and safety of natalizumab standard interval dosing (SID) versus EID and to quantify relapse and disability risk after cessation in adults with RRMS. We conducted a systematic review and meta-analysis (PROSPERO: CRD420251103014) following PRISMA guidelines. MEDLINE, Cochrane Library, ClinicalTrials.gov, and other sources (2015-2025) were searched for randomized controlled trials and observational studies. Primary outcomes were annualized relapse rate (ARR) and disability progression; secondary outcomes included PML incidence and post-cessation relapse. Risk of bias was assessed using Cochrane RoB 2.0 and ROBINS-I. Data were synthesized narratively or via meta-analysis, with evidence certainty graded using GRADE. Twenty-eight studies (n = 47,987) were included. Pooled relapse risk within 12 months of cessation was 41.7% (95% CI 30.6 to 53.6%) based on 4 studies (n = 861); sensitivity analysis excluding the outlier (Weinstock-Guttman 2016) showed 36.8%. Narrative synthesis of ARR (9 studies) showed no consistent SID versus EID difference (median difference 0.00). Meta-analysis of PML risk (3 studies) found no significant difference (RR 0.70, 95% CI 0.20-2.54). Disability outcomes were too heterogeneous for meta-analysis. Evidence certainty was low for most outcomes. Natalizumab cessation carries a high relapse risk. No consistent efficacy difference between EID and SID was identified, although formal equivalence or non-inferiority was not tested; relapse rates underscore the importance of planning discontinuation.",
     "category": "Безопасность лечения",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43108223/"
-  },
-  {
-    "pmid": "43113024",
-    "title": "A systems biology framework for deciphering cell-type-specific ubiquitin-proteasome dysregulation in multiple sclerosis.",
-    "date": "2026 Nov 30",
-    "journal": "Brain research",
-    "authors": [
-      "Singh N",
-      "Kumar P"
-    ],
-    "abstract": "Multiple sclerosis (MS) is a chronic inflammatory and neurodegenerative disease in which the cell-specific molecular mechanisms driving neurodegeneration remain poorly understood. Although impaired protein homeostasis has been implicated in disease progression, its organization across distinct central nervous system (CNS) cell populations has not been systematically investigated. Here, we performed a secondary integrative single-nucleus transcriptomic analysis of publicly available human post-mortem brain samples investigating cell-type-specific differential expression, functional enrichment, Ubiquitin proteasome system (UPS) module profiling, composite biomarker prioritization, receiver operating characteristic (ROC) validation, genetic enrichment, and Cell Vulnerability Index (CVI) and Proteostasis Failure Index (PFI) analyses to characterize UPS-associated transcriptional remodelling in MS. Mature and glutamatergic neurons exhibited the greatest transcriptional burden (>2,500 differentially expressed genes), whereas a conserved proteotoxic stress signature was observed across all major CNS cell types. Protein folding, unfolded protein response, and chaperone-mediated proteostasis were consistently upregulated, while oxidative phosphorylation, translation, and proteasomal degradation pathways were broadly suppressed, indicating coordinated collapse of the proteostasis network. Composite biomarker analysis identified HSPA1B, BAG3, HSPA1A, DNAJB1, and HSPB1 as the most robust UPS-associated transcriptional signatures, several of which demonstrated reproducible discriminatory patterns in an independent MS transcriptomic cohort. UPS-associated differentially expressed genes showed significant enrichment within established MS susceptibility loci, while CVI/PFI analyses identified immune and endothelial cells exhibiting comparatively strong stress-associated transcriptional signatures. Together, this study conveys a comprehensive cell-type-resolved system and network biology framework identifying UPS/proteostasis-associated transcriptional remodelling across major CNS population in MS, providing candidate molecular signatures for subsequent functional and experimental validation.",
-    "category": "Диагностика и биомаркеры",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43113024/"
   },
   {
     "pmid": "43112730",
@@ -5460,6 +5545,42 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43110469/"
   },
   {
+    "pmid": "43126110",
+    "title": "AI-driven identification of novel NLRP3 inflammasome inhibitors using machine learning, molecular dynamics simulations, and biological validation.",
+    "date": "2026 Nov 27",
+    "journal": "Computer methods and programs in biomedicine",
+    "authors": [
+      "Kaur H",
+      "Wani MA",
+      "Kotra T",
+      "Shafeeq A",
+      "Rayees S",
+      "Ahmed Z",
+      "Nargotra A"
+    ],
+    "abstract": "The NLRP3 inflammasome plays an important role in neuroinflammation associated with several central nervous system disorders, including Alzheimer's disease, Parkinson's disease, and multiple sclerosis. This study aimed to identify potential NLRP3 inhibitors using machine learning, molecular docking, molecular dynamics simulations, in silico ADMET analysis, and experimental evaluation. A curated dataset of 621 experimentally validated NLRP3 inhibitors was used to develop five machine learning classification models: Decision Tree, K-Nearest Neighbors, Support Vector Machine, Random Forest, and AdaBoost Decision Tree. The Boruta algorithm identified 29 informative molecular descriptors for model development. The best-performing models were used to screen 2,173 CSIR IIIM synthetic compounds, yielding 467 potential hits. Molecular docking, 500 ns molecular dynamics simulations, and MM/GBSA binding free energy calculations were used to prioritize candidate compounds targeting the NLRP3 NACHT domain. Selected compounds were also assessed using in silico ADMET analysis. Their effects on IL -1β release and cytotoxicity were evaluated in LPS/ATP- stimulated J774A.1 macrophages. Random Forest and AdaBoost Decision Tree achieved test accuracies of 87.17% and 88.24%, respectively. Virtual screening identified 467 potential hits, of which five compounds showed favorable binding stability during the initial molecular dynamics simulations. IS00220 and IS01457 reduced IL-1β release in J774A.1 macrophages without detectable cytotoxicity under the tested conditions. These findings indicate preliminary cellular anti-inflammatory activity. This study combines machine learning, molecular docking, molecular dynamics simulations, ADMET profiling, and cellular assays to identify compounds for further investigation as potential NLRP3 inhibitors. IS00220 and IS01457 require further target-specific validation and pharmacological studies to establish their mechanism of action and relevance to neuroinflammation-associated central nervous system disorders.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126110/"
+  },
+  {
+    "pmid": "43125752",
+    "title": "From IL-17 to inflammatory signaling networks in multiple sclerosis: Cytokine crosstalk, neuroinflammation, and remyelination failure.",
+    "date": "2026 Nov 27",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Khaleghinejad SH",
+      "Mirzaeinia S",
+      "Mohammadian A",
+      "Farashah MSG",
+      "Lotfi M",
+      "Shahcheraghi SH",
+      "Guo S"
+    ],
+    "abstract": "Multiple sclerosis (MS) involves interconnected immune and central nervous system (CNS) inflammatory responses that drive demyelination, neuroaxonal injury, and inadequate repair. Although interleukin-17 (IL-17) is implicated in experimental autoimmune encephalomyelitis (EAE) and inflammatory MS lesions, its pathogenic functions cannot be interpreted independently of other mediators. This review integrates the IL-23/Th17/IL-17 axis with IL-1β, IL-6, tumor necrosis factor (TNF)-α, interferon (IFN)-γ, and granulocyte-macrophage colony-stimulating factor (GM-CSF). We distinguish receptor-specific mechanisms-such as IL-17RA/RC-Act1-TRAF6-from convergence on NF-κB, MAPK, and JAK/STAT transcriptional programs. We then consider how these pathways influence immune-cell differentiation, CNS barriers, astrocyte and microglial activation, oligodendrocyte-lineage vulnerability, and remyelination. An evidence-based synthesis highlights important discrepancies between EAE perturbations, human observational studies, and clinical therapeutic outcomes, including the risks of broad cytokine blockade. We propose that cytokine combinations, cellular context, and disease phase-not IL-17 abundance alone-may better explain inflammatory persistence and repair failure. These ideas generate testable hypotheses for compartment-resolved biomarkers and mechanistically targeted therapies, while recognizing that their clinical utility remains to be established. This review additionally proposes a cytokine-network framework in which IL-17-associated inflammatory effects are interpreted alongside IL-1β, IL-6, IL-23, TNF-α, IFN-γ, and GM-CSF. Their receptor-specific pathways converge on NF-κB-, MAPK-, and JAK/STAT-dependent programs, with important differences among immune, endothelial, glial, and oligodendrocyte-lineage cells. Distinguishing experimental causality from clinical evidence may clarify why targeting individual cytokines has not consistently translated into benefit in MS.",
+    "category": "Ремиелинизация и восстановление",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125752/"
+  },
+  {
     "pmid": "43099867",
     "title": "Microstructural MRI characteristics of white matter lesions are associated with clinical disability and retinal layer thicknesses in people with multiple sclerosis.",
     "date": "2026 Nov 26",
@@ -5684,6 +5805,22 @@
     "abstract": "Comorbid autoimmune disease influences disease burden in multiple sclerosis (MS), however, the prevalence of type 1 diabetes (T1D) in MS is variably reported. A systematic review and meta-analysis were performed to estimate the pooled prevalence of T1D among people with MS. Embase, Scopus, MEDLINE, and CENTRAL were searched for studies reporting T1D prevalence in MS populations, supplemented by citation searching and one institutional dataset. Prevalence was pooled using a random-effects model with logit transformation; methodological quality was appraised with the Joanna Briggs Institute checklist, and heterogeneity was explored through subgroup analyses by latitude, study design, ascertainment method, and risk of bias. Twenty-one datasets comprising 39,162 people with MS were included. The pooled prevalence of T1D was 1.0% (95% CI 0.8-1.3%), with substantial heterogeneity (I² = 79.4%). Estimates did not differ significantly by latitude, study design, or ascertainment method, but were significantly higher among high risk-of-bias studies (1.6%) than lower risk-of-bias strata (between-group p = 0.009); no significant publication bias was detected. Overall, these findings indicate that approximately 1% of people with MS have comorbid T1D. Because no non-MS comparators were included and heterogeneity was substantial, the numerically higher estimate relative to general-population Fig.s cannot establish an excess of T1D in MS. The prevalence estimate alone does not provide a basis for recommending screening for previously undiagnosed T1D in unselected MS populations, but supports clinical awareness of this comorbidity.",
     "category": "Другие исследования",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43118811/"
+  },
+  {
+    "pmid": "43125751",
+    "title": "Remote assessment of lower-extremity function in multiple sclerosis: analysis by race and age.",
+    "date": "2026 Nov 26",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Najafi P",
+      "Flores VA",
+      "Huynh TLT",
+      "Kidwell-Chandler A",
+      "Motl RW"
+    ],
+    "abstract": "Black adults with multiple sclerosis (MS) are diagnosed at younger ages and experience worse lower-extremity physical function than White adults with MS, and older adults with MS (OAMS) perform worse than younger adults with MS (YAMS). That pattern indicates a possible interaction between race and age on lower-extremity physical function in MS. This brief report examined age-related differences in lower-extremity physical function between Black and White adults with MS using the remotely administered 30-second sit-to-stand (30 s STS) test, while controlling for disability status. There were 177 White and 103 Black participants in the YAMS group (n = 280), and 241 White and 60 Black participants in the OAMS group (n = 301) who completed an online questionnaire and a remote 30 s STS via Zoom. Two-way ANOVA examined race × age effects on 30 s STS, followed by a two-way ANCOVA that controlled for disability severity (Patient-Determined Disease Steps, PDDS). The race × age interaction was non-significant (F(1577)=0.31, p = 0.58). White participants completed more repetitions in the 30 s STS than Black participants (10.6 ± 4.9 vs. 9.1 ± 4.8 repetitions; p = 0.001), and YAMS completed more than OAMS (10.8 ± 4.8 vs. 9.5 ± 5.0; p < 0.001). After adjusting for PDDS, the race effect persisted, with White participants completing more repetitions in the 30 s STS than Black participants (10.7 ± 0.9 vs. 8.9 ± 0.9; p < 0.001), whereas the age effect was no longer significant (p = 0.43). PDDS was a strong covariate (p < 0.001), and the model explained 33% of the variance in 30 s STS performance. Race, but not age nor race-by-age, was independently associated with lower-extremity physical function in MS, and White adults had better lower-extremity physical function than Black adults even after accounting for disability severity. This persistent disparity suggests that social determinants of health, rather than disability status alone, may drive differences in physical function between Black and White adults with MS.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125751/"
   },
   {
     "pmid": "42980191",
@@ -6074,6 +6211,26 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43118813/"
   },
   {
+    "pmid": "43125920",
+    "title": "Multidomain evaluation of the validity of the EDSS in children with multiple sclerosis and related disorders.",
+    "date": "2026 Nov 24",
+    "journal": "European journal of paediatric neurology : EJPN : official journal of the European Paediatric Neurology Society",
+    "authors": [
+      "Buijze MSJ",
+      "van der Vlugt WMC",
+      "Kuijpers E",
+      "Molenaar S",
+      "Quist MA",
+      "van den Berg S",
+      "Bruijstens AL",
+      "Toussaint-Duyster LCC",
+      "Neuteboom RF"
+    ],
+    "abstract": "The Extended Disability Status Scale (EDSS) is the cornerstone of disability assessment in demyelinating disease, yet what it truly measures or fails to detect in children remains poorly understood. To evaluate the validity of the EDSS in an early, low-disability cohort of children with multiple sclerosis (MS) and other acquired demyelinating syndromes (ADS). Using data from a Dutch prospective cohort, we decomposed the EDSS into its functional system (FS) scores, assessed the contribution of FS cerebral, examined correlations between EDSS and functional domains, and quantified impairment rates for children with EDSS below 2.0. The analysis included 113 children (MS:40, Myelin oligodendrocyte glycoprotein antibody-associated disease [MOGAD]:58, seronegative ADS:15). The median EDSS score was 1.5 (IQR 1.0-2.0). FS cerebral inflated EDSS scores in 35% of children. EDSS correlated significantly with motor performance (r = -0.31, p = 0.02), driven by MS, but not with cognition (r = -0.11, p = 0.34). EDSS also correlated with fatigue, mood and quality of life. In children with low EDSS, cognitive impairment (14/39), reduced muscle strength (9/24) and significant fatigue (child-reported: 5/25, parent-reported: 9/28) were common. The EDSS retains validity as a measure of disability in pediatric MS. At low EDSS scores, the association with disability may be weaker.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125920/"
+  },
+  {
     "pmid": "43074497",
     "title": "Associations of a posteriori dietary patterns with multiple sclerosis odds and related Clinical outcomes: a NutriGrade-assessed systematic review and meta-analysis.",
     "date": "2026 Nov 23",
@@ -6429,6 +6586,19 @@
     "abstract": "The World Health Organization recommends 150-300 min/week of moderate-to-vigorous physical activity (MVPA) for adults, including persons with multiple sclerosis (PwMS), to prevent and manage cardiometabolic diseases. However, evidence specific to PwMS is limited, and it is unclear whether the favourable associations between MVPA and cardiometabolic health observed in the general population also extend to PwMS. This study compared cardiometabolic risk markers, vascular function, and cardiorespiratory fitness between PwMS and healthy controls (HC) matched for MVPA, and examined dose-response relationships with MVPA. Forty-two PwMS (relapsing-remitting) and 37 HC were matched for age, sex, BMI, and accelerometer-measured MVPA, and stratified into high- and low-MVPA groups based on the sample median (≥32 min/day). Outcomes included blood pressure, insulin sensitivity, circulating lipids, fat mass, a continuous cardiometabolic risk score, central arterial stiffness, endothelial function, and cardiorespiratory fitness. Overall, PwMS and HC did not differ in any outcomes. However, high-MVPA participants had lower diastolic blood pressure, better insulin sensitivity and lipid profiles, lower cardiometabolic risk scores, reduced central arterial stiffness, and higher cardiorespiratory fitness than low-MVPA participants (p < 0.05). MVPA was an independent predictor of these outcomes (R²=6-28%, p < 0.05), irrespective of MS status (mild relapsing-remitting MS vs HC), disability or MS duration. MVPA is strongly associated with a more favourable cardiometabolic health profile in ambulatory PwMS with mild disability and high sedentary time, consistent with general population observations. Longitudinal or interventional studies are needed to confirm causality.",
     "category": "Симптомы и прогрессирование",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43084981/"
+  },
+  {
+    "pmid": "43125753",
+    "title": "Neuropathic pain treatment in multiple sclerosis: Bridging the gap between clinical guidelines and patient-centred outcomes.",
+    "date": "2026 Nov 21",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Alcántara Montero A",
+      "Holguera Palacios A"
+    ],
+    "abstract": "",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125753/"
   },
   {
     "pmid": "43022365",
@@ -10171,6 +10341,170 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43008258/"
   },
   {
+    "pmid": "43132333",
+    "title": "A mature regulatory dendritic cell state is associated with tissue-specific T cell interaction landscapes during experimental autoimmune encephalomyelitis.",
+    "date": "2026 Dec 3",
+    "journal": "Experimental neurology",
+    "authors": [
+      "Si W",
+      "Jiang Q",
+      "Zhu G",
+      "Yang G"
+    ],
+    "abstract": "Dendritic cells (DCs) are central regulators of immune responses in autoimmune diseases such as multiple sclerosis (MS) and its animal model, experimental autoimmune encephalomyelitis (EAE). However, the heterogeneity of DC subsets across tissues and their functional roles in shaping T cell responses during autoimmune inflammation remain incompletely understood. Here, we performed integrative single-cell RNA sequencing analysis of DCs across the spleen, lung, and bone marrow at the peak of EAE, providing a cross-tissue perspective on DC heterogeneity that has not previously been described in EAE. We identified a distinct CCR7",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43132333/"
+  },
+  {
+    "pmid": "43132281",
+    "title": "Naturally occurring diterpenoids in immune-mediated inflammatory diseases: Mechanisms, therapeutic potential, and translational perspectives.",
+    "date": "2026 Dec 3",
+    "journal": "Fitoterapia",
+    "authors": [
+      "Yue X",
+      "Zhou F",
+      "Ding K",
+      "Wang M",
+      "Du J",
+      "Xu J",
+      "Zhang W",
+      "Zhang J"
+    ],
+    "abstract": "The incidence of immune-mediated inflammatory diseases (IMIDs), including rheumatoid arthritis, inflammatory bowel disease, and inflammatory skin disorders, has steadily increased, posing a growing global health burden. Although current therapeutic strategies have improved disease management, their clinical application is limited by suboptimal efficacy and significant adverse effects. Consequently, developing safer, more effective therapeutic agents remains an urgent priority. Diterpenoids, characterized by their diverse carbon skeletons and potent immunomodulatory activities, have emerged as promising natural products for treating IMIDs. However, previous reviews have primarily focused on individual diseases or specific diterpenoids, and a comprehensive overview across IMIDs is lacking. This review summarizes recent advances in diterpenoid-based interventions for six major categories of IMIDs: rheumatoid arthritis, inflammatory bowel disease, inflammatory skin disorders, multiple sclerosis, systemic lupus erythematosus, and asthma. Particular attention is given to representative compounds, including tanshinone IIA, triptolide, andrographolide, and oridonin, and their effects on immune cell homeostasis, inflammatory signaling pathways, and tissue protection. We also discuss their therapeutic efficacy and the molecular mechanisms underlying immune regulation and inflammatory signaling. This review provides a comprehensive reference for future mechanistic studies and facilitates the basic research and clinical translation of diterpenoid-based therapeutics for IMIDs.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43132281/"
+  },
+  {
+    "pmid": "43130965",
+    "title": "No Place Like Home? A Micro-Costing Study of Hospital-Based Intravenous Versus Home-Based Subcutaneous Treatment Administration in Multiple Sclerosis.",
+    "date": "2026 Dec 3",
+    "journal": "PharmacoEconomics - open",
+    "authors": [
+      "van Hezik-Wester VJ",
+      "Palsma E",
+      "Bouvy W",
+      "Hengstman GJD",
+      "Nijsse B",
+      "Okkersen K",
+      "Zeinstra E",
+      "Kanters TA"
+    ],
+    "abstract": "Relapsing-remitting multiple sclerosis is commonly treated with disease-modifying therapies (DMTs) that differ in route of administration, treatment setting, and dosing interval. This study estimated treatment administration time and costs for three DMTs in the Netherlands. A micro-costing study was conducted in five treatment centers among patients receiving hospital-based intravenous (IV) natalizumab or ocrelizumab, or home-based subcutaneous (SC) ofatumumab. Data were collected using case report forms, patient questionnaires, and site surveys. Healthcare resource use (healthcare professional [HCP] time, medication, consumables, pre-treatment blood tests, facility use, overhead) and non-healthcare resource use (travel, informal care, productivity losses) were valued in accordance with Dutch guidelines. A total of 114 patients were included: 40 received ocrelizumab, 33 natalizumab, and 41 ofatumumab. Per administration, mean time investments for patients, caregivers and HCPs were 502, 132 and 50 minutes for ocrelizumab, 244, 77 and 39 minutes for natalizumab, and 7, 1, and 4 minutes for ofatumumab, respectively (excluding HCP and caregiver time related to pre-treatment blood tests). Healthcare costs were highest for hospital-based therapies, amounting to €465 for ocrelizumab and €177 for natalizumab, whereas home-based ofatumumab incurred healthcare costs of €6. After adding non-healthcare costs, total administration-related societal costs were €673, €277 and €10, respectively. Administration-related time and costs varied substantially between DMTs and can accumulate to meaningful differences in patient, healthcare system and societal burden over the course of treatment. By integrating these findings into healthcare planning and economic evaluations, decision makers can better assess the implications of treatment administration for healthcare resource use and societal costs.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130965/"
+  },
+  {
+    "pmid": "43130908",
+    "title": "Effects of combined laterality recognition, motor imagery, and mental rotation training on mental rotation ability and upper-extremity function in relapsing-remitting multiple sclerosis: a randomized controlled trial.",
+    "date": "2026 Dec 3",
+    "journal": "Acta neurologica Belgica",
+    "authors": [
+      "Benli̇ ET",
+      "Kurul R",
+      "Soykasap M",
+      "Şentürk Suna B",
+      "Kaya Benli̇ T",
+      "Bakkal T",
+      "Aydın Türkoğlu Ş"
+    ],
+    "abstract": "The aim of this study was to examine the effects of a combined laterality recognition, motor imagery, and mental rotation training program on mental rotation ability and upper extremity function in individuals with relapsing-remitting multiple sclerosis (RRMS). Fifty-six individuals were included in this study and were randomized equally into intervention and control groups. Both groups received 30 min of conventional physiotherapy three days per week for six weeks. The intervention group additionally received 15 min of laterality recognition, motor imagery, and mental rotation training, while the control group received 15 min of active visual attention training. The primary outcome measure was the Purdue Spatial Visualization Test: Rotations (PSVT-R). Secondary outcomes included fine motor dexterity, motor imagery ability, grip strength, task-based upper extremity performance, perceived manual ability, and cognitive processing speed. The intervention group demonstrated significantly higher PSVT-R scores than the control group (p = .005). Among the secondary outcomes, significant between-group differences favoring the intervention group were observed for NHPT, KVIQ, and SDMT (all p < .001), which remained significant after Holm adjustment. The ABILHAND difference (p = .040) did not remain significant after adjustment (adjusted p = .120). No significant between-group differences were observed in grip strength or ARAT. Adding combined laterality recognition, motor imagery, and mental rotation training to conventional physiotherapy improved mental rotation performance compared with conventional physiotherapy combined with active visual-attention training. Exploratory secondary findings also suggested benefits in imagery ability, fine motor dexterity, and cognitive processing speed. These findings suggest that the combined training program may be a complementary approach to upper extremity rehabilitation in RRMS. Retrospectively registered at ClinicalTrials.gov. Trial Registration Number (TRN): NCT07749690.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130908/"
+  },
+  {
+    "pmid": "43130808",
+    "title": "The global burden of multiple sclerosis, 1990-2021: A systematic analysis for the Global Burden of Disease Study 2021.",
+    "date": "2026 Dec 3",
+    "journal": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology",
+    "authors": [
+      "Kim JE",
+      "Kim YS",
+      "Kim M",
+      "Park S",
+      "Yon DK",
+      "Song TJ",
+      "Shin JI",
+      "Smith L"
+    ],
+    "abstract": "The Global Burden of Diseases, Injuries, and Risk Factors Study (GBD) 2021 that estimates across 21 regions and 204 countries from 1990 to 2021, were analysed to update global burden of multiple sclerosis (MS). DisMod-MR 2 · 1, a Bayesian meta-regression tool, was used for epidemiological modelling. Estimates for prevalence, disability-adjusted life years (DALYs), death, incidence, years of healthy life lost due to disability (YLDs), and years of life lost (YLLs) were provided. In 2021, the global prevalence count was 1,887,767.51 (95% uncertainty interval (UI) 1,688,654.28 to 2,113,707.79), corresponding to an age-standardised prevalence rate of 22.17 (95% UI 19.77 to 24.82) per 100,000. The total count of DALYs was 973,298.27 (95% UI 838,209.85 to 1,133,291.25) and death was 16302.19 (95% UI 15,357.18 to 17,039.51). The burden of MS was greater in females than in males and was highest in the middle age group (45-64 years) regardless of sex. There was a positive correlation between Socio-demographic Index (SDI) and age-standardised rates of prevalence, DALYs, and death at both the regional and national levels. The global burden of MS remains substantial, with increasing absolute case numbers despite relatively stable age-standardized prevalence and declining age-standardized DALYs and mortality rates. Regional and SDI-based disparities highlight the need for informed health resource planning.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130808/"
+  },
+  {
+    "pmid": "43130747",
+    "title": "Predictors of home practice in behavioral interventions for pain in multiple sclerosis.",
+    "date": "2026 Dec 3",
+    "journal": "Rehabilitation psychology",
+    "authors": [
+      "Mistretta EG",
+      "Skirgaudas E",
+      "Turner AP",
+      "Day MA",
+      "Jensen MP",
+      "Alschuler KN",
+      "Ehde DM"
+    ],
+    "abstract": "Psychological interventions such as mindfulness-based cognitive therapy (MBCT) and cognitive behavioral therapy (CBT) are effective for pain management in multiple sclerosis (MS), but treatment response varies widely. At-home skills practice is important for mastering treatment content. This study examined factors predicting at-home practice in people with MS and chronic pain and whether predictors varied as a function of treatment condition. In this secondary data analysis of a comparative effectiveness trial, people with MS were randomized to 8 weeks of once per week sessions of MBCT or CBT. Weekly at-home practice (number of days practiced) was assessed in the MBCT and CBT groups ( During the first half of treatment (Weeks 1-4), higher baseline pain intensity predicted more days of practice, whereas higher pain interference predicted fewer days of practice. During the second half (Weeks 5-8), progressive MS disease course was associated with less practice. Higher dispositional mindfulness by midtreatment predicted fewer days of practice, moderated by group: Participants in MBCT with higher dispositional mindfulness practiced less, with no such effect in CBT. The findings suggest that both health and psychological factors predict at-home skills practice in psychological interventions for pain in MS and highlight several candidate mechanisms for adaptive tailoring of interventions for MS pain. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130747/"
+  },
+  {
+    "pmid": "43130674",
+    "title": "Effects of 7 Months of Treatment with Intermittent Negative Pressure on Spasticity, Pain and Quality of Life in People with Multiple Sclerosis: An Open-Label, Single-Arm Extension of a Randomized Controlled Trial.",
+    "date": "2026 Dec 3",
+    "journal": "Neurology and therapy",
+    "authors": [
+      "Nørregaard J",
+      "Hoel H",
+      "Mathiesen I",
+      "Haghighi S",
+      "Kierkegaard M",
+      "Piehl F",
+      "Blinkenberg M",
+      "Myhr KM"
+    ],
+    "abstract": "Spasticity and pain are common in multiple sclerosis (MS), and pharmacological treatment is often limited by insufficient effect or side effects. This study investigated the effects of 7 months of treatment with intermittent negative pressure (INP) on spasticity, pain and quality of life (QoL) in people with MS. In this open-label, single-arm extension study, patients with MS who self-reported spasticity ≥ 4 and pain and completed a 4-week randomized trial of INP (- 10 mmHg or - 40 mmHg) were offered - 40 mmHg INP for 1 h daily for an additional 6 months. Spasticity, pain, sleep disturbance and fatigue were reported weekly on a numeric rating scale (NRS). Modified Ashworth Scale Lower Limb Muscle Tone-6 (MAS LLMT-6), Multiple Sclerosis Impact Scale (MSIS-29), Hospital Anxiety and Depression Scale (HADS) and walking tests were recorded at baseline and after 7 months. Of 41 patients, 29 (71%) completed the 7-month follow-up. Spasticity (estimated change per week - 0.05; 95% CI [- 0.07, - 0.03]; p < 0.001), pain (- 0.02; 95% CI [- 0.04, - 0.01]; p < 0.001) and sleep disturbance (- 0.02; 95% CI [- 0.04, - 0.005]; p = 0.02) decreased significantly. MSIS-29 physical (mean change - 7.9; 95% CI [- 12.4, - 3.4]; p = 0.001) and psychological scores (- 8.0; 95% CI [- 13.9, - 2.2]; p = 0.009) and HADS-anxiety (- 1.7; 95% CI [- 2.7, - 0.6]; p = 0.003) improved, whereas HADS-depression, MAS LLMT-6 and walking tests did not change. In this open-label extension study, treating one leg with INP for 1 h daily for 7 months was associated with significant reductions in self-reported spasticity and pain and improved QoL in patients with MS. ClinicalTrials.gov identifier, NCT05562453.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130674/"
+  },
+  {
+    "pmid": "43130551",
+    "title": "2009 Pandemic A/H1N1 Influenza Vaccination in Pregnancy and Autoimmune Outcomes in Offspring: A Retrospective Cohort Study.",
+    "date": "2026 Dec 3",
+    "journal": "American journal of epidemiology",
+    "authors": [
+      "Killam S",
+      "Fell DB",
+      "Hawken S",
+      "Thampi N",
+      "Corsi DJ",
+      "Yoo S",
+      "Gravel CA"
+    ],
+    "abstract": "Few studies have investigated influenza vaccination in pregnancy and health outcomes in childhood. We conducted a population-based retrospective cohort study using the provincial birth registry linked to health administrative data from Ontario, Canada to study autoimmune disease risk in offspring and 2009 pandemic monovalent A/H1N1 influenza vaccination during pregnancy. Live-born infants from November 2, 2009, to October 31, 2010, were followed to nine years of age, and eight autoimmune outcomes were evaluated: diabetes, juvenile idiopathic arthritis, vasculitis, immune thrombocytopenia (ITP), Sjogren syndrome, inflammatory bowel disease, celiac disease, multiple sclerosis, and a composite outcome. Hazard ratios (HR) and 95% confidence intervals (CI) were estimated using inverse probability-of-treatment weighted Cox regression. Among 107,147 births, 33,257 (31%) were born to a mother vaccinated during pregnancy. Most common outcomes were celiac disease (incidence rate (IR) 6.6 per 10,000 person-years (PY)) and ITP (IR 5.6 per 10,000 PY). Compared with unexposed children, no increased risks were associated with A/H1N1 influenza vaccination during pregnancy and offspring: celiac disease (adjusted HR 1.13 [95% CI 0.93-1.38]), ITP (aHR 1.16 [95% CI 0.94-1.44]) or other autoimmune outcomes. These results contribute to the limited evidence on the safety of influenza vaccination during pregnancy reinforcing immunization policies that prioritize pregnant people.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130551/"
+  },
+  {
+    "pmid": "43128156",
+    "title": "Disrupted time-varying brain functional connectivity contributes to clinical disability and cognitive dysfunction in pediatric multiple sclerosis.",
+    "date": "2026 Dec 3",
+    "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+    "authors": [
+      "Margoni M",
+      "Valsasina P",
+      "Mercuri M",
+      "Mistri D",
+      "Moiola L",
+      "Torri Clerici V",
+      "Filippi M",
+      "Rocca MA"
+    ],
+    "abstract": "The mechanisms underlying functional brain reorganization in pediatric multiple sclerosis remain poorly understood. To explore time-varying functional connectivity in pediatric multiple sclerosis patients and its association with clinical disability, cognitive impairment, and structural brain damage. Ninety-five pediatric multiple sclerosis patients and 24 healthy controls underwent neurological, neuropsychological, and 3.0 T brain magnetic resonance imaging assessments. Sliding-window estimated time-varying functional connectivity within the basal ganglia network, default-mode network, sensorimotor network, and executive and language networks, using seed-voxel correlation. Twenty-three patients were cognitively impaired, defined by impairment on at least two tests assessing different cognitive domains. Compared with healthy controls, patients showed Bonferroni-corrected reduced time-varying functional connectivity in the basal ganglia network, executive, and language networks. Reduced frontal time-varying functional connectivity within the basal ganglia network was associated with higher T2-hyperintense white matter lesion volume ( Reduced brain network dynamics may reflect decreased temporal flexibility and more rigid functional connectivity patterns, contributing to clinical disability and cognitive impairment in pediatric multiple sclerosis.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128156/"
+  },
+  {
     "pmid": "43105776",
     "title": "Exposome-guided precision neurorehabilitation: A scoping review of biology, circuits, exposure, and recovery.",
     "date": "2026 Dec 22",
@@ -10200,6 +10534,50 @@
     "abstract": "Fingolimod (FTY720), approved for relapsing forms of multiple sclerosis, is a sphingosine-1-phosphate receptor modulator. The direct effects of its active metabolite, fingolimod (S)-phosphate [FTY720-(S)-P], on male reproductive cells remain poorly characterised. We investigated mitochondrial function, oxidative stress, autophagy-associated responses, and apoptotic signalling in immortalised mouse TM3 Leydig cells. Viability was assessed by MTT assay. Sub-cytotoxic concentrations (0.6, 0.8, and 1.2 µM) were examined by flow cytometry for apoptosis, intracellular reactive oxygen species (ROS), mitochondrial mass, mitochondrial membrane potential (ΔΨm), and acidic vesicular organelles. Apoptosis- and oxidative stress-related gene expression was assessed by RT-qPCR. Effects of N-acetylcysteine (NAC; 5 mM) on ROS were also examined. FTY720-(S)-P caused concentration-dependent cytotoxicity (72-h IC",
     "category": "Безопасность лечения",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43125481/"
+  },
+  {
+    "pmid": "43131837",
+    "title": "The glymphatic-meningeal lymphatic axis: A new frontier in brain immune surveillance and disease.",
+    "date": "2026 Dec 2",
+    "journal": "Journal of neuroimmunology",
+    "authors": [
+      "Maraqah J"
+    ],
+    "abstract": "The glymphatic-meningeal lymphatic axis is an integrated brain fluid-clearance and neuroimmune pathway that links metabolic waste removal with peripheral immune surveillance. Its dysfunction may become increasingly important with aging, when impaired glymphatic transport, loss of perivascular AQP4 polarization, cerebrovascular alterations, and reduced meningeal lymphatic drainage converge with chronic low-grade neuroinflammation (inflammaging). This narrative review summarizes the organization and physiological regulation of the glymphatic-meningeal lymphatic axis and examines its role in brain aging and neurological disease. Evidence from experimental and human studies is discussed across Alzheimer's disease, Parkinson's disease, multiple sclerosis, AQP4-IgG-seropositive neuromyelitis optica spectrum disorder, ischemic stroke, cerebral small vessel disease, CNS infection, traumatic brain injury, and brain tumors, with emphasis on altered waste clearance, protein accumulation, immune trafficking, and neuroinflammatory signaling. Candidate therapeutic strategies under experimental investigation include VEGF-C/VEGFR3-mediated lymphangiogenesis, exercise, sleep optimization, neuromodulation, and photobiomodulation, although most mechanistic and interventional evidence remains preclinical. Major translational challenges include the absence of standardized human biomarkers, methodological limitations of DTI-ALPS and dynamic contrast-enhanced MRI, species differences, and limited longitudinal clinical evidence. DTI-ALPS is treated throughout as an indirect, glymphatic-related diffusion marker rather than a measure of glymphatic flow, and evidence is graded by level (cell/in-vitro, animal causal, cross-sectional human, longitudinal human, and clinical intervention) so that mechanistic inference in animal models is not conflated with human disease evidence. Overall, the glymphatic-meningeal lymphatic axis represents a promising mechanistic framework connecting aging, impaired brain clearance, neuroimmune dysregulation, and neurological disease, but further longitudinal and interventional studies are required to establish its clinical relevance and therapeutic potential.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131837/"
+  },
+  {
+    "pmid": "43125921",
+    "title": "Real-world application of the 2024 McDonald criteria in pediatric multiple sclerosis.",
+    "date": "2026 Dec 2",
+    "journal": "European journal of paediatric neurology : EJPN : official journal of the European Paediatric Neurology Society",
+    "authors": [
+      "Meirson H",
+      "Bartolomeo S",
+      "Niry D",
+      "Hausman-Kedem M",
+      "Ben-Sira L",
+      "Kolb H",
+      "Hacohen Y",
+      "Pratt LT"
+    ],
+    "abstract": "The 2024 McDonald criteria extend multiple sclerosis (MS) diagnosis to radiologically isolated syndrome (RIS), add the optic nerve as a fifth topography, and incorporate the central vein sign (CVS) and kappa free light chains. Pediatric data remain limited. We retrospectively identified children referred with suspected MS to a tertiary pediatric MS center between 2018 and 2025. Patients with acute disseminated encephalomyelitis, or with positive myelin oligodendrocyte glycoprotein or aquaporin-4 antibodies, were excluded. The 2017 and 2024 criteria were applied to identical baseline and follow-up data, with 2017-based diagnosis at follow-up as the reference standard. Of 45 patients, 37 were included. At baseline, 33/37 (89.2%) fulfilled the 2024 criteria versus 28/37 (75.7%) the 2017 criteria. The five additional patients comprised four with RIS who met dissemination in space together with CVS in ≥50% of eligible lesions (n = 2) or cerebrospinal fluid oligoclonal bands (n = 2), and one with a clinically isolated syndrome and CVS in ≥50% of eligible lesions. At follow-up, 36/37 (97.3%) fulfilled the 2024 versus 31/37 (83.8%) the 2017 criteria; one further 2024-only diagnosis relied on optic nerve involvement. At baseline, the 2024 criteria showed higher sensitivity (93.5% vs 90.3%) but lower specificity (71.4% vs 100.0%); all four 2024 false positives had RIS without fulfilling the 2017 criteria during follow-up. Time to diagnosis did not differ significantly. The 2024 criteria increase diagnosis at first assessment, mainly through RIS applicability and the CVS. The gain is smaller than in adults, reflecting the high sensitivity of the 2017 criteria in pediatric MS. Whether RIS diagnoses represent earlier recognition or over-diagnosis requires longer follow-up.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125921/"
+  },
+  {
+    "pmid": "43113024",
+    "title": "A systems biology framework for deciphering cell-type-specific ubiquitin-proteasome dysregulation in Multiple Sclerosis.",
+    "date": "2026 Dec 1",
+    "journal": "Brain research",
+    "authors": [
+      "Singh N",
+      "Kumar P"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a chronic inflammatory and neurodegenerative disease in which the cell-specific molecular mechanisms driving neurodegeneration remain poorly understood. Although impaired protein homeostasis has been implicated in disease progression, its organization across distinct central nervous system (CNS) cell populations has not been systematically investigated. Here, we performed a secondary integrative single-nucleus transcriptomic analysis of publicly available human post-mortem brain samples investigating cell-type-specific differential expression, functional enrichment, Ubiquitin proteasome system (UPS) module profiling, composite biomarker prioritization, receiver operating characteristic (ROC) validation, genetic enrichment, and Cell Vulnerability Index (CVI) and Proteostasis Failure Index (PFI) analyses to characterize UPS-associated transcriptional remodelling in MS. Mature and glutamatergic neurons exhibited the greatest transcriptional burden (>2,500 differentially expressed genes), whereas a conserved proteotoxic stress signature was observed across all major CNS cell types. Protein folding, unfolded protein response, and chaperone-mediated proteostasis were consistently upregulated, while oxidative phosphorylation, translation, and proteasomal degradation pathways were broadly suppressed, indicating coordinated collapse of the proteostasis network. Composite biomarker analysis identified HSPA1B, BAG3, HSPA1A, DNAJB1, and HSPB1 as the most robust UPS-associated transcriptional signatures, several of which demonstrated reproducible discriminatory patterns in an independent MS transcriptomic cohort. UPS-associated differentially expressed genes showed significant enrichment within established MS susceptibility loci, while CVI/PFI analyses identified immune and endothelial cells exhibiting comparatively strong stress-associated transcriptional signatures. Together, this study conveys a comprehensive cell-type-resolved system and network biology framework identifying UPS/proteostasis-associated transcriptional remodelling across major CNS population in MS, providing candidate molecular signatures for subsequent functional and experimental validation.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43113024/"
   },
   {
     "pmid": "43116552",
@@ -10283,6 +10661,18 @@
     "abstract": "Central nervous system disorders are coming to be seen more and more as disorders of deregulated immunity and programmed cell death, whereby inflammatory signaling and programmed cell death pathways come together to promote neurodegeneration and neuroinflammation. In these, the NF, B, type I IFN 1 and PANoptotic cell death are the main regulatory hubs that are interlinked and that critically determine CNS pathology. NF, B acts as a master transcriptional regulator of pro-inflammatory cytokines, chemokines, and survival genes, thus leading both innate and adaptive immune responses in microglia, astrocytes, neurons, and infiltrating immune cells. At the same time, IFN, I signaling, which is typically linked with antiviral defense, has multiple functions in the CNS, such as regulating neuroimmune activation, synaptic integrity, and neuronal survival. Long-lasting or abnormal IFN, I responses have been blamed for chronic neuroinflammation, interferonopathies, and progressive neurodegenerative diseases. More recently, it has become clear that PANoptosisa coordinated inflammatory cell death program that integrates apoptosis, pyroptosis, and necroptosisrepresents a major NF, B and IFN, I signaling pathway in the CNS. PANoptotic complexes (PANoptosomes) serve as molecular platforms that detect infectious, inflammatory, and sterile danger signals, which subsequently result in caspase activation, gasdermin-mediated membrane rupture, and MLKL-driven necrosis. In neurodegenerative and neuroinflammatory disorders, overactivation of PANoptotic processes leads to neuronal loss, glial malfunction, breakdown of the BBB exacerbation of cytokine storms. This review comprehensively and mechanistically covers the interaction of NF, B, IFN, I signaling cascades, and PANoptotic cell death in the pathogenesis of the CNS. Their functions in major neurological disorders, such as neurodegenerative diseases, viral encephalitis, multiple sclerosis, ischemic injury, and neurodevelopmental inflammatory syndromes, are illustrated. Last but not least, we point out drugs in the pipeline that focus on the NF, BIFN, and PANoptosis signaling axes and discuss their potential for disease modification and precision neuroimmunomodulation in CNS disorders.",
     "category": "Причины и механизмы РС",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43117476/"
+  },
+  {
+    "pmid": "43125754",
+    "title": "Methodological and analytical considerations in meta-analyses of non-invasive brain stimulation combined with physical exercise in multiple sclerosis: Comment on Usman et al. (2027).",
+    "date": "2026 Dec 1",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Khalil MH"
+    ],
+    "abstract": "Usman et al. (2027) recently meta-analyzed randomized controlled trials of non-invasive brain stimulation combined with physical exercise in multiple sclerosis. Cross-checking the forest plots and summary tables against the primary trials identified four methodological and reporting issues: (1) anatomical target misclassifications for Baroni et al. (2022) and Mori et al. (2011) across Figs. 4c, 6, 7a, and 7b; (2) combining change-from-baseline scores with post-intervention values in standardized mean difference (SMD) models (Figs. 3a, 4c, 7a, and 7b), including Timed Up and Go (TUG) outcomes measured identically in seconds; (3) undisclosed conversions of skewed medians and interquartile ranges in Akbari et al. (2025) alongside high leverage of Akbari et al. (2024, 2025) on heterogeneity; and (4) minor count discrepancies across text, Table 4b, and forest plots. Exact RevMan 5 re-analysis shows that analyzing TUG as mean difference shifts M1 tDCS to statistical significance (MD = -0.63 s, p = 0.039, I² = 0%), whereas excluding Akbari et al. (2024, 2025) eliminates balance heterogeneity (I²: 58% to 0%) and renders cerebellar balance effects non-significant (SMD = 0.58, p = 0.15).",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125754/"
   },
   {
     "pmid": "42918252",
@@ -12994,5 +13384,129 @@
     "abstract": "Multiple sclerosis (MS) is characterized by inflammatory activity and neurodegeneration; disease-modifying therapies incompletely address progression. Exercise is established for symptomatic benefit and has been proposed as an adjunct disease-modifying strategy, but review-level evidence is fragmented. Objective: To synthesize and appraise systematic-review evidence on structured exercise or physical activity for disease activity/progression, safety, and inflammatory/immune and neurobiomarker outcomes in adults with MS. This umbrella review followed PRISMA 2020 and PRIOR; PubMed, Web of Science Core Collection, Embase, Cochrane Database of Systematic Reviews, Scopus, and SPORTDiscus were searched from inception to 8 October 2026. Eligible units were systematic reviews, meta-analyses, network meta-analyses, and dose-response meta-analyses. Two reviewers independently selected reviews, extracted data, and assessed methodological quality (AMSTAR 2), primary-study overlap (corrected covered area, CCA), and certainty (GRADE or CINeMA). Estimates were classified by estimand, and only comparisons of exercise with non-exercise comparators informed conclusions about intervention effects. Because biomarker clusters had high or very high overlap and source estimates were heterogeneous, no umbrella-level pooling was performed. Twenty-two reviews (2014-2026) were included. In trials reporting safety outcomes, no increased risk of relapse (RR 0.95, 95% CI 0.61-1.48) or serious adverse events (RR 1.05, 95% CI 0.62-1.80) was detected, although both intervals were wide, and any adverse event was more frequent but imprecise (RR 1.40, 95% CI 0.90-2.19). Against non-exercise controls, BDNF was higher after chronic training (SMD 0.78, 95% CI 0.27-1.28), and one meta-analysis reported lower TNF-α, interferon-γ, and interleukin-17. NfL decreased within exercise arms (SMD -0.55; not an intervention effect), and controlled trials were inconsistent (one small trial favorable, two larger trials null). No effect on relapse, EDSS (SMD 0.02, 95% CI -0.40 to 0.44), or MRI outcomes was shown; MSFC improved in three small trials (very low certainty). All reviews had low or critically low AMSTAR 2 confidence, and certainty was low for two outcomes and very low for 19. Current review-level evidence does not indicate an increased risk of relapse or serious adverse events associated with exercise in adults with MS. Exercise may modulate selected biomarkers, but the available evidence does not demonstrate a disease-modifying effect. https://www.crd.york.ac.uk/PROSPERO/, identifier CRD420261410063.",
     "category": "Безопасность лечения",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43115194/"
+  },
+  {
+    "pmid": "43131301",
+    "title": "Sciatic nerve microstructural alterations in relapsing-remitting multiple sclerosis assessed using a unified-readout multi-parametric quantitative MRI protocol: A pilot study.",
+    "date": "2026",
+    "journal": "PloS one",
+    "authors": [
+      "Boonsuth R",
+      "Calvi A",
+      "Tur C",
+      "Shatila M",
+      "Collorone S",
+      "Battiston M",
+      "Grussu F",
+      "Kanber B",
+      "Prados F",
+      "Samson RS",
+      "Wheeler-Kingshott CAMG",
+      "Yiannakas MC"
+    ],
+    "abstract": "Multiple sclerosis (MS) primarily affects the central nervous system (CNS), but involvement of the peripheral nervous system has also been reported. Advances in magnetic resonance neurography and quantitative magnetic resonance imaging (qMRI) enable non-invasive assessment of peripheral nerve microstructure, although their application in MS remains limited. In this prospective, cross-sectional pilot study, we investigated sciatic nerve microstructural characteristics in patients with relapsing-remitting MS (RRMS) using a multi-parametric qMRI protocol and examined these findings alongside lumbosacral spinal cord and brain imaging measures and clinical disability. Twenty-six patients with RRMS and 24 healthy controls underwent MRI of the sciatic nerve, lumbosacral enlargement, and brain. Sciatic nerve qMRI included diffusion tensor and kurtosis imaging, quantitative magnetisation transfer (qMT), and T1 relaxometry. Group differences and associations with clinical measures were assessed using regression models adjusted for relevant demographic factors. Compared with healthy controls, patients with RRMS showed reduced qMT-derived bound pool transverse relaxation time (T2B) in the sciatic nerve, which remained significant after correction for the false discovery rate (FDR). The reduction in T2B also persisted in exploratory analyses adjusting for selected CNS imaging measures. A between-group difference in sciatic nerve fractional anisotropy (FA) and an association between FA and performance on the 25-Foot Timed Walk Test were also observed; however, neither finding survived FDR correction and both should be interpreted cautiously. These findings demonstrate the feasibility of advanced multi-parametric qMRI of the sciatic nerve in RRMS and suggest peripheral microstructural alterations that warrant validation in larger, longitudinal studies.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131301/"
+  },
+  {
+    "pmid": "43129444",
+    "title": "Pharmacogenetics of disease-modifying therapies in multiple sclerosis: current evidence and emerging markers.",
+    "date": "2026",
+    "journal": "Frontiers in immunology",
+    "authors": [
+      "Floris M",
+      "Zoroddu E",
+      "Fenu G",
+      "Idda ML",
+      "Mourou S",
+      "Bezzini D",
+      "Lorefice L"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a chronic, immune-mediated neurological disorder for which a variety of disease-modifying therapies (DMTs) with distinct mechanisms of action are now available. However, interindividual variability in drug response remains a significant clinical challenge. This narrative review aims to provide a comprehensive synthesis of the current evidence on pharmacogenetic markers associated with MS treatment response and toxicity, incorporating recent pharmacogenomic literature. Based on data from the ClinPGx curated database and recent pharmacogenomic literature, pharmacogenetic variants associated with altered drug response were identified and categorized by phenotype and level of evidence. CYP2C9 haplotypes represent the only pharmacogenetic marker with regulatory actionability, guiding siponimod dosing. Recent larger studies identified MAP3K1 (rs2053696) as a genome-wide significant predictor of glatiramer acetate response, and HLA-A*03:01 as a clinically relevant marker enabling personalized choice between glatiramer acetate and interferon-β. For interferon-β, HLA haplotypes predict formulation-specific immunogenicity with high accuracy, while SLC9A9 represents a validated efficacy predictor. For anti-CD20 therapies, FCGR3A V158F (rs396991) is emerging as a class-level pharmacogenetic determinant of B-cell depletion. Pharmacogenetics holds real promise for personalizing DMT selection in MS. Future integration of pharmacogenetic testing into clinical practice, supported by larger and more diverse cohorts, could support more effective and safer treatment strategies for individuals with MS.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129444/"
+  },
+  {
+    "pmid": "43129306",
+    "title": "Spinal cord T(1) relaxometry at disease onset is associated with subsequent cord atrophy in multiple sclerosis.",
+    "date": "2026",
+    "journal": "Therapeutic advances in neurological disorders",
+    "authors": [
+      "Andelova M",
+      "Krasensky J",
+      "Disselhorst J",
+      "Ravano V",
+      "Piredda GF",
+      "Uher T",
+      "Vodehnalová K",
+      "Horakova D",
+      "Lizrova Preiningerova J",
+      "Maréchal B",
+      "Kober T",
+      "Vaneckova M"
+    ],
+    "abstract": "Spinal cord (SC) pathology is a major contributor to disability in multiple sclerosis (MS), yet early predictors of subsequent SC volume loss remain limited. Quantitative T To investigate whether baseline SC microstructure is associated with subsequent SC volume loss and whether it provides information beyond conventional brain and SC MRI biomarkers. In this retrospective single-center observational study, 44 patients with newly diagnosed relapsing-remitting MS underwent baseline MRI, including brain MP2RAGE-based T 9 of 44 patients exhibited accelerated 6-year SC volume loss. Baseline SC microstructure (higher SC T1 relaxation times) was associated with greater 6-year SC volume loss after adjustment for age, sex, and baseline SC volume ( Baseline upper-cervical SC microstructure derived from brain MP2RAGE is associated with 6-year SC volume loss in early MS and provides complementary information beyond several conventional MRI measures. These findings support quantitative SC T",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129306/"
+  },
+  {
+    "pmid": "43128793",
+    "title": "Use of artificial intelligence chatbots as a source of multiple sclerosis information: a survey of people with multiple sclerosis and healthcare professionals.",
+    "date": "2026",
+    "journal": "Frontiers in neurology",
+    "authors": [
+      "Vejrychová S",
+      "Šrotová I",
+      "Mičánek A",
+      "Rous M",
+      "Vachová M",
+      "Havrdová EK",
+      "Horáková D",
+      "Hradílek P",
+      "Ovesná P",
+      "Adamová B"
+    ],
+    "abstract": "Artificial intelligence (AI) chatbots are increasingly used to access health information, but their use for multiple sclerosis (MS)-related information among people with MS (pwMS) and healthcare professionals (HCPs) remains insufficiently characterised. This study aimed to characterise their use, factors associated with AI chatbot use, and self-reported information verification in these groups. This multicentre cross-sectional study included adult pwMS and HCPs involved in their care. Data were collected using a purpose-designed survey. Overall, 757 pwMS (median age 45 years; 69.9% women) and 122 HCPs (median age 44.5 years; 80.3% women) participated. AI chatbots were used by 26.3% of pwMS and 39.3% of HCPs. Among pwMS, use was associated with younger age (OR = 0.96, AI chatbots are commonly used for MS-related information by both pwMS and HCPs. Targeted education can promote critical appraisal, appropriate verification, and awareness of the limitations and risks of AI-generated health information.",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128793/"
+  },
+  {
+    "pmid": "43128559",
+    "title": "Early bone mineral density changes in treatment-naïve clinically isolated syndrome and relapsing-remitting multiple sclerosis.",
+    "date": "2026",
+    "journal": "Frontiers in endocrinology",
+    "authors": [
+      "Mercan Sarıdaş F",
+      "Sarıdaş F",
+      "Özkaya G",
+      "Koç ER",
+      "Cander S",
+      "Öz Gül Ö"
+    ],
+    "abstract": "Low bone mineral density (BMD), osteopenia, osteoporosis, and fracture risk are increasingly recognized in multiple sclerosis, but data on early bone loss remain limited. We aimed to assess low BMD prevalence in newly diagnosed, treatment-naïve clinically isolated syndrome or relapsing-remitting multiple sclerosis (CIS/RRMS) patients and explore associations with clinical features and cerebrospinal fluid (CSF) immune markers. This retrospective study included 76 treatment-naïve patients with CIS/RRMS who underwent dual-energy X-ray absorptiometry and CSF analysis. Patients with comorbidities, medication use, or major exposures potentially affecting BMD were excluded. Lumbar spine, femoral neck, and total femur BMD, T-scores, and Z-scores were evaluated, with BMD adjusted for age, sex, and body mass index. Associations with clinical onset characteristics, biochemical variables, and CSF immune markers were analyzed. The mean age was 32.9±9.52 years, and the mean baseline Expanded Disability Status Scale score was 1.29±0.89. BMD below the expected range for age was detected in 12 patients (15.8%). Femoral neck Z-score was nominally lower in patients with optic neuritis involvement at onset, while adjusted lumbar BMD was nominally higher in patients with an IgG index <0.7(p=0.037). However, these exploratory associations did not remain significant after correction. Bone health may be affected from the early stages of CIS/RRMS, even in treatment-naïve patients with low disability and limited confounding factors. The regional differences observed between the femoral and lumbar sites, together with the borderline nominal trends with CSF-based immunological markers, suggest that the potential relationship between early neuroinflammatory processes and bone metabolism warrants further confirmation in prospective studies.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128559/"
+  },
+  {
+    "pmid": "43128528",
+    "title": "The specificity of fatigue cerebral substrates in early multiple sclerosis-an fMRI study.",
+    "date": "2026",
+    "journal": "Frontiers in human neuroscience",
+    "authors": [
+      "Guillemin C",
+      "Geron C",
+      "Charonitis M",
+      "Beliy N",
+      "Requier F",
+      "Delrue G",
+      "Vandewalle G",
+      "Lommers E",
+      "Maquet P",
+      "Phillips C",
+      "Collette F"
+    ],
+    "abstract": "The cerebral substrates of fatigue in patients with Multiple Sclerosis (pwMS) remain incompletely understood. This study aims at exploring the functional brain substrates of fatigue in pwMS with a recent disease history. Sixteen pwMS (disease history < 5 years) and 17 matched Healthy Controls (HC) performed a N-Back task with three difficulty levels during functional MRI (fMRI) acquisitions following high vs. low cognitive fatigue induction. Measures of subjective trait and state fatigue were also recorded. Behavioral performance at the N-Back task and evolution of subjective fatigue states were analyzed by means of Bayesian repeated measures analyses of variance. fMRI data were analyzed to determine between-group differences (1) in task-related brain activity, independently of trait fatigue score; (2) in the association between trait fatigue and brain activity. Evidence toward a similar trajectory in the two groups was observed for subjective and task-related measures of fatigue following fatigue induction. No between-group difference was observed in brain activity unrelated to fatigue score. However, negative associations between trait fatigue score and brain activity were observed in pwMS, while the associations are positive in HC. Specifically, opposite associations (positive in HC and negative in pwMS) were observed in regions belonging to the Striato-Thalamo-Cortical (STC) network and the fronto-parietal cortex. Slightly different patterns of brain activity related to fatigue were observed in pwMS and HC in the STC circuitry, despite similar behavioral performance and subjective fatigue level. This is consistent with the implication of the STC loops in fatigue pathophysiology, occurring from the early stages of the disease.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128528/"
   }
 ]

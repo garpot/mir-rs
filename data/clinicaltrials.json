@@ -1,5 +1,89 @@
 [
   {
+    "nct_id": "NCT07959068",
+    "title": "tsDCS for Neurological Patiens. A Clinical, Neurophysiological and Biomolecular Study.",
+    "status": "NOT_YET_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2029-12-31",
+    "last_update": "2026-12-03",
+    "interventions": [
+      "tsDCS",
+      "Sham tsDCS"
+    ],
+    "summary": "The project investigates the effects of non-invasive cervical trans-spinal direct current stimulation combined with rehabilitation therapy in patients with motor impairments caused by stroke or progressive multiple sclerosis. Its main objective is to determine whether this stimulation can amplify descending motor signals and increase spinal motoneuronal excitability to improve functional recovery of the upper limbs. The research evaluates these outcomes through clinical assessments, kinematic movement analysis, and the monitoring of blood biomarkers associated with neural plasticity and oxidative stress.",
+    "url": "https://clinicaltrials.gov/study/NCT07959068"
+  },
+  {
+    "nct_id": "NCT07472413",
+    "title": "Alternate Pre-med in Anti-Cluster of Differentiation 20 (CD20) Pilot Project",
+    "status": "NOT_YET_RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2027-01-01",
+    "last_update": "2026-12-03",
+    "interventions": [
+      "Cetirizine",
+      "Diphenhydramine"
+    ],
+    "summary": "The purpose of this study is to assess and compare how well multiple sclerosis (MS) patients tolerate cetirizine versus diphenhydramine as a pre-medication before receiving anti-CD20 infusion therapy of ocrelizumab, ublituximab or rituximab. The study will also compare the safety of cetirizine versus diphenhydramine as a pre-medication for preventing infusion reactions in MS patients receiving anti-CD20 infusion therapy.",
+    "url": "https://clinicaltrials.gov/study/NCT07472413"
+  },
+  {
+    "nct_id": "NCT04806568",
+    "title": "MS-NEUROPLAST: Neuroplasticity of Cortical Areas Induced by Cognitive Training in Patients With Multiple Sclerosis",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2020-12-01",
+    "last_update": "2026-12-03",
+    "interventions": [
+      "Cognitive Training",
+      "Monitoring of daily activity"
+    ],
+    "summary": "This clinical study aims to identify MS related beneficial plasticity and by contrast maladaptive reorganization in combination with elements of daily functional status as a response to a cognitive training program",
+    "url": "https://clinicaltrials.gov/study/NCT04806568"
+  },
+  {
+    "nct_id": "NCT07167680",
+    "title": "Fall Prevention Among People With Spinal Cord Injury and Multiple Sclerosis Who Use Wheelchairs and Scooters",
+    "status": "RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-09-01",
+    "last_update": "2026-12-03",
+    "interventions": [
+      "Individualized reduction of falls (iROLL)",
+      "Stopping Elderly Accidents, Deaths & Injuries (STEADI)"
+    ],
+    "summary": "The research team is conducting a study to determine if a fall prevention program designed specifically for people who use wheelchairs and scooters can help people better prevent and manage falls compared to the standard of care.\n\nThis study will compare two groups of participants:\n\n1. One group will use the iROLL-O+ app, which offers personalized fall prevention tools and strategies.\n2. The other group will receive fall prevention information from a well-known program developed by the Centers for Disease Control and Prevention (CDC), called STEADI, which stands for Stopping Elderly Accidents, Deaths, and Injuries.\n\nThis study includes adults living with Spinal Cord Injury (SCI) or Multiple Sclerosis (MS) who use a wheelchair or scooter every day. The research team aims to determine which approach is more effective in reducing falls and improving confidence in performing daily activities.",
+    "url": "https://clinicaltrials.gov/study/NCT07167680"
+  },
+  {
+    "nct_id": "NCT03659981",
+    "title": "Grey Matter Damage at the Earliest Phase of Multiple Sclerosis : a Longitudinal 7T MRI Study",
+    "status": "COMPLETED",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2018-12-20",
+    "last_update": "2026-12-03",
+    "interventions": [
+      "MRI 7T"
+    ],
+    "summary": "The present study is an opportunity to assess grey matter damage at the earliest phase of Multiple Sclerosis (MS) allowing to a better understanding of its origins and its impact and disease severity. This study is a preliminary longitudinal study to precisely depict the kinetic of grey matter damage and the links with disease aggravation. Thirty MS patients without time and spatial dissemination criteria (only one symptomatic MRI lesion detected) but with oligoclonal bands detected on cerebro spinal fluid analysis will be included for a monocentric transversal MRI study at 7T to assess grey matter injury. Clinical and neuropsychological assessments will be performed in the population the same day of a multi-parametric MRI. A longitudinal clinical and MRI follow up will be performed during 2 years.",
+    "url": "https://clinicaltrials.gov/study/NCT03659981"
+  },
+  {
     "nct_id": "NCT07844070",
     "title": "A Study of Disease Modifying Therapy Use in Women With Multiple Sclerosis Before, During, and After Pregnancy",
     "status": "COMPLETED",
@@ -71,6 +155,59 @@
     ],
     "summary": "To collect, preserve, and/or distribute annotated biospecimens and associated medical data to institutionally approved, investigator-directed biomedical research to discover and develop new treatments, diagnostics, and preventative methods for specific and complex conditions.",
     "url": "https://clinicaltrials.gov/study/NCT05635266"
+  },
+  {
+    "nct_id": "NCT06782490",
+    "title": "A Study to Evaluate the Efficacy, Safety and Tolerability of BMS-986368 in Participants With Multiple Sclerosis Spasticity",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-06-05",
+    "last_update": "2026-12-02",
+    "interventions": [
+      "BMS-986368",
+      "Placebo"
+    ],
+    "summary": "The purpose of this study is to evaluate the efficacy, safety, and tolerability of BMS-986368 in participants with Multiple Sclerosis Spasticity",
+    "url": "https://clinicaltrials.gov/study/NCT06782490"
+  },
+  {
+    "nct_id": "NCT06083753",
+    "title": "Study to Evaluate the Safety and Efficacy of PIPE-307 in Subjects With Relapsing-Remitting Multiple Sclerosis",
+    "status": "COMPLETED",
+    "phase": [
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2023-11-06",
+    "last_update": "2026-12-02",
+    "interventions": [
+      "PIPE-307 Dose A",
+      "PIPE-307 Dose B",
+      "Placebo"
+    ],
+    "summary": "This is a randomized, double-blind study of PIPE-307 or placebo in subjects with relapsing-remitting multiple sclerosis. Subjects will be randomized into 1 of 3 separate cohorts (1:1:1 randomization ratio, PIPE-307 Dose A:PIPE-307 Dose B: Placebo) for a total duration of approximately 30 weeks.",
+    "url": "https://clinicaltrials.gov/study/NCT06083753"
+  },
+  {
+    "nct_id": "NCT04586010",
+    "title": "A Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared With Teriflunomide in Relapsing Multiple Sclerosis (RMS)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2021-03-17",
+    "last_update": "2026-12-02",
+    "interventions": [
+      "Fenebrutinib",
+      "Teriflunomide",
+      "Placebo"
+    ],
+    "summary": "A study to evaluate the efficacy and safety of fenebrutinib on disability progression and relapse rate in adult participants with RMS. Eligible participants will be randomized in a 1:1 ratio to receive either fenebrutinib or teriflunomide. At the end of the double-blind treatment (DBT) phase (after disclosure of the DBT results), the Sponsor will determine whether or not to initiate the open-label extension (OLE) phase of the study.",
+    "url": "https://clinicaltrials.gov/study/NCT04586010"
   },
   {
     "nct_id": "NCT07673354",
@@ -152,6 +289,25 @@
     ],
     "summary": "This study aims to investigate the clinical value of multinuclear magnetic resonance imaging (MRI) in patients with central nervous system autoimmune diseases, including multiple sclerosis (MS), neuromyelitis optica spectrum disorder (NMOSD), myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD), acute disseminated encephalomyelitis (ADEM), and autoimmune encephalitis.\n\nConventional MRI plays an important role in diagnosing and monitoring these diseases, but it has limitations in detecting subtle tissue injury and assessing changes in brain metabolism. Multinuclear MRI, including sodium-23 MRI (23Na MRI), phosphorus-31 magnetic resonance spectroscopy (31P MRS), and hyperpolarized xenon-129 MRI (129Xe MRI), may provide additional information about brain tissue sodium levels, energy metabolism, and tissue microenvironment.\n\nThis prospective, single-center study plans to enroll 100 patients with central nervous system autoimmune diseases. Participants will undergo conventional MRI and multinuclear MRI examinations according to the study protocol. Hyperpolarized 129Xe MRI will be performed only in eligible participants following appropriate safety assessments.\n\nMRI findings will be analyzed in relation to disease activity, neurological impairment, and clinical characteristics. Participants will be followed up at 3, 6, and 12 months after enrollment.\n\nThe study aims to explore the potential value of multinuclear MRI in lesion detection, assessment of tissue injury, evaluation of disease activity, monitoring of treatment response, and prediction of long-term neurological outcomes.",
     "url": "https://clinicaltrials.gov/study/NCT07966426"
+  },
+  {
+    "nct_id": "NCT07142291",
+    "title": "PHENOGENE-1A (Cromolyn) Treatment in Patients With Mild to Moderate ALS",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-11-25",
+    "last_update": "2026-12-01",
+    "interventions": [
+      "Cromolyn Sodium (34.2 mg BID)",
+      "Cromolyn Sodium (17.1 mg BID)",
+      "Placebo",
+      "Riluzole (100 mg)"
+    ],
+    "summary": "The purpose of this study is to test the effects of PHENOGENE-1A, which is the treatment under investigation in this study. This research will investigate if PHENOGENE-1A can help people with ALS by measuring their function using the ALS Functional Rating Scale Revised (ALSFRS-R), measuring lung function using pulmonary function tests (PFTs), such as forced vital capacity (FVC), and measuring neuro-inflammatory biomarkers in the blood.",
+    "url": "https://clinicaltrials.gov/study/NCT07142291"
   },
   {
     "nct_id": "NCT07932262",
@@ -419,6 +575,20 @@
     "url": "https://clinicaltrials.gov/study/NCT07964060"
   },
   {
+    "nct_id": "NCT07827586",
+    "title": "Non-interventional Study of Subcutaneous Ocrelizumab in Persons With Relapsing-Remitting Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2026-09-23",
+    "last_update": "2026-11-30",
+    "interventions": [
+      "Ocrelizumab"
+    ],
+    "summary": "The main purpose of the study is to assess patient-reported satisfaction with subcutaneous (s.c.) ocrelizumab administration in participants with relapsing-remitting multiple sclerosis (RRMS) who are treatment-naive, switching from intravenous (i.v.) ocrelizumab to s.c. ocrelizumab, or switching from a prior disease-modifying therapy (DMT) to s.c. ocrelizumab.",
+    "url": "https://clinicaltrials.gov/study/NCT07827586"
+  },
+  {
     "nct_id": "NCT04130997",
     "title": "An Extension Study of Ublituximab in Participants With Relapsing Multiple Sclerosis",
     "status": "ACTIVE_NOT_RECRUITING",
@@ -512,6 +682,40 @@
     "url": "https://clinicaltrials.gov/study/NCT05849467"
   },
   {
+    "nct_id": "NCT07706114",
+    "title": "FES: Effect on Walking in the Real World and Participation in Daily Life in People With Multiple Sclerosis.",
+    "status": "ENROLLING_BY_INVITATION",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-08-26",
+    "last_update": "2026-11-27",
+    "interventions": [
+      "Use of functional electrical stimulation for extended duration on the participants' weaker limb"
+    ],
+    "summary": "Multiple sclerosis (MS) is a chronic, neurodegenerative disease and the most common cause of non- traumatic disability in young adults. Foot drop, arising from MS-induced muscle weakness, leads to impaired mobility, increased fall risk, reduced overall physical activity and reduced health-related quality of life. Functional electrical stimulation (FES) represents a revolutionary approach for addressing gait mobility challenges in MS and evolution in the technology has greatly improved its design, comfort, and functionality. Despite its proven benefits, FES is underutilized in MS clinical practice and lacks a comprehensive assessment of its long-term effectiveness and impact in real-world applications. Study objectives are to evaluate the utility of FES for improving function and real-world outcomes in people with MS (PwMS) who have gait impairments. Study design: 4-month randomized controlled trial (RCT) (n=70 PwMS) evaluating FES efficacy. Group 1: 4M FES; Group 2: 4M sham stimulation, followed by both groups: 4M FES, then 1M (no-FES) follow-up assessing carryover. We will assess gait quality, muscle function, physical activity, and FES adoption factors, with covariates including age, sex, MS severity, MS symptoms, biomechanical factors, and device usage patterns.",
+    "url": "https://clinicaltrials.gov/study/NCT07706114"
+  },
+  {
+    "nct_id": "NCT06065670",
+    "title": "Assessing Changes in Multi-parametric MRI in Patients With Acute Demyelinating Lesions Taking Clemastine Fumarate as a Myelin Repair Therapy",
+    "status": "NOT_YET_RECRUITING",
+    "phase": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2027-09-15",
+    "last_update": "2026-11-27",
+    "interventions": [
+      "Clemastine Fumarate",
+      "Placebo"
+    ],
+    "summary": "The clinical trial is intended to assess for clinical evidence of Clemastine Fumarate as a myelin repair therapy in patients with acute inflammatory injury-causing demyelination as measured by multi-parametric MRI assessments.\n\nNo reparative therapies exist for the treatment of acute demyelinating lesions. Clemastine fumarate was identified along with a series of other antimuscarinic medications as a potential remyelinating agent using the micropillar screen (BIMA) developed at the University of California, San Francisco (UCSF). Following in vivo validation, an FDA IND exemption was granted to investigate clemastine for the treatment of multiple sclerosis in the context of chronic optic neuropathy. That pilot study was recently completed and is the first randomized control trial documenting efficacy for a putative remyelinating agent for the treatment of MS. The preselected primary efficacy endpoint (visual evoked potential) was met and a strong trend to benefit was seen for the principal secondary endpoint assessing function (low contrast visual acuity). That trial number was 13-11577.\n\nThis study seeks to follow up on that study and examine clemastine fumarate's protective and reparative effects in the context of acute demyelinating brain lesions as imaged by multi-parametric MRI assessments. The investigators will be assessing the effects of clemastine fumarate as a remyelinating therapy and assessing its effect on MRI metrics of lesions found in patients with a confirmed diagnosis of acute inflammatory injury-causing demyelination.\n\nIn addition to using conventional multi-parametric MRI assessments, this study will also evaluate a new MRI technique called Ultrashort Echo Time (UTE) MRI to assess the effects of clemastine fumarate as a remyelinating therapy of acute lesions found in patients with a confirmed diagnosis of acute inflammatory injury-causing demyelination and compare it to the other assessments.",
+    "url": "https://clinicaltrials.gov/study/NCT06065670"
+  },
+  {
     "nct_id": "NCT07299019",
     "title": "A Study of Orelabrutinib in Patients With Secondary Progressive Multiple Sclerosis",
     "status": "RECRUITING",
@@ -527,23 +731,6 @@
     ],
     "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with non-active Secondary Progress MS. Patients will be treated for approximately 24 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 990 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
     "url": "https://clinicaltrials.gov/study/NCT07299019"
-  },
-  {
-    "nct_id": "NCT07959068",
-    "title": "tsDCS for Neurological Patiens. A Clinical, Neurophysiological and Biomolecular Study.",
-    "status": "NOT_YET_RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2029-12-31",
-    "last_update": "2026-11-25",
-    "interventions": [
-      "tsDCS",
-      "Sham tsDCS"
-    ],
-    "summary": "The project investigates the effects of non-invasive cervical trans-spinal direct current stimulation combined with rehabilitation therapy in patients with motor impairments caused by stroke or progressive multiple sclerosis. Its main objective is to determine whether this stimulation can amplify descending motor signals and increase spinal motoneuronal excitability to improve functional recovery of the upper limbs. The research evaluates these outcomes through clinical assessments, kinematic movement analysis, and the monitoring of blood biomarkers associated with neural plasticity and oxidative stress.",
-    "url": "https://clinicaltrials.gov/study/NCT07959068"
   },
   {
     "nct_id": "NCT07631923",
@@ -2342,20 +2529,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06922942"
   },
   {
-    "nct_id": "NCT07827586",
-    "title": "Non-interventional Study of Subcutaneous Ocrelizumab in Persons With Relapsing-Remitting Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2026-09-23",
-    "last_update": "2026-10-30",
-    "interventions": [
-      "Ocrelizumab"
-    ],
-    "summary": "The main purpose of the study is to assess patient-reported satisfaction with subcutaneous (s.c.) ocrelizumab administration in participants with relapsing-remitting multiple sclerosis (RRMS) who are treatment-naive, switching from intravenous (i.v.) ocrelizumab to s.c. ocrelizumab, or switching from a prior disease-modifying therapy (DMT) to s.c. ocrelizumab.",
-    "url": "https://clinicaltrials.gov/study/NCT07827586"
-  },
-  {
     "nct_id": "NCT06310343",
     "title": "ADAs to Alemtuzumab",
     "status": "COMPLETED",
@@ -2678,23 +2851,6 @@
     "interventions": [],
     "summary": "To establish a large, longitudinal collection of high quality samples and data from subjects with MS, selected other demyelinating diseases (Transverse Myelitis (TM), Neuromyelitis Optica (NMO) or Devic's, Acute Disseminated Encephalomyelitis (ADEM), and Optic Neuritis (ON)), and related and unrelated unaffected controls. Samples and data will be available as a shared resource to scientists researching the causes, sub-types, and biomarkers of MS and related demyelinating diseases.",
     "url": "https://clinicaltrials.gov/study/NCT00445367"
-  },
-  {
-    "nct_id": "NCT06782490",
-    "title": "A Study to Evaluate the Efficacy, Safety and Tolerability of BMS-986368 in Participants With Multiple Sclerosis Spasticity",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-06-05",
-    "last_update": "2026-10-27",
-    "interventions": [
-      "BMS-986368",
-      "Placebo"
-    ],
-    "summary": "The purpose of this study is to evaluate the efficacy, safety, and tolerability of BMS-986368 in participants with Multiple Sclerosis Spasticity",
-    "url": "https://clinicaltrials.gov/study/NCT06782490"
   },
   {
     "nct_id": "NCT05754593",
@@ -3897,23 +4053,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07847853"
   },
   {
-    "nct_id": "NCT07472413",
-    "title": "Alternate Pre-med in Anti-Cluster of Differentiation 20 (CD20) Pilot Project",
-    "status": "NOT_YET_RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-11-01",
-    "last_update": "2026-10-02",
-    "interventions": [
-      "Cetirizine",
-      "Diphenhydramine"
-    ],
-    "summary": "The purpose of this study is to assess and compare how well multiple sclerosis (MS) patients tolerate cetirizine versus diphenhydramine as a pre-medication before receiving anti-CD20 infusion therapy of ocrelizumab, ublituximab or rituximab. The study will also compare the safety of cetirizine versus diphenhydramine as a pre-medication for preventing infusion reactions in MS patients receiving anti-CD20 infusion therapy.",
-    "url": "https://clinicaltrials.gov/study/NCT07472413"
-  },
-  {
     "nct_id": "NCT07064291",
     "title": "Enhancing Self-Esteem in Patients With Multiple Sclerosis: A Randomised Controlled Trial of the Lexical Association Technique",
     "status": "RECRUITING",
@@ -4368,24 +4507,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07842731"
   },
   {
-    "nct_id": "NCT06083753",
-    "title": "Study to Evaluate the Safety and Efficacy of PIPE-307 in Subjects With Relapsing-Remitting Multiple Sclerosis",
-    "status": "COMPLETED",
-    "phase": [
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2023-11-06",
-    "last_update": "2026-09-25",
-    "interventions": [
-      "PIPE-307 Dose A",
-      "PIPE-307 Dose B",
-      "Placebo"
-    ],
-    "summary": "This is a randomized, double-blind study of PIPE-307 or placebo in subjects with relapsing-remitting multiple sclerosis. Subjects will be randomized into 1 of 3 separate cohorts (1:1:1 randomization ratio, PIPE-307 Dose A:PIPE-307 Dose B: Placebo) for a total duration of approximately 30 weeks.",
-    "url": "https://clinicaltrials.gov/study/NCT06083753"
-  },
-  {
     "nct_id": "NCT03599245",
     "title": "This is an Extension Study of the Roche P-trials to Investigate Safety and Effectiveness of Ocrelizumab in Participants With Multiple Sclerosis (MS)",
     "status": "COMPLETED",
@@ -4663,24 +4784,6 @@
     "url": "https://clinicaltrials.gov/study/NCT04031469"
   },
   {
-    "nct_id": "NCT04586010",
-    "title": "A Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared With Teriflunomide in Relapsing Multiple Sclerosis (RMS)",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2021-03-17",
-    "last_update": "2026-09-21",
-    "interventions": [
-      "Fenebrutinib",
-      "Teriflunomide",
-      "Placebo"
-    ],
-    "summary": "A study to evaluate the efficacy and safety of fenebrutinib on disability progression and relapse rate in adult participants with RMS. Eligible participants will be randomized in a 1:1 ratio to receive either fenebrutinib or teriflunomide. At the end of the double-blind treatment (DBT) phase (after disclosure of the DBT results), the Sponsor will determine whether or not to initiate the open-label extension (OLE) phase of the study.",
-    "url": "https://clinicaltrials.gov/study/NCT04586010"
-  },
-  {
     "nct_id": "NCT07829822",
     "title": "Exploring Reproductive Decision-Making Among Women With Multiple Sclerosis",
     "status": "NOT_YET_RECRUITING",
@@ -4691,23 +4794,6 @@
     "interventions": [],
     "summary": "Multiple sclerosis (MS) is a chronic disease that mainly affects young adults, including women during their reproductive years. Women with MS may face important questions and concerns related to marriage, fertility, pregnancy, childbirth, breastfeeding, motherhood, and family planning. These decisions may be influenced by concerns about MS symptoms and disability, pregnancy-related changes in the disease, medications, possible effects on the baby, and the availability of appropriate reproductive health counseling and support.\n\nThis study aims to explore reproductive decision-making among women of reproductive age living with multiple sclerosis in Assiut Governorate, Egypt. The study will examine their experiences, concerns, fertility intentions, childbearing preferences, family planning practices, and experiences related to marriage, pregnancy, breastfeeding, and motherhood. It will also assess factors that may influence reproductive decisions, including disease-related characteristics, social and demographic factors, reproductive autonomy, and partner support among married women.\n\nThe study will use a sequential explanatory mixed-methods design. The quantitative component will include eligible married women with multiple sclerosis attending selected multiple sclerosis clinics in Assiut Governorate. Information will be collected through face-to-face interviews using structured questionnaires and validated assessment tools. The quantitative findings will be used to identify important patterns and factors associated with reproductive decision-making.\n\nA qualitative component will then be conducted through in-depth interviews with selected women with multiple sclerosis to provide a deeper understanding of their experiences and concerns. Single women will be explored qualitatively to understand their perspectives regarding marriage, fertility, and future reproductive plans, while married women who participate in the quantitative component may also be invited for qualitative interviews. Participants will be selected to obtain a range of experiences and characteristics, and interviews will continue until sufficient information is obtained.\n\nThe study will provide a better understanding of the reproductive needs and concerns of women living with multiple sclerosis in Assiut Governorate. The findings may help identify gaps in reproductive health counseling and support and may contribute to the development of more patient-centered reproductive health services for women with multiple sclerosis",
     "url": "https://clinicaltrials.gov/study/NCT07829822"
-  },
-  {
-    "nct_id": "NCT04806568",
-    "title": "MS-NEUROPLAST: Neuroplasticity of Cortical Areas Induced by Cognitive Training in Patients With Multiple Sclerosis",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2020-12-01",
-    "last_update": "2026-09-21",
-    "interventions": [
-      "Cognitive Training",
-      "Monitoring of daily activity"
-    ],
-    "summary": "This clinical study aims to identify MS related beneficial plasticity and by contrast maladaptive reorganization in combination with elements of daily functional status as a response to a cognitive training program",
-    "url": "https://clinicaltrials.gov/study/NCT04806568"
   },
   {
     "nct_id": "NCT07827716",
@@ -4994,22 +5080,6 @@
     ],
     "summary": "The purpose of the study is to test whether low level electric stimulation, called transcranial Direct Current Stimulation (tDCS), on the part of the brain (i.e., presupplementary motor area) thought to aid in memory will improve verbal retrieval in multiple sclerosis patients. The primary outcome measures are neuropsychological assessments of verbal retrieval, and the secondary measures are neuropsychological assessments of other cognitive abilities and electroencephalography (EEG) measures. Additionally, the study will examine the degree to which baseline assessments of cognition and concussion history predict responses to treatment over time, both on assessments administered within the intervention period and at follow-up.",
     "url": "https://clinicaltrials.gov/study/NCT05958381"
-  },
-  {
-    "nct_id": "NCT07706114",
-    "title": "FES: Effect on Walking in the Real World and Participation in Daily Life in People With Multiple Sclerosis.",
-    "status": "ENROLLING_BY_INVITATION",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-08-31",
-    "last_update": "2026-09-15",
-    "interventions": [
-      "Use of functional electrical stimulation for extended duration on the participants' weaker limb"
-    ],
-    "summary": "Multiple sclerosis (MS) is a chronic, neurodegenerative disease and the most common cause of non- traumatic disability in young adults. Foot drop, arising from MS-induced muscle weakness, leads to impaired mobility, increased fall risk, reduced overall physical activity and reduced health-related quality of life. Functional electrical stimulation (FES) represents a revolutionary approach for addressing gait mobility challenges in MS and evolution in the technology has greatly improved its design, comfort, and functionality. Despite its proven benefits, FES is underutilized in MS clinical practice and lacks a comprehensive assessment of its long-term effectiveness and impact in real-world applications. Study objectives are to evaluate the utility of FES for improving function and real-world outcomes in people with MS (PwMS) who have gait impairments. Study design: 4-month randomized controlled trial (RCT) (n=70 PwMS) evaluating FES efficacy. Group 1: 4M FES; Group 2: 4M sham stimulation, followed by both groups: 4M FES, then 1M (no-FES) follow-up assessing carryover. We will assess gait quality, muscle function, physical activity, and FES adoption factors, with covariates including age, sex, MS severity, MS symptoms, biomechanical factors, and device usage patterns.",
-    "url": "https://clinicaltrials.gov/study/NCT07706114"
   },
   {
     "nct_id": "NCT06210581",
@@ -7150,25 +7220,6 @@
     ],
     "summary": "The investigators are running an intervention study for young children with Tuberous Sclerosis Complex (TSC). The study will include free play-based behavioral intervention that may improve social and communication skills in children with TSC. Eligible families will have a child in the age range of 12-36 months, with a diagnosis of TSC. A parent must also be available to attend the weekly intervention sessions at UCLA.\n\nThe intervention will focus on teaching caregivers skills to improve the social and communication outcomes of their children. The content of the intervention will be individually tailored to the child's developmental level. The intervention involves pre-assessments, an intervention period of daily 60 minute sessions for 10 days, followed by weekly 60 minute sessions for 10 weeks, and post-assessments. The classroom can have up to 3 parent-child dyad and the curriculum focuses on improving social-communication and play skills.",
     "url": "https://clinicaltrials.gov/study/NCT02687633"
-  },
-  {
-    "nct_id": "NCT07142291",
-    "title": "PHENOGENE-1A (Cromolyn) Treatment in Patients With Mild to Moderate ALS",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-11-25",
-    "last_update": "2026-07-23",
-    "interventions": [
-      "Cromolyn Sodium (34.2 mg BID)",
-      "Cromolyn Sodium (17.1 mg BID)",
-      "Placebo",
-      "Riluzole (100 mg)"
-    ],
-    "summary": "The purpose of this study is to test the effects of PHENOGENE-1A, which is the treatment under investigation in this study. This research will investigate if PHENOGENE-1A can help people with ALS by measuring their function using the ALS Functional Rating Scale Revised (ALSFRS-R), measuring lung function using pulmonary function tests (PFTs), such as forced vital capacity (FVC), and measuring neuro-inflammatory biomarkers in the blood.",
-    "url": "https://clinicaltrials.gov/study/NCT07142291"
   },
   {
     "nct_id": "NCT07720765",
@@ -9667,23 +9718,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07178431"
   },
   {
-    "nct_id": "NCT07167680",
-    "title": "Fall Prevention Among People With Spinal Cord Injury and Multiple Sclerosis Who Use Wheelchairs and Scooters",
-    "status": "RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-09-01",
-    "last_update": "2026-05-11",
-    "interventions": [
-      "Individualized reduction of falls (iROLL)",
-      "Stopping Elderly Accidents, Deaths & Injuries (STEADI)"
-    ],
-    "summary": "The research team is conducting a study to determine if a fall prevention program designed specifically for people who use wheelchairs and scooters can help people better prevent and manage falls compared to the standard of care.\n\nThis study will compare two groups of participants:\n\n1. One group will use the iROLL-O+ app, which offers personalized fall prevention tools and strategies.\n2. The other group will receive fall prevention information from a well-known program developed by the Centers for Disease Control and Prevention (CDC), called STEADI, which stands for Stopping Elderly Accidents, Deaths, and Injuries.\n\nThis study includes adults living with Spinal Cord Injury (SCI) or Multiple Sclerosis (MS) who use a wheelchair or scooter every day. The research team aims to determine which approach is more effective in reducing falls and improving confidence in performing daily activities.",
-    "url": "https://clinicaltrials.gov/study/NCT07167680"
-  },
-  {
     "nct_id": "NCT04603196",
     "title": "Prevalence and Impact of Obstructive Sleep Apnea in Multiple Sclerosis",
     "status": "RECRUITING",
@@ -11947,24 +11981,6 @@
     ],
     "summary": "The primary objective of the study is to investigate neuroregenerative efficacy (proof of concept) of intrathecal treatment with autologous MSCs as measured by neurophysiological parameters in patients with progressive MS.\n\nSecondary objectives are to assess neuroregenerative efficacy as measured by other neurophysiological parameters as well as clinical, opthalmological and MRI modalities, and to assess safety of the treatment procedure.",
     "url": "https://clinicaltrials.gov/study/NCT04749667"
-  },
-  {
-    "nct_id": "NCT06065670",
-    "title": "Assessing Changes in Multi-parametric MRI in Patients With Acute Demyelinating Lesions Taking Clemastine Fumarate as a Myelin Repair Therapy",
-    "status": "NOT_YET_RECRUITING",
-    "phase": [
-      "PHASE1",
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-09-15",
-    "last_update": "2026-03-11",
-    "interventions": [
-      "Clemastine Fumarate",
-      "Placebo"
-    ],
-    "summary": "The clinical trial is intended to assess for clinical evidence of Clemastine Fumarate as a myelin repair therapy in patients with acute inflammatory injury-causing demyelination as measured by multi-parametric MRI assessments.\n\nNo reparative therapies exist for the treatment of acute demyelinating lesions. Clemastine fumarate was identified along with a series of other antimuscarinic medications as a potential remyelinating agent using the micropillar screen (BIMA) developed at the University of California, San Francisco (UCSF). Following in vivo validation, an FDA IND exemption was granted to investigate clemastine for the treatment of multiple sclerosis in the context of chronic optic neuropathy. That pilot study was recently completed and is the first randomized control trial documenting efficacy for a putative remyelinating agent for the treatment of MS. The preselected primary efficacy endpoint (visual evoked potential) was met and a strong trend to benefit was seen for the principal secondary endpoint assessing function (low contrast visual acuity). That trial number was 13-11577.\n\nThis study seeks to follow up on that study and examine clemastine fumarate's protective and reparative effects in the context of acute demyelinating brain lesions as imaged by multi-parametric MRI assessments. The investigators will be assessing the effects of clemastine fumarate as a remyelinating therapy and assessing its effect on MRI metrics of lesions found in patients with a confirmed diagnosis of acute inflammatory injury-causing demyelination.\n\nIn addition to using conventional multi-parametric MRI assessments, this study will also evaluate a new MRI technique called Ultrashort Echo Time (UTE) MRI to assess the effects of clemastine fumarate as a remyelinating therapy of acute lesions found in patients with a confirmed diagnosis of acute inflammatory injury-causing demyelination and compare it to the other assessments.",
-    "url": "https://clinicaltrials.gov/study/NCT06065670"
   },
   {
     "nct_id": "NCT04837365",
@@ -22714,7 +22730,7 @@
   {
     "nct_id": "NCT06546033",
     "title": "Intermittent Fasting and Mediterranean Diet in Patient With Multiple Sclerosis",
-    "status": "RECRUITING",
+    "status": "UNKNOWN",
     "phase": [
       "NA"
     ],
@@ -22813,22 +22829,6 @@
     ],
     "summary": "Multiple sclerosis (MS) is the first non-traumatic cause of disability in young people, responsible for physical but also cognitive deficits. MS is an inflammatory demyelinating and degenerative disease of the central nervous system. Recently, MRI technics have demonstrated their sensibility to the different processes involved in MS. Particularly, MRI has evidenced that the pathological process of MS is not restricted to the macroscopic lesions of the white matter but also involves the normal appearing white and grey matter. In the normal appearing brain tissue, demyelination, neuronal suffering and neuronal loss have been evidenced. Moreover, MRI has demonstrated the existence of brain functional reorganization processes that may limit the clinical expression of pathological injuries. Despite these important findings, the pathological underpinnings of irreversible disability are largely unknown. The present project aims to depict the main determinants of physical but also cognitive disability in patients with MS. To do this, a longitudinal study including 70 patients with MS using different MRI markers known to be sensitive to the different pathological aspects of MS will be performed. The relationships between these markers and the progression of disability will be assessed. Identification of the main pathological underpinnings of irreversible disability of MS will provide the most relevant therapeutic targets.",
     "url": "https://clinicaltrials.gov/study/NCT03356366"
-  },
-  {
-    "nct_id": "NCT03659981",
-    "title": "Grey Matter Damage at the Earliest Phase of Multiple Sclerosis : a Longitudinal 7T MRI Study",
-    "status": "UNKNOWN",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2018-12-20",
-    "last_update": "2024-08-06",
-    "interventions": [
-      "MRI 7T"
-    ],
-    "summary": "The present study is an opportunity to assess grey matter damage at the earliest phase of Multiple Sclerosis (MS) allowing to a better understanding of its origins and its impact and disease severity. This study is a preliminary longitudinal study to precisely depict the kinetic of grey matter damage and the links with disease aggravation. Thirty MS patients without time and spatial dissemination criteria (only one symptomatic MRI lesion detected) but with oligoclonal bands detected on cerebro spinal fluid analysis will be included for a monocentric transversal MRI study at 7T to assess grey matter injury. Clinical and neuropsychological assessments will be performed in the population the same day of a multi-parametric MRI. A longitudinal clinical and MRI follow up will be performed during 2 years.",
-    "url": "https://clinicaltrials.gov/study/NCT03659981"
   },
   {
     "nct_id": "NCT06156683",
