@@ -1,5 +1,39 @@
 [
   {
+    "nct_id": "NCT06809192",
+    "title": "Factorial Optimization Trial to Test Cognitive Behavioral Therapy Components for Multiple Sclerosis Fatigue",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-01-10",
+    "last_update": "2026-12-04",
+    "interventions": [
+      "4-session Relaxation Training",
+      "4-session Behavioral Activation",
+      "4-session Cognitive Therapy"
+    ],
+    "summary": "This randomized controlled factorial trial will examine whether and how relaxation training, behavioral activation, and cognitive therapy improve fatigue and functioning in fatigued adults living with multiple sclerosis.",
+    "url": "https://clinicaltrials.gov/study/NCT06809192"
+  },
+  {
+    "nct_id": "NCT07305116",
+    "title": "CAR T-cell Therapy Targeting CD19 and BCMA in Patients With B Cell Mediated Autoimmune Disease",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE1"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-12-01",
+    "last_update": "2026-12-04",
+    "interventions": [
+      "UCAR T-cell"
+    ],
+    "summary": "CAR T-cell Therapy Targeting CD19 and BCMA in Patients With B cell mediated autoimmune disease.",
+    "url": "https://clinicaltrials.gov/study/NCT07305116"
+  },
+  {
     "nct_id": "NCT07959068",
     "title": "tsDCS for Neurological Patiens. A Clinical, Neurophysiological and Biomolecular Study.",
     "status": "NOT_YET_RECRUITING",
@@ -82,6 +116,21 @@
     ],
     "summary": "The present study is an opportunity to assess grey matter damage at the earliest phase of Multiple Sclerosis (MS) allowing to a better understanding of its origins and its impact and disease severity. This study is a preliminary longitudinal study to precisely depict the kinetic of grey matter damage and the links with disease aggravation. Thirty MS patients without time and spatial dissemination criteria (only one symptomatic MRI lesion detected) but with oligoclonal bands detected on cerebro spinal fluid analysis will be included for a monocentric transversal MRI study at 7T to assess grey matter injury. Clinical and neuropsychological assessments will be performed in the population the same day of a multi-parametric MRI. A longitudinal clinical and MRI follow up will be performed during 2 years.",
     "url": "https://clinicaltrials.gov/study/NCT03659981"
+  },
+  {
+    "nct_id": "NCT05123443",
+    "title": "Longitudinal Assessment of Iron Rims in MS Lesions",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2022-09-03",
+    "last_update": "2026-12-03",
+    "interventions": [
+      "Blood sample provided",
+      "7-T MRI scan"
+    ],
+    "summary": "In multiple sclerosis (MS), the presence of white matter lesions surrounded by a rim of iron is suggested to signify a more severe disease course. Iron rim lesions can be detected through their appearance on susceptibility-based brain MRI at either 3-Tesla or 7-Tesla strength. We know that the formation of chronic active lesions is not uniform across MS cohorts so identifying risk factors which predispose individuals to the formation of rim lesions may provide a useful biomarker for clinical progression. One candidate set of risk factors include genetic variants which prevent some MS patients from resolving acute inflammation following their initial wave of inflammatory demyelination at lesion onset.\n\nAdditionally, only small longitudinal clinical cohorts have reported the evolution of iron rim lesions many years after their initial formation, as well as their link to clinical disability or disease progression.\n\nNUH hold 7T-MRI scans of over 100 patients who received a research MRI with iron-sensitive sequences between 2008-2012. We will recruit 100 patients that received brain MRI several years ago to provide blood samples. The blood samples along with the previously acquired MRI scan will be sent to Johns Hopkins University in the US where genotyping studies will be performed to explore whether this genetic variation contributes to the accrual of chronic active rim lesions in MS. Patients who consent to provide blood samples will also have the option to consent to receive an additional 7-Tesla MRI scan which will allow us to compare how rim lesions evolve and whether their presence is correlated with disability. 30 MRI scans will initially be performed as funding for this amount is already secured.\n\nFollowing analysis of the pilot phase 1 data and securing additional funds, we will contact more patients who have already consented to receive the additional MRI to receive the scan",
+    "url": "https://clinicaltrials.gov/study/NCT05123443"
   },
   {
     "nct_id": "NCT07844070",
@@ -208,6 +257,40 @@
     ],
     "summary": "A study to evaluate the efficacy and safety of fenebrutinib on disability progression and relapse rate in adult participants with RMS. Eligible participants will be randomized in a 1:1 ratio to receive either fenebrutinib or teriflunomide. At the end of the double-blind treatment (DBT) phase (after disclosure of the DBT results), the Sponsor will determine whether or not to initiate the open-label extension (OLE) phase of the study.",
     "url": "https://clinicaltrials.gov/study/NCT04586010"
+  },
+  {
+    "nct_id": "NCT07211633",
+    "title": "A Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety, Radiological and Clinical Effects of Subcutaneous Ublituximab in Participants With Relapsing Multiple Sclerosis (RMS)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-07-09",
+    "last_update": "2026-12-02",
+    "interventions": [
+      "Ublituximab",
+      "Ublituximab"
+    ],
+    "summary": "The purpose of this study is to assess the pharmacokinetics of ublituximab when administered subcutaneously (SC) compared to intravenous (IV) administration in participants with RMS.",
+    "url": "https://clinicaltrials.gov/study/NCT07211633"
+  },
+  {
+    "nct_id": "NCT07968558",
+    "title": "The Effect of m-LSVT BIG and Pilates Training on Cognitive Status, Physical Performance, and Proprioception in Individuals With Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-03-31",
+    "last_update": "2026-12-02",
+    "interventions": [
+      "Exercise- LSVT-BIG",
+      "Exercise- Pilates"
+    ],
+    "summary": "Multiple sclerosis (MS) is a chronic, demyelinating, and neurodegenerative disease of the central nervous system that profoundly affects the physical, cognitive, and social lives of individuals. Early onset, progressive course, and long survival time lead to significant limitations in daily living activities. While drug treatments play a significant role in symptom control, the complementary effect of physiotherapy and rehabilitation-based exercise programs is becoming increasingly important in MS management. Exercise-based approaches improve quality of life by demonstrating positive effects on muscle strength, balance, mobility, aerobic capacity, and cognitive functions. In this context, methods such as Pilates and Lee Silverman Voice Treatment-BIG (LSVT-BIG) are noteworthy. Pilates is an exercise method that strengthens trunk stabilization, increases flexibility and endurance, improves postural control, and can be safely applied in neurological diseases. LSVT-BIG, on the other hand, focuses on high-amplitude, intense, and repetitive movements, providing beneficial effects on motor performance and gait. Developed due to the challenges of the standard protocol, the modified LSVT-BIG (m-LSVT-BIG) program offers a more practical intervention option by combining clinical and home applications.\n\nThis project aims to comparatively examine the effects of modified LSVT-BIG and Pilates training on cognitive status, physical performance, and proprioception in individuals with MS.",
+    "url": "https://clinicaltrials.gov/study/NCT07968558"
   },
   {
     "nct_id": "NCT07673354",
@@ -949,6 +1032,20 @@
     ],
     "summary": "TITLE: Immersive Virtual Reality and Exercise Programs in Multiple Sclerosis: ExeRVIEM III. INTRODUCTION: Multiple sclerosis (MS) is a chronic neuroimmunological and degenerative disease characterized by demyelination within the central nervous system. Its clinical course involves motor impairment, sensory disturbances, cognitive dysfunction, and a progressive decline in functional independence. MS is one of the leading causes of non-traumatic disability in young adults. This highlights the considerable impact of the disease, both in terms of healthcare burden and healthcare expenditure. Within this context, therapeutic exercise has evolved from being considered potentially harmful to being recognized as a safe and effective intervention capable of improving gait, balance, cardiorespiratory fitness, fatigue, and quality of life in people with MS. A model has been proposed for prescribing and progressing exercise at different stages of MS: passive range-of-motion exercises designed for patients with the most severe symptoms, a second stage incorporating active muscle-strengthening exercises, and finally, integrated exercise programs that incorporate strength, endurance, balance, and coordination training. Evidence from systematic reviews and meta-analyses shows that structured exercise (including high-intensity protocols when performed under supervision) is safe and can improve functional outcomes. Our ExeRVIEM III project (Physiotherapy program with High-Intensity Exercise Program and Immersive Virtual Reality in Multiple Sclerosis) represents a novel strategy to facilitate rehabilitation exercise programs using head-mounted virtual reality displays. HYPOTHESIS: The ExeRVIEM III project, based on training physical function in people with MS, is feasible and safe, and could have a potential clinical impact in the motor and cognitive domains, as well as applicability in community settings, such as patient associations. GENERAL OBJECTIVES: 1.1 To design and implement an ExeRVIEM III exercise program/protocol for people with MS. 1.2 To evaluate the safety of the high-intensity virtual reality exercise program. SPECIFIC OBJECTIVES: 2.1 To analyze the possible changes in disability, functional variables, cognitive domains and biomarkers in the short and medium term in people who attend a patient association and carry out the ExeRVIEM III exercise program for people with MS. METHODOLOGY: A randomized controlled trial, double-arm (experimental and control group) study will be conducted at a patient association (Santiago de Compostela, Spain). The intervention will consist of an 6-month supervised virtual rehabilitation program, with two weekly sessions on alternate days, in addition to the standard rehabilitation prescribed by the patient association clinical team (physiotherapy, occupational therapy, and cognitive training sessions). An inmersive virtual reality (IVR) body combat exercise videogame will be used, administered via a virtual reality headset. In accordance with clinical guidelines for IVR, sessions will be intentionally brief (10 minutes) to minimize cybersickness and excessive fatigue. Assessments will be conducted at baseline (week 0) and immediately after the intervention (week 24). Demographic and clinical data will also be collected, including sex, age, comorbidities, disease duration, MS subtype, and pharmacological treatment. Assessments will be conducted at the patient association and in the Neurology Department of the referral hospital. Feasibility, safety, strength parameters, dual-task performance and fatigue levels assessments will be performed at the patient association by physiotherapists, while the remaining assessments will be completed at the hospital by a neurologist specializing in MS. The content of the assessments will be: Patient characteristics that will include data on age, sex, years since diagnosis, MS subtype, and pharmacological treatment. Feasibility: Number of virtual sessions attended by each participant (adherence rate via registration sheet). Rate Perceived Effort using the modified Borg scale, which measures the level of perceived exertion on a scale of 0 to 10 from no effort to maximum effort. Safety: adverse events using the Simulator Sickness Questionnaire (SSQ).Strength parameters using Five times sit to stand test (FTSST) and handgrip test. Functional mobility will be assessed using Timed and Go test (TUG) and with dual task performance using TUG-cog. Level of fatigue using the Fatigue Severity Scale (FSS). Level of disability: using the Expanded Disability Status Scale (EDSS).Gait will be evaluated using the 25Foot Walk Test (25FWT). Manual dexterity will be assessed using 9-Hole Peg Test (9HPT). Cognitive domains evaluated by the Symbol Digit Modalities Test (SDMT)Axonal injury biomarker evaluated by Neurofilament light chain (sNfL) concentrations.",
     "url": "https://clinicaltrials.gov/study/NCT07738120"
+  },
+  {
+    "nct_id": "NCT06433765",
+    "title": "A Study Evaluating the Effect of BRIUMVI® (Ublituximab) on Pregnancy and Infant Outcomes in Participants With Multiple Sclerosis (MS)",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2024-06-01",
+    "last_update": "2026-11-24",
+    "interventions": [
+      "No intervention"
+    ],
+    "summary": "The primary objective of the study is to compare the prevalence rate of major congenital malformations (MCM) between 2 cohorts of pregnant participants with MS who are exposed to BRIUMVI® and who are unexposed to BRIUMVI®.",
+    "url": "https://clinicaltrials.gov/study/NCT06433765"
   },
   {
     "nct_id": "NCT00001532",
@@ -2603,20 +2700,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07615725"
   },
   {
-    "nct_id": "NCT06433765",
-    "title": "A Study Evaluating the Effect of BRIUMVI® (Ublituximab) on Pregnancy and Infant Outcomes in Participants With Multiple Sclerosis (MS)",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2024-06-01",
-    "last_update": "2026-10-29",
-    "interventions": [
-      "No intervention"
-    ],
-    "summary": "The primary objective of the study is to compare the prevalence rate of major congenital malformations (MCM) between 2 cohorts of pregnant participants with MS who are exposed to BRIUMVI® and who are unexposed to BRIUMVI®.",
-    "url": "https://clinicaltrials.gov/study/NCT06433765"
-  },
-  {
     "nct_id": "NCT01730131",
     "title": "Natural History Study of Progressive Multifocal Leukoencephalopathy (PML)",
     "status": "RECRUITING",
@@ -3021,23 +3104,6 @@
     ],
     "summary": "Intravoxel incoherent motion (IVIM) is technique based on diffusion-weighted imaging (DWI). In this study, the investigators evaluate the use of IVIM in patients with Multiple Sclerosis.",
     "url": "https://clinicaltrials.gov/study/NCT05391906"
-  },
-  {
-    "nct_id": "NCT07211633",
-    "title": "A Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety, Radiological and Clinical Effects of Subcutaneous Ublituximab in Participants With Relapsing Multiple Sclerosis (RMS)",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-07-09",
-    "last_update": "2026-10-23",
-    "interventions": [
-      "Ublituximab",
-      "Ublituximab"
-    ],
-    "summary": "The purpose of this study is to assess the pharmacokinetics of ublituximab when administered subcutaneously (SC) compared to intravenous (IV) administration in participants with RMS.",
-    "url": "https://clinicaltrials.gov/study/NCT07211633"
   },
   {
     "nct_id": "NCT07889271",
@@ -11891,24 +11957,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07474129"
   },
   {
-    "nct_id": "NCT06809192",
-    "title": "Factorial Optimization Trial to Test Cognitive Behavioral Therapy Components for Multiple Sclerosis Fatigue",
-    "status": "RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-01-10",
-    "last_update": "2026-03-16",
-    "interventions": [
-      "4-session Relaxation Training",
-      "4-session Behavioral Activation",
-      "4-session Cognitive Therapy"
-    ],
-    "summary": "This randomized controlled factorial trial will examine whether and how relaxation training, behavioral activation, and cognitive therapy improve fatigue and functioning in fatigued adults living with multiple sclerosis.",
-    "url": "https://clinicaltrials.gov/study/NCT06809192"
-  },
-  {
     "nct_id": "NCT05482906",
     "title": "Common and Specific Information From Neuroimaging and Smartphone",
     "status": "RECRUITING",
@@ -11921,21 +11969,6 @@
     ],
     "summary": "Gait alteration is frequent in MS and limitation in walking ability is a major concern in MS patients. Umanit and LMJL (Nantes university) has developed a device call egait to assess walking ability in individuals (eg MS patients).",
     "url": "https://clinicaltrials.gov/study/NCT05482906"
-  },
-  {
-    "nct_id": "NCT05123443",
-    "title": "Longitudinal Assessment of Iron Rims in MS Lesions",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2022-09-03",
-    "last_update": "2026-03-12",
-    "interventions": [
-      "Blood sample provided",
-      "7-T MRI scan"
-    ],
-    "summary": "In multiple sclerosis (MS), the presence of white matter lesions surrounded by a rim of iron is suggested to signify a more severe disease course. Iron rim lesions can be detected through their appearance on susceptibility-based brain MRI at either 3-Tesla or 7-Tesla strength. We know that the formation of chronic active lesions is not uniform across MS cohorts so identifying risk factors which predispose individuals to the formation of rim lesions may provide a useful biomarker for clinical progression. One candidate set of risk factors include genetic variants which prevent some MS patients from resolving acute inflammation following their initial wave of inflammatory demyelination at lesion onset.\n\nAdditionally, only small longitudinal clinical cohorts have reported the evolution of iron rim lesions many years after their initial formation, as well as their link to clinical disability or disease progression.\n\nNUH hold 7T-MRI scans of over 100 patients who received a research MRI with iron-sensitive sequences between 2008-2012. We will recruit 100 patients that received brain MRI several years ago to provide blood samples. The blood samples along with the previously acquired MRI scan will be sent to Johns Hopkins University in the US where genotyping studies will be performed to explore whether this genetic variation contributes to the accrual of chronic active rim lesions in MS. Patients who consent to provide blood samples will also have the option to consent to receive an additional 7-Tesla MRI scan which will allow us to compare how rim lesions evolve and whether their presence is correlated with disability. 30 MRI scans will initially be performed as funding for this amount is already secured.\n\nFollowing analysis of the pilot phase 1 data and securing additional funds, we will contact more patients who have already consented to receive the additional MRI to receive the scan",
-    "url": "https://clinicaltrials.gov/study/NCT05123443"
   },
   {
     "nct_id": "NCT06634225",
@@ -12924,22 +12957,6 @@
     ],
     "summary": "In this Phase 1b open-label prospective clinical trial, patients with relapsing-remitting MS will undergo FMT of FMP30 (donor stool) via colonoscopy and immunological efficacy endpoints will be assessed at various time points. The active phase of the study will continue for 12 weeks post-FMT with safety and biomarker (engraftment) follow-up for 48 weeks. A parallel observational control arm of MS patients who otherwise satisfy study inclusion criteria based on their MS phenotype, demographics, disease duration and prior use of allowable MS therapies, will be recruited as a comparison observational group to measure stability of stool and serum immunological measures. The study duration for the Observational Control Arm is 12 weeks.",
     "url": "https://clinicaltrials.gov/study/NCT03594487"
-  },
-  {
-    "nct_id": "NCT07305116",
-    "title": "CAR T-cell Therapy Targeting CD19 and BCMA in Patients With B Cell Mediated Autoimmune Disease",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE1"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-12-01",
-    "last_update": "2026-02-03",
-    "interventions": [
-      "UCAR T-cell"
-    ],
-    "summary": "CAR T-cell Therapy Targeting CD19 and BCMA in Patients With B cell mediated autoimmune disease.",
-    "url": "https://clinicaltrials.gov/study/NCT07305116"
   },
   {
     "nct_id": "NCT07384143",
