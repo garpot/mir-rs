@@ -4842,6 +4842,37 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43124328/"
   },
   {
+    "pmid": "43142883",
+    "title": "Diagnostic evaluation of patients with suspected atypical demyelinating disorders: A 10-year comprehensive analysis of differential diagnoses in a tertiary center.",
+    "date": "2026 Nov 30",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Santillan T",
+      "Silva GD",
+      "de Oliveira MB",
+      "de Araujo RS",
+      "Tieppo E",
+      "Terrim S",
+      "Spricigo M",
+      "Rimkus CM",
+      "Sato DK",
+      "Proebstel AK",
+      "Matos AM",
+      "Shoeps VA",
+      "Torreta P",
+      "Pitombeira M",
+      "Rosalem R",
+      "Simon AB",
+      "Cesário A",
+      "Adoni T",
+      "Callegaro D",
+      "Apóstolos-Pereira SL"
+    ],
+    "abstract": "Atypical demyelinating disorders (ADDs) include a heterogeneous group of inflammatory conditions of the central nervous system (CNS) that differ from multiple sclerosis (MS) in clinical course, imaging features, and response to therapy. Correct recognition is critical because treatment strategies and prognosis vary widely. However, real-world data on the differential diagnoses of ADDs in Latin America remain scarce. We conducted a retrospective, single-center, cohort study of adult patients referred with suspected ADDs to the Neuroimmunology Clinic at Hospital das Clínicas, University of São Paulo, between January 2015 and January 2025. Clinical, demographic, MRI, cerebrospinal fluid, and antibody testing data were systematically reviewed. Final diagnoses were established according to international diagnostic criteria, including those for neuromyelitis optica spectrum disorders (NMOSD), myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD), multiple sclerosis (MS), and other inflammatory or non-inflammatory conditions. Among 1590 screened patients with suspected demyelination, 573 were evaluated at the ADD clinic, and 564 were eligible for analysis. NMOSD was the most frequent final diagnosis (303/564, 53.7%), predominantly aquaporin-4 antibody positive (245/303, 81%). MOGAD accounted for 9.4% (53/564), while MS with atypical onset represented 8.2% (46/564). Other etiologies (162/564, 28.7%) included idiopathic inflammatory demyelinating disease, autoimmune encephalitis, CNS vasculitis, infectious myelitis (notably neuroschistosomiasis and HTLV-1), vascular disorders (ischemic myelopathy, dural fistula), neoplastic disease, and functional or genetic mimics. Overall, 94.7% of patients received an inflammatory diagnosis, with 91.8% classified as demyelinating. Most patients (67.2%) had recurrent presentations, emphasizing the importance of longitudinal follow-up. In this 10-year cohort from a Brazilian tertiary center, NMOSD emerged as the most common cause of atypical demyelination, followed by MOGAD and atypical MS, but nearly one-third of patients presented with alternative etiologies, particularly infectious and vascular mimics relevant to middle-income settings. Accurate diagnosis requires comprehensive evaluation, antibody testing, neuroradiology expertise, and long-term monitoring to prevent misclassification and inappropriate treatment. These findings provide real-world evidence that may inform diagnostic strategies and refine classification of ADDs in diverse populations.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142883/"
+  },
+  {
     "pmid": "42973234",
     "title": "CGRP levels in autoimmune diseases: a systematic review and meta-analysis of its potential role as a biomarker.",
     "date": "2026 Nov 3",
@@ -10447,6 +10478,33 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43139479/"
   },
   {
+    "pmid": "43142456",
+    "title": "Longitudinal dynamics of paramagnetic rim lesions in progressive multiple sclerosis: a multicentre real-world MRI study.",
+    "date": "2026 Dec 5",
+    "journal": "Journal of neurology",
+    "authors": [
+      "Biasi P",
+      "Camilli F",
+      "Romoli M",
+      "Tamanti A",
+      "Cocci L",
+      "Mensi A",
+      "Vornetti G",
+      "Marastoni D",
+      "Ziccardi S",
+      "Sicchieri M",
+      "Bertolazzo M",
+      "Lodi R",
+      "Tonon C",
+      "Pizzini FB",
+      "Lugaresi A",
+      "Calabrese M"
+    ],
+    "abstract": "Paramagnetic rim lesions (PRLs) are currently considered the most reliable in vivo imaging marker of chronic active lesions and compartmentalized inflammation in multiple sclerosis (MS), but their longitudinal evolution remains poorly understood, particularly in progressive MS. We retrospectively analysed a multicentre real-world cohort of 75 patients with primary (n = 33) or secondary (n = 42) progressive MS treated with ocrelizumab or siponimod and followed with serial 3 T susceptibility-based MRI for up to 5 years. PRLs were identified using the 2024 NAIMS consensus criteria and assessed across all time points. Serial diameter measurements and mixed-effects models examined associations with lesion characteristics, clinical variables, treatment exposure and lesion evolution. At baseline, 219 PRLs were identified in 38 of 75 patients (51%). During follow-up (median 22.8 months [12.8-35.5]), 29 new T2/FLAIR lesions appeared, of which 5 (17%) exhibited a persistent paramagnetic rim. Overall, 57.7% of PRLs remained stable, 28.1% enlarged, and 14.3% decreased in diameter. PRL diameter did not differ significantly between treatment groups at baseline or at first follow-up and no significant between-group difference was detected in the whole-cohort analysis. At the longest follow-up, an exploratory analysis showed a significant non-linear association between baseline size and annualized diameter change (global spline, p = 0.03), with a model-predicted U-shaped trajectory. PRLs exhibited heterogeneous longitudinal behaviour, supporting the view that chronic active lesions are predominantly stable in diameter, but not necessarily biologically static. No consistent differential association between treatments was detected, while the exploratory association between baseline size and long-term evolution suggests a role for lesion-intrinsic biology. Larger prospective studies using harmonized quantitative MRI are needed.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142456/"
+  },
+  {
     "pmid": "43138670",
     "title": "Disability accumulation under long term high efficacy therapy in relapsing remitting multiple sclerosis: a real-life study on PIRA and clinical-radiological correlates.",
     "date": "2026 Dec 4",
@@ -10714,6 +10772,20 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43132806/"
   },
   {
+    "pmid": "43142882",
+    "title": "Relapse risk following second-trimester natalizumab discontinuation in pregnant women with relapsing multiple sclerosis.",
+    "date": "2026 Dec 3",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Mohajery M",
+      "Brewi S",
+      "Sadiq S"
+    ],
+    "abstract": "Natalizumab is a highly effective therapy for relapsing-remitting multiple sclerosis (RRMS), but its use during pregnancy is limited by concerns regarding fetal exposure and maternal relapse risk. Placental transfer increases during the second trimester and peaks in the third trimester, while early discontinuation may trigger disease reactivation. This study evaluated outcomes following natalizumab discontinuation during the second trimester. This retrospective cohort study included 13 pregnant women with RRMS who continued natalizumab into the second trimester and discontinued before the third. Data collected included EDSS scores, relapse events, MRI findings, and pregnancy outcomes. The primary outcome was maternal disease activity, defined as clinical relapse and/or new MRI lesions during pregnancy or the peri-delivery period. All patients delivered healthy infants without natalizumab-related complications. Four patients (30.8%) experienced peri-delivery disease activity. Two developed clinical relapses after natalizumab discontinuation during pregnancy, one had a new asymptomatic enhancing lesion on MRI immediately postpartum, and one developed a clinical relapse three months postpartum despite restarting natalizumab seven weeks after delivery. All affected patients had new postpartum MRI lesions. Disease activity occurred exclusively in women who discontinued natalizumab at or before 20 weeks' gestation. Higher baseline EDSS was observed in patients with disease activity. Delivery mode and breastfeeding were not associated with relapse risk. Second-trimester discontinuation of natalizumab was associated with a measurable risk of peri-delivery disease activity, although relapse rates appeared lower than previously reported with discontinuation prior to or during the first trimester. All patients with disease activity discontinued treatment at or before 20 weeks' gestation, suggesting that earlier second-trimester discontinuation may carry greater risk. Larger prospective studies are needed to better define optimal discontinuation timing during pregnancy.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142882/"
+  },
+  {
     "pmid": "43105776",
     "title": "Exposome-guided precision neurorehabilitation: A scoping review of biology, circuits, exposure, and recovery.",
     "date": "2026 Dec 22",
@@ -10864,6 +10936,22 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43133129/"
   },
   {
+    "pmid": "43140672",
+    "title": "Environmental and Lifestyle Factors in Multiple Sclerosis in Romania: A Case-Control Study.",
+    "date": "2026 Dec 2",
+    "journal": "American journal of lifestyle medicine",
+    "authors": [
+      "Badea A",
+      "Perdun PM",
+      "Brînduşe LA",
+      "Pleşa FC",
+      "Sîrbu CA"
+    ],
+    "abstract": "Environmental and lifestyle factors are associated with multiple sclerosis (MS) risk, but data from Romania are limited. To identify environmental and lifestyle factors associated with MS case status in Romania. In this exploratory, single-center case-control study, 152 patients with MS from a tertiary MS program and 152 volunteer controls recruited by convenience and snowball sampling were individually matched by sex and age (±4 years). Exposures were recalled retrospectively using a questionnaire adapted from the EnvIMS-Q. Of 53 screened variables, 17 met screening criteria and, after reduction of overlapping exposures, were entered into multivariable logistic regression with backward elimination, adjusted for age and sex. Six exposures were retained: higher education (aOR 0.25, 95% CI 0.13-0.48), pet ownership (aOR 0.49, 0.27-0.88), light physical activity in adolescence ≥3 days/week vs none (aOR 0.17, 0.04-0.71), adult cigarette consumption (aOR 1.47 per category, 1.19-1.82), childhood outdoor activity (aOR 0.71 per category, 0.51-0.99), and childhood sun protection used \"very often/almost always\" vs \"not very often\" (aOR 4.17, 1.43-12.18). Associations with smoking, education, and early-life outdoor activity were consistent with previous evidence. Findings for physical activity, sun protection, and pet exposure are exploratory and require confirmation in larger cohorts.",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140672/"
+  },
+  {
     "pmid": "43113024",
     "title": "A systems biology framework for deciphering cell-type-specific ubiquitin-proteasome dysregulation in Multiple Sclerosis.",
     "date": "2026 Dec 1",
@@ -11002,6 +11090,28 @@
     "abstract": "Dimethyl Fumarate (DMF), an oral Nrf2 activator approved for relapsing-remitting multiple sclerosis and psoriasis, is emerging as a candidate for drug repurposing in cardiovascular medicine. Preclinical studies report cardioprotective, antifibrotic, antithrombotic, and cardiometabolic effects in diverse experimental models. However, fumarate is also an endogenous metabolite whose pathological accumulation, as in fumarate hydratase deficiency, drives protein succination, cGAS-STING activation, and cellular senescence. This editorial discusses the \"fumarate paradox\" and proposes that dose, exposure duration, and cellular context determine whether fumarate signaling is hormetic or harmful. Comparing the doses used in the preclinical studies with human exposure to the active Metabolite Monomethyl Fumarate (MMF), we note that most beneficial effects were obtained at human-equivalent doses below the approved clinical dose, although a few studies used doses up to about twice as high, and in vitro concentrations were well above human MMF peak levels; toxicity has been reported with high-dose exposure in developing organisms. We also discuss the unresolved question of DMF versus MMF, the potential of 2-Succinylcysteine (2SC) as a marker of pathological fumarate signaling, and the safety issues relevant to elderly cardiovascular patients. Dedicated dose-response and exposure studies are needed before DMF can be considered for cardiovascular use.",
     "category": "Безопасность лечения",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43133105/"
+  },
+  {
+    "pmid": "43142881",
+    "title": "A single oral fecal microbiota transplant (FMT) in Persons with Multiple Sclerosis (PwMS) is associated with extended changes in gut microbiome composition and selective improvements in self-reported quality of life.",
+    "date": "2026 Dec 1",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Jb G",
+      "J H",
+      "Ja P",
+      "P W",
+      "X Y",
+      "J P",
+      "C H",
+      "V N",
+      "Rg A",
+      "B C",
+      "L W"
+    ],
+    "abstract": "Fecal microbiota transplantation (FMT), a highly effective therapy for refractory C. difficile colitis (rCDI), is a potentially beneficial treatment for autoimmune, psychiatric and degenerative diseases linked to dysbiosis of the gastrointestinal tract. Studies have implicated the brain-gut hypothesis in multiple sclerosis (MS) pathogenesis. In order to test the potential impact of this therapy on the gut microbiome of PwMS, an open label pilot study using a single dose of oral FMT was administered to a cohort of persons with mild relapsing remitting MS (RRMS), followed by analysis of serial stool samples at three post-procedure time points over 100 days. All subjects were pretreated with seven days of oral antibiotics and an H2 receptor antagonist to reduce gastric acid. Fecal bacterial composition pre-FMT and 14, 42 and 100 days post FMT were characterized by 16s RNA methods to measure changes in microbiome diversity and composition. The self-reported Multiple Sclerosis Quality of Life Index (MSQLI) and other clinical measures were completed at the same time points RESULTS: Two men and six women entered the study (age: mean 44 yrs. (29-54). All subjects tolerated oral FMT well. There were no subsequent serious adverse events and largely only minor adverse events related to therapy with the exception of one subject who reported temporary worsening of her lower and upper body paresthesias. Subjects' post-FMT stools showed significant changes in β-diversity compared to their pre-FMT baselines at Days #42 (p = .03) and #100 (p = .01) (Bray_curtis method). α- -diversity did not change. Post FMT stools were significantly (p < .05) enriched in Akkermansia muciniphila, Clostridia clusters IV and XIVa, Bacteroides, Eubacteriales and Anaerofustaceae, which are short chain fatty acid (SCFA) producers. . Subjects reported significant subjective improvements in the MSQLI scales related to fatigue up to Day #100 days post-FMT (p = .04). Several subjects also reported favorable experiences with the procedure and improvements in their MS. This preliminary, pre-post study of oral FMT with this small cohort of subjects with RRMS has demonstrated several changes to gut microbiome composition. While one subject reported worsening her MS symptoms, overall the treatment was well tolerated and may have contributed to positive benefits in MS-related quality of life, although placebo-controlled trials are needed to validate this finding.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142881/"
   },
   {
     "pmid": "42918252",
@@ -11375,6 +11485,28 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43136410/"
   },
   {
+    "pmid": "43141800",
+    "title": "Skeletal muscle morphological and molecular alterations without changes in serum markers of muscle damage associated with dietary biotin supplementation at a pharmacological dose in mice.",
+    "date": "2026 Dec",
+    "journal": "Toxicology reports",
+    "authors": [
+      "Enríquez-Calderón E",
+      "Enciso-Pinto S",
+      "González-Maciel A",
+      "Reynoso-Robles R",
+      "Pastén-Hidalgo K",
+      "Riverón-Negrete L",
+      "Sicilia-Argumedo G",
+      "Rodríguez-Caballero A",
+      "Cedillo-Peláez C",
+      "Morales-Castillo P",
+      "Fernandez-Mejia C"
+    ],
+    "abstract": "Pharmacological doses of biotin have shown potential as therapeutic agent for several conditions such as diabetes, hyperlipidemia, multiple sclerosis, among others. While classical toxicity studies have considered biotin to be safe, reports showing that biotin supplementation alters tissue architecture without changing toxicity markers raise concerns about the safety of pharmacological amounts of biotin. The present study investigated the effects of dietary biotin supplementation on muscle structure and biochemical damage markers, a highly structured tissue whose effect of biotin has been poorly investigated. For eight weeks, two groups of nineteen 3-week-old BALB/cAnN male mice were fed either a control or a biotin-supplemented diet (1.76 or 97.7 mg biotin/kg diet). Light microscopy, transmission electron microscopy, and immunofluorescence studies were used for morphometry analysis. The protein abundance was evaluated by western blot analysis. Muscle damage indicators, lactate dehydrogenase and creatine kinase, were quantified by photometrically. Compared to the control group, the biotin-supplemented mice exhibited remarkable changes in muscle structure, myofiber diameter distribution, and an increase in the number of atypical nuclei in the center of the fiber. Electron microscopy showed loss of myofiber and sarcomere structure, mitochondrial rupture, and disarray of the nuclear envelope. Desmin immunofluorescence displayed alterations in its organization. Western analysis found changes in the protein abundance of desmin. No significant difference was found in muscle damage markers: lactate dehydrogenase and creatine kinase concentrations. These results caution on the effects of biotin supplementation on tissue structure and indicate the need to consider morphological effects in the determination of its toxicity.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141800/"
+  },
+  {
     "pmid": "42983836",
     "title": "Th17 cells and neutrophils: exploiting their crosstalk for multiple sclerosis therapeutics.",
     "date": "2026 Aug 7",
@@ -11729,6 +11861,22 @@
     "abstract": "Neurological complications are among typical clinical manifestations, both during the acute phase of SARS-CoV-2 infection and long-term post-acute COVID-19 sequelae, i.e., Long COVID. A growing body of evidence connects SARS-CoV-2 infection to systemic inflammation, peripheral immune dysregulation, functional alteration of the blood-brain barrier (BBB), neuroinflammatory processes, mitochondrial dysfunction and pathological protein aggregation, all of which are central to the pathogenesis of major neurodegenerative diseases. In this review, we discuss the converging shared underlying molecular mechanisms that link the 'acute' SARS-CoV-2 infection that often only lasts for days and 'chronic' neurodegenerative diseases that often take decades to develop. We further review human induced pluripotent stem cells (iPSCs)-derived brain organoid and BBB models for Parkinson's disease (PD) and Alzheimer's disease (AD) as well as artificial intelligence (AI)-facilitated knowledge graph methods that are used to hypothesize and validate the potential mechanistic links. We propose that besides the established links between viral infections and neurodegenerative or neuroinflammatory conditions, such as Epstein-Barr virus (EBV) in multiple sclerosis or herpes zoster in AD, SARS-CoV-2 infection might be another important factor driving the future burden of the most common neurodegenerative diseases.",
     "category": "Причины и механизмы РС",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42989040/"
+  },
+  {
+    "pmid": "43142054",
+    "title": "Knowledge, attitude, and determinants of multiple sclerosis among the population in Jeddah, Saudi Arabia.",
+    "date": "2026 Aug",
+    "journal": "Journal of family medicine and primary care",
+    "authors": [
+      "El-Gamal FM",
+      "Abdulqader A",
+      "Bajaber A",
+      "Jafar S",
+      "Alkaf Z"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a long-lasting demyelinating disease of the central nervous system. It can have a significant impact on affected individuals, their families, and society. To assess knowledge, attitude, and determinants of multiple sclerosis among the population in Jeddah, Saudi Arabia. This is a cross-sectional study where information was collected on 459 subjects using a validated questionnaire on knowledge about MS. SPSS was used to analyze the data, and different tests of significance were employed to study the significance of the relation between the variables. Logistic regression provided the odds ratio (OR), 95% confidence interval (CI), and Among the studied 459 subjects, self-report having doctor-diagnosed MS was provided by 2.4% of the studied subjects. Ex-smoking (OR: 22.1; 95% CI: 1.659, 295.3), hypertension (OR: 12.5; 95% CI: 1.95, 80.5), and family history of MS (OR: 22.3; 95% CI: 4.3, 117.1) were significantly associated with having MS ( The occurrence of MS is about 2.4%; however, the knowledge of the population about MS is poor; it is important for health care personnel to implement health education programs on MS to increase the knowledge of the population about the course, symptoms, risk factors, and management and reveal its association with the lifelong impact on the health of affected subjects.",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142054/"
   },
   {
     "pmid": "43066495",
@@ -13986,5 +14134,74 @@
     "abstract": "Theiler's murine encephalomyelitis virus (TMEV) represents a well-established experimental model for the progressive form of multiple sclerosis in susceptible SJL mice. In contrast, resistant C57BL/6 mice are able to completely clear the virus. Our previous data showed that OT-I mice on a resistant C57BL/6-background, which express an MHC-I-restricted T cell receptor specific for the chicken ovalbumin, are rendered susceptible to experimental intracerebral infection with TMEV. They also showed viral spread into the spinal cord due to an impaired T cell response. Because CD8",
     "category": "Другие исследования",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43134457/"
+  },
+  {
+    "pmid": "43143913",
+    "title": "Strategic positioning and long-term management of immune reconstitution therapies in multiple sclerosis: An expert consensus.",
+    "date": "2026",
+    "journal": "Therapeutic advances in neurological disorders",
+    "authors": [
+      "Mitsoudis N",
+      "Nikolakakis I",
+      "Aggelakis K",
+      "Giannouli E",
+      "Gouliovaki A",
+      "Grammatikopoulos G",
+      "Thanos N",
+      "Kerasnoudis A",
+      "Kotzamani D",
+      "Koutsodonti D",
+      "Maltezou M",
+      "Naoumis D",
+      "Ntalos P",
+      "Papageorgiou P",
+      "Papadimitriou D",
+      "Sotirli SA",
+      "Antonakopoulou A",
+      "Deftereos SN",
+      "Iliopoulos I",
+      "Kouremenos E",
+      "Bakirtzis C",
+      "Boziki MK",
+      "Stathopoulos P",
+      "Grigoriadis N"
+    ],
+    "abstract": "Immune Reconstitution Therapies (IRTs) represent a distinct class of Disease Modifying Therapies (DMTs) in Multiple Sclerosis (MS), mainly characterized by transient as opposed to continuous immunosuppression. Dedicated guidelines on the long-term management of this class of drugs are lacking. This study aimed to define the positioning of IRTs, specifically Cladribine tablets, addressing patient selection, family planning, and long-term therapeutic strategies. An expert consensus study conducted between March and July 2025. The Hellenic Academy of Neuroimmunology (HELANI) convened a Steering Committee and a 19-neurologist expert panel, selected among academic centers, public neurology departments and private hospitals/practices. Α three-round process was followed, comprising statement drafting, blinded online voting, and a face-to-face consensus meeting. Consensus required >80% agreement on a 5-point Likert scale. Of 24 initial assertions, 23 were retained for the final consensus framework. 22 achieved full consensus regarding both clinical principle and application. The panel established \"Timely\" high-efficacy intervention as the preferred treatment approach. Cladribine tablets were identified as the only IRT with sufficient data to support use in patients aged >55 years and was considered as appropriate for family planning without treatment interruption. One statement (vaccinations) was removed due to insufficient evidence. Regarding long-term management, consensus was achieved on the validity of re-treating clinically stable patients after Year 4; however, opposite views regarding the timing of re-treatment were expressed, advocating both continued maintenance and disease activity-driven approaches. Notably, Neurofilament Light (NfL) testing was unanimously rejected (0% agreement) as a standard monitoring tool. This consensus establishes a framework for the timely Use and long-term management of IRTs. Cladribine serves as a central pillar, offering advantages in family planning and older populations, while re-treatment paradigms require personalized timing.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143913/"
+  },
+  {
+    "pmid": "43141093",
+    "title": "Premature ageing of CD4(+) T cells in primary progressive but not relapsing-remitting multiple sclerosis.",
+    "date": "2026",
+    "journal": "Brain communications",
+    "authors": [
+      "Gustenberg AS",
+      "Walter C",
+      "Eschborn M",
+      "Janoschka C",
+      "Börsch AL",
+      "Tobinski AM",
+      "Stoll M",
+      "Heider D",
+      "Meyer Zu Hörste G",
+      "Thomas C",
+      "Klotz L"
+    ],
+    "abstract": "T cells play a central role in multiple sclerosis, an inflammatory, demyelinating disease of the central nervous system. While immune senescence is known to occur in multiple sclerosis, its presence across different disease subtypes and its impact on the entire T cell compartment remain unclear. We conducted transcriptional and epigenetic profiling of peripheral CD4",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141093/"
+  },
+  {
+    "pmid": "43140768",
+    "title": "Cardiovascular disease and cognitive decline: a reciprocal multisystem connection defined by apolipoproteins, sirtuins, and non-coding RNAs.",
+    "date": "2026",
+    "journal": "Frontiers in cell and developmental biology",
+    "authors": [
+      "Maiese K"
+    ],
+    "abstract": "The age of the global population continues to increase with expectations that over the next several decades more than 2 billion individuals will reach the age of 60 or greater. With this increase in lifespan, the prevalence of non-communicable diseases has markedly risen with the disorders of cardiovascular disease and cognitive decline, including Alzheimer's disease and multiple sclerosis, existing at the forefront to impact the world's population with significant morbidity and mortality. Cardiovascular and cognitive decline disorders are intimately linked through mechanisms of vascular disease, inflammation, metabolic dysfunction, loss of cellular energy stores, and oxidative stress, but despite multi-modality treatments disease progression can continue with the disorders and may involve clinical complications. Given these challenges, innovative treatment strategies are warranted that can address the onset and progression of cardiovascular disease and cognitive decline that involve apolipoproteins, such as apolipoprotein E, sirtuins, such as silent mating type information regulation 2 homolog 1 (",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140768/"
   }
 ]
