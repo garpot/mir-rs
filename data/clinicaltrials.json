@@ -1,5 +1,117 @@
 [
   {
+    "nct_id": "NCT07966426",
+    "title": "Multinuclear MRI in Central Nervous System Autoimmune Diseases",
+    "status": "NOT_YET_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-12-01",
+    "last_update": "2026-12-07",
+    "interventions": [
+      "²³Na MRI",
+      "³¹P MRS",
+      "Hyperpolarized Xenon-129 MRI"
+    ],
+    "summary": "This study aims to investigate the clinical value of multinuclear magnetic resonance imaging (MRI) in patients with central nervous system autoimmune diseases, including multiple sclerosis (MS), neuromyelitis optica spectrum disorder (NMOSD), myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD), acute disseminated encephalomyelitis (ADEM), and autoimmune encephalitis.\n\nConventional MRI plays an important role in diagnosing and monitoring these diseases, but it has limitations in detecting subtle tissue injury and assessing changes in brain metabolism. Multinuclear MRI, including sodium-23 MRI (23Na MRI), phosphorus-31 magnetic resonance spectroscopy (31P MRS), and hyperpolarized xenon-129 MRI (129Xe MRI), may provide additional information about brain tissue sodium levels, energy metabolism, and tissue microenvironment.\n\nThis prospective, single-center study plans to enroll 100 patients with central nervous system autoimmune diseases. Participants will undergo conventional MRI and multinuclear MRI examinations according to the study protocol. Hyperpolarized 129Xe MRI will be performed only in eligible participants following appropriate safety assessments.\n\nMRI findings will be analyzed in relation to disease activity, neurological impairment, and clinical characteristics. Participants will be followed up at 3, 6, and 12 months after enrollment.\n\nThe study aims to explore the potential value of multinuclear MRI in lesion detection, assessment of tissue injury, evaluation of disease activity, monitoring of treatment response, and prediction of long-term neurological outcomes.",
+    "url": "https://clinicaltrials.gov/study/NCT07966426"
+  },
+  {
+    "nct_id": "NCT05849467",
+    "title": "Central Nervous System Uptake of Anti-CD8+ T Cell Minibodies in Multiple Sclerosis and Progressive Multifocal Leukoencephalopathy",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE1"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2023-10-19",
+    "last_update": "2026-12-07",
+    "interventions": [
+      "89 Zr-Df-crefmirlimab"
+    ],
+    "summary": "Background:\n\nMultiple sclerosis (MS) and progressive multifocal leukoencephalopathy (PML) are disorders that affect the central nervous system (CNS). The CNS includes the brain, spinal cord, and optic nerves. Both diseases can cause muscle weakness and impair vision, speech, and coordination. Researchers are working to better understand how MS and PML affect the CNS.\n\nObjective: To test whether an experimental radioactive tracer (minibody) can help positron emission tomography (PET) scans detect certain immune cells in the CNS of people with MS and PML.\n\nEligibility:\n\nPeople aged 18 years and older with MS, other neuroinflammatory diseases with BBB leakage, or PML.\n\nDesign:\n\nParticipants will come to the clinic for at least 3 visits over 4 to 6 weeks.\n\nParticipants will undergo testing. They will have a physical and neurological exam. They will have blood tests and tests of their heart function. They will have a magnetic resonance imaging (MRI) scan of the brain. They may have a spinal tap: Their lower back will be numbed, and a needle will be inserted between the bones of the spine to withdraw fluid from around the spinal cord.\n\nMinibody is given through a tube with a needle placed in a vein in the arm. This takes 5 to 10 minutes. Participants will have heart function tests before and after receiving the minibody.\n\nParticipants may have a PET scan on the day of the Minibody and will return the next day for another PET scan. They will lie on a table that moves through a doughnut-shaped machine. This scan will take about 1 hour.\n\nParticipants with PML may opt to repeat the minibody infusion and the PET scan within 6 months.",
+    "url": "https://clinicaltrials.gov/study/NCT05849467"
+  },
+  {
+    "nct_id": "NCT05344469",
+    "title": "A NIS Evaluating Various Injectable and Oral Treatments in Patients With Relapsing Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2022-05-10",
+    "last_update": "2026-12-07",
+    "interventions": [
+      "ofatumumab",
+      "glatiramer acetate",
+      "interferon β1",
+      "teriflunomide",
+      "dimethyl fumarate (DMF)",
+      "diroximel fumarate (DRF)"
+    ],
+    "summary": "This is an observational, non-interventional, multicenter, open-label study in patients being treated with any approved injectable or selected oral DMT for RMS in Germany.\n\nProspective, primary data will be collected via questionnaires and an electronic case report form (eCRF) over a period of up to four years. Additionally, medical history of participants will be collected including disease duration, laboratory values, EDSS, MRI parameters and relapses.",
+    "url": "https://clinicaltrials.gov/study/NCT05344469"
+  },
+  {
+    "nct_id": "NCT07161258",
+    "title": "A Pharmacokinetics (PK), Pharmacodynamics (PD), Safety and Tolerability Study of Fenebrutinib in Children and Adolescents With Relapsing Multiple Sclerosis (RMS)",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-10-06",
+    "last_update": "2026-12-07",
+    "interventions": [
+      "Fenebrutinib"
+    ],
+    "summary": "This open label, single arm study will evaluate the PK and PD effects of fenebrutinib in children and adolescents with RMS aged between 10 and \\< 18 years.\n\nThis study consists of a Dose Exploration Period and an Optional Extension Period. Eligible participants may choose to continue treatment with fenebrutinib in the optional extension period after completing the dose exploration period.",
+    "url": "https://clinicaltrials.gov/study/NCT07161258"
+  },
+  {
+    "nct_id": "NCT00001975",
+    "title": "Study of Skin Tumors in Tuberous Sclerosis",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2000-01-26",
+    "last_update": "2026-12-07",
+    "interventions": [],
+    "summary": "Tuberous sclerosis is a rare, hereditary disease in which patients develop multiple tumors. Although not cancerous, the tumors can affect various organs, including the heart, lungs, kidneys, skin, and central nervous system, with serious medical consequences. The severity of disease varies greatly among patients, from barely detectable to fatal. This study will investigate what causes skin tumors to develop in patients with this disease.\n\nPatients with tuberous sclerosis 18 years and older may enroll in this study. Participants will undergo a medical history and thorough skin examination by a dermatologist. Those with skin tumors will be asked to undergo biopsy (tissue removal) of up to eight lesions, under a local anesthetic, for research purposes. The biopsies will all be done the same day. The tissue samples will be used for: examination of genetic changes, measurement of certain proteins and other substances, and growing in culture to study the genetics of tuberous sclerosis.\n\n...",
+    "url": "https://clinicaltrials.gov/study/NCT00001975"
+  },
+  {
+    "nct_id": "NCT07451600",
+    "title": "Effectiveness of TMS on Spasticity and Balance for Patients With MS",
+    "status": "COMPLETED",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-03-01",
+    "last_update": "2026-12-07",
+    "interventions": [
+      "rTMS",
+      "sham rTMS"
+    ],
+    "summary": "Recently, non-invasive brain stimulation modalities such as transcranial magnetic stimulation (rTMS) and transcranial direct current stimulation have become treatment options. Among these methods, rTMS is a non-invasive brain stimulation technique that can affect descending corticospinal pathways, thereby modulating cortical excitability in the motor area where it is applied. This study will examine the effect of rTMS application on spasticity and balance in patients with multiple sclerosis. In addition, the indirect effects of the applications on gait pattern, joint range of motion, and pain will be evaluated.",
+    "url": "https://clinicaltrials.gov/study/NCT07451600"
+  },
+  {
+    "nct_id": "NCT07978295",
+    "title": "Home Exercises in Patients Constantly Moving in a Wheelchair.",
+    "status": "COMPLETED",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2022-03-01",
+    "last_update": "2026-12-07",
+    "interventions": [
+      "Home-Based Interval Training Using a Wheelchair Exercise Device"
+    ],
+    "summary": "This study evaluated changes in pain, muscle stiffness, strength, body composition, and independence in daily activities over 12 months in 20 adults who use a wheelchair long term. All participants followed a home exercise program using the Active Tour Wheelchair device three times a week and received individualized dietary support. The researchers compared measurements taken before and after the program in the same participants. The study had no control group.",
+    "url": "https://clinicaltrials.gov/study/NCT07978295"
+  },
+  {
     "nct_id": "NCT06809192",
     "title": "Factorial Optimization Trial to Test Cognitive Behavioral Therapy Components for Multiple Sclerosis Fatigue",
     "status": "ACTIVE_NOT_RECRUITING",
@@ -131,6 +243,45 @@
     ],
     "summary": "In multiple sclerosis (MS), the presence of white matter lesions surrounded by a rim of iron is suggested to signify a more severe disease course. Iron rim lesions can be detected through their appearance on susceptibility-based brain MRI at either 3-Tesla or 7-Tesla strength. We know that the formation of chronic active lesions is not uniform across MS cohorts so identifying risk factors which predispose individuals to the formation of rim lesions may provide a useful biomarker for clinical progression. One candidate set of risk factors include genetic variants which prevent some MS patients from resolving acute inflammation following their initial wave of inflammatory demyelination at lesion onset.\n\nAdditionally, only small longitudinal clinical cohorts have reported the evolution of iron rim lesions many years after their initial formation, as well as their link to clinical disability or disease progression.\n\nNUH hold 7T-MRI scans of over 100 patients who received a research MRI with iron-sensitive sequences between 2008-2012. We will recruit 100 patients that received brain MRI several years ago to provide blood samples. The blood samples along with the previously acquired MRI scan will be sent to Johns Hopkins University in the US where genotyping studies will be performed to explore whether this genetic variation contributes to the accrual of chronic active rim lesions in MS. Patients who consent to provide blood samples will also have the option to consent to receive an additional 7-Tesla MRI scan which will allow us to compare how rim lesions evolve and whether their presence is correlated with disability. 30 MRI scans will initially be performed as funding for this amount is already secured.\n\nFollowing analysis of the pilot phase 1 data and securing additional funds, we will contact more patients who have already consented to receive the additional MRI to receive the scan",
     "url": "https://clinicaltrials.gov/study/NCT05123443"
+  },
+  {
+    "nct_id": "NCT05007483",
+    "title": "Efficacy of Diet on Quality of Life in Multiple Sclerosis",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2022-02-10",
+    "last_update": "2026-12-03",
+    "interventions": [
+      "BodyBio Balance Oil",
+      "Kirunal Fish Oil",
+      "BodyBio PC",
+      "Modified Paleolithic Elimination diet",
+      "Time Restricted Olive Oil Based (TROO) Ketogenic Diet",
+      "Usual diet with Dietary Guidelines for Americans Diet information"
+    ],
+    "summary": "The overarching goal of this project is to critically evaluate the efficacy of incorporating dietary guidance within multiple sclerosis (MS) care for improving long-term quality of life (QoL) compared to usual care. The primary objective of this study is to evaluate the effect of two dietary interventions (time restricted olive oil based (TROO) ketogenic and modified Paleolithic elimination) on MS QoL compared to usual care control (Dietary Guidelines for America), and the secondary objectives and the long-term effects on, motor function, low-contrast vision sensitivity, fatigue, mood, and disease activity assessed by brain imaging.",
+    "url": "https://clinicaltrials.gov/study/NCT05007483"
+  },
+  {
+    "nct_id": "NCT07660614",
+    "title": "A Study of LTX-002 in Adult Participants With Amyotrophic Lateral Sclerosis",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-04-29",
+    "last_update": "2026-12-03",
+    "interventions": [
+      "LTX-002",
+      "Placebo (aCSF)"
+    ],
+    "summary": "This study will examine what happens when patients with amyotrophic lateral sclerosis (ALS) are given an investigational medication (study drug) known as LTX-002. Specifically, the researchers will be looking at safety, tolerability (if someone has any side effects from the drug), pharmacokinetics (what the body does to the study drug) and pharmacodynamics (what the study drug does to the body). The study will also investigate the effect of the drug on indicators of the severity of ALS, such as markers in blood and in the cerebrospinal fluid (the fluid that surrounds the brain and spinal cord, CSF) and on measures of the participant's ability to move, speak, and breathe.",
+    "url": "https://clinicaltrials.gov/study/NCT07660614"
   },
   {
     "nct_id": "NCT07844070",
@@ -354,24 +505,6 @@
     ],
     "summary": "The purpose of this study is to examine the effects of dual-task training and cognitive rehabilitation on gait, balance, fatigue and cognitive performance in individuals with multiple sclerosis.",
     "url": "https://clinicaltrials.gov/study/NCT06949696"
-  },
-  {
-    "nct_id": "NCT07966426",
-    "title": "Multinuclear MRI in Central Nervous System Autoimmune Diseases",
-    "status": "NOT_YET_RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-12-01",
-    "last_update": "2026-12-01",
-    "interventions": [
-      "²³Na MRI",
-      "³¹P MRS",
-      "Hyperpolarized Xenon-129 MRI"
-    ],
-    "summary": "This study aims to investigate the clinical value of multinuclear magnetic resonance imaging (MRI) in patients with central nervous system autoimmune diseases, including multiple sclerosis (MS), neuromyelitis optica spectrum disorder (NMOSD), myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD), acute disseminated encephalomyelitis (ADEM), and autoimmune encephalitis.\n\nConventional MRI plays an important role in diagnosing and monitoring these diseases, but it has limitations in detecting subtle tissue injury and assessing changes in brain metabolism. Multinuclear MRI, including sodium-23 MRI (23Na MRI), phosphorus-31 magnetic resonance spectroscopy (31P MRS), and hyperpolarized xenon-129 MRI (129Xe MRI), may provide additional information about brain tissue sodium levels, energy metabolism, and tissue microenvironment.\n\nThis prospective, single-center study plans to enroll 100 patients with central nervous system autoimmune diseases. Participants will undergo conventional MRI and multinuclear MRI examinations according to the study protocol. Hyperpolarized 129Xe MRI will be performed only in eligible participants following appropriate safety assessments.\n\nMRI findings will be analyzed in relation to disease activity, neurological impairment, and clinical characteristics. Participants will be followed up at 3, 6, and 12 months after enrollment.\n\nThe study aims to explore the potential value of multinuclear MRI in lesion detection, assessment of tissue injury, evaluation of disease activity, monitoring of treatment response, and prediction of long-term neurological outcomes.",
-    "url": "https://clinicaltrials.gov/study/NCT07966426"
   },
   {
     "nct_id": "NCT07142291",
@@ -672,6 +805,23 @@
     "url": "https://clinicaltrials.gov/study/NCT07827586"
   },
   {
+    "nct_id": "NCT05119569",
+    "title": "A Study to Investigate the Efficacy of Fenebrutinib in Relapsing Multiple Sclerosis (RMS)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2022-03-01",
+    "last_update": "2026-11-30",
+    "interventions": [
+      "Fenebrutinib",
+      "Placebo"
+    ],
+    "summary": "This is a study evaluating the effect of fenebrutinib on brain magnetic resonance imaging (MRI) in participants with RMS. The safety and pharmacokinetics of fenebrutinib will also be evaluated. Participants will be randomized to receive either fenebrutinib or placebo. This study consists of two parts: Double-blind treatment (DBT) phase and an optional Open-label extension (OLE) phase.",
+    "url": "https://clinicaltrials.gov/study/NCT05119569"
+  },
+  {
     "nct_id": "NCT04130997",
     "title": "An Extension Study of Ublituximab in Participants With Relapsing Multiple Sclerosis",
     "status": "ACTIVE_NOT_RECRUITING",
@@ -747,22 +897,6 @@
     ],
     "summary": "Multiple sclerosis (MS) has been classically regarded as a chronic inflammatory autoimmune demyelinating disease of the central nervous system, along with a considerable pathological heterogeneity. Neuromyelitis optica (NMO) is a severe inflammatory, demyelinating disease, and its clinical characteristics include recurrent optic neuritis and longitudinally extensive transverse myelitis.\n\nCurrent therapies provide only modest control of progressive Multiple Sclerosis and Neuromyelitis Optica.Stem cell therapy might open a light horizon in approaching to an efficient treatment in progressive MS and NMO. In this study, the safety and efficacy of Human Umbilical Cord Mesenchymal Stem Cells transplantation will be evaluated in patients with progressive MS and NMO.",
     "url": "https://clinicaltrials.gov/study/NCT01364246"
-  },
-  {
-    "nct_id": "NCT05849467",
-    "title": "Central Nervous System Uptake of Anti-CD8+ T Cell Minibodies in Multiple Sclerosis and Progressive Multifocal Leukoencephalopathy",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE1"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2023-10-19",
-    "last_update": "2026-11-27",
-    "interventions": [
-      "89 Zr-Df-crefmirlimab"
-    ],
-    "summary": "Background:\n\nMultiple sclerosis (MS) and progressive multifocal leukoencephalopathy (PML) are disorders that affect the central nervous system (CNS). The CNS includes the brain, spinal cord, and optic nerves. Both diseases can cause muscle weakness and impair vision, speech, and coordination. Researchers are working to better understand how MS and PML affect the CNS.\n\nObjective: To test whether an experimental radioactive tracer (minibody) can help positron emission tomography (PET) scans detect certain immune cells in the CNS of people with MS and PML.\n\nEligibility:\n\nPeople aged 18 years and older with MS, other neuroinflammatory diseases with BBB leakage, or PML.\n\nDesign:\n\nParticipants will come to the clinic for at least 3 visits over 4 to 6 weeks.\n\nParticipants will undergo testing. They will have a physical and neurological exam. They will have blood tests and tests of their heart function. They will have a magnetic resonance imaging (MRI) scan of the brain. They may have a spinal tap: Their lower back will be numbed, and a needle will be inserted between the bones of the spine to withdraw fluid from around the spinal cord.\n\nMinibody is given through a tube with a needle placed in a vein in the arm. This takes 5 to 10 minutes. Participants will have heart function tests before and after receiving the minibody.\n\nParticipants may have a PET scan on the day of the Minibody and will return the next day for another PET scan. They will lie on a table that moves through a doughnut-shaped machine. This scan will take about 1 hour.\n\nParticipants with PML may opt to repeat the minibody infusion and the PET scan within 6 months.",
-    "url": "https://clinicaltrials.gov/study/NCT05849467"
   },
   {
     "nct_id": "NCT07706114",
@@ -1535,25 +1669,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07937852"
   },
   {
-    "nct_id": "NCT05344469",
-    "title": "A NIS Evaluating Various Injectable and Oral Treatments in Patients With Relapsing Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2022-05-10",
-    "last_update": "2026-11-16",
-    "interventions": [
-      "ofatumumab",
-      "glatiramer acetate",
-      "interferon β1",
-      "teriflunomide",
-      "dimethyl fumarate (DMF)",
-      "diroximel fumarate (DRF)"
-    ],
-    "summary": "This is an observational, non-interventional, multicenter, open-label study in patients being treated with any approved injectable or selected oral DMT for RMS in Germany.\n\nProspective, primary data will be collected via questionnaires and an electronic case report form (eCRF) over a period of up to four years. Additionally, medical history of participants will be collected including disease duration, laboratory values, EDSS, MRI parameters and relapses.",
-    "url": "https://clinicaltrials.gov/study/NCT05344469"
-  },
-  {
     "nct_id": "NCT07928765",
     "title": "Psychodrama for Adults With Relapsing-Remitting Multiple Sclerosis: A Mixed-Methods Study",
     "status": "COMPLETED",
@@ -1984,22 +2099,6 @@
     ],
     "summary": "This is a randomized, double-blind, controlled, parallel group, multicenter study to evaluate efficacy, safety and PK of a higher dose of ocrelizumab per intravenous (IV) infusion every 24 weeks (Q24W) in participants with RMS, in comparison to the approved 600 milligrams (mg) dose of ocrelizumab.",
     "url": "https://clinicaltrials.gov/study/NCT04544436"
-  },
-  {
-    "nct_id": "NCT07161258",
-    "title": "A Pharmacokinetics (PK), Pharmacodynamics (PD), Safety and Tolerability Study of Fenebrutinib in Children and Adolescents With Relapsing Multiple Sclerosis (RMS)",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-10-06",
-    "last_update": "2026-11-09",
-    "interventions": [
-      "Fenebrutinib"
-    ],
-    "summary": "This open label, single arm study will evaluate the PK and PD effects of fenebrutinib in children and adolescents with RMS aged between 10 and \\< 18 years.\n\nThis study consists of a Dose Exploration Period and an Optional Extension Period. Eligible participants may choose to continue treatment with fenebrutinib in the optional extension period after completing the dose exploration period.",
-    "url": "https://clinicaltrials.gov/study/NCT07161258"
   },
   {
     "nct_id": "NCT04075266",
@@ -3031,18 +3130,6 @@
     ],
     "summary": "The study aims at identifying the type of B and CD4 T cell subsets with pathogenic properties in the different clinical forms of multiple sclerosis. This research might open new therapeutic approaches for the treatment of multiple sclerosis particularly progressive MS.",
     "url": "https://clinicaltrials.gov/study/NCT04798651"
-  },
-  {
-    "nct_id": "NCT00001975",
-    "title": "Study of Skin Tumors in Tuberous Sclerosis",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2000-01-26",
-    "last_update": "2026-10-26",
-    "interventions": [],
-    "summary": "Tuberous sclerosis is a rare, hereditary disease in which patients develop multiple tumors. Although not cancerous, the tumors can affect various organs, including the heart, lungs, kidneys, skin, and central nervous system, with serious medical consequences. The severity of disease varies greatly among patients, from barely detectable to fatal. This study will investigate what causes skin tumors to develop in patients with this disease.\n\nPatients with tuberous sclerosis 18 years and older may enroll in this study. Participants will undergo a medical history and thorough skin examination by a dermatologist. Those with skin tumors will be asked to undergo biopsy (tissue removal) of up to eight lesions, under a local anesthetic, for research purposes. The biopsies will all be done the same day. The tissue samples will be used for: examination of genetic changes, measurement of certain proteins and other substances, and growing in culture to study the genetics of tuberous sclerosis.",
-    "url": "https://clinicaltrials.gov/study/NCT00001975"
   },
   {
     "nct_id": "NCT00001248",
@@ -4502,23 +4589,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07843823"
   },
   {
-    "nct_id": "NCT05119569",
-    "title": "A Study to Investigate the Efficacy of Fenebrutinib in Relapsing Multiple Sclerosis (RMS)",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2022-03-01",
-    "last_update": "2026-09-25",
-    "interventions": [
-      "Fenebrutinib",
-      "Placebo"
-    ],
-    "summary": "This is a study evaluating the effect of fenebrutinib on brain magnetic resonance imaging (MRI) in participants with RMS. The safety and pharmacokinetics of fenebrutinib will also be evaluated. Participants will be randomized to receive either fenebrutinib or placebo. This study consists of two parts: Double-blind treatment (DBT) phase and an optional Open-label extension (OLE) phase.",
-    "url": "https://clinicaltrials.gov/study/NCT05119569"
-  },
-  {
     "nct_id": "NCT04721717",
     "title": "AIM's Writing for Healing: A Workshop for Individuals Living With Paralysis",
     "status": "COMPLETED",
@@ -4894,27 +4964,6 @@
     ],
     "summary": "The aim of this clinical trial is exercise in sarcopenic MS patients to demonstrate the effectiveness of education. The main questions it aims to answer are: -Can exercise training make a change in muscle thickness in sarcopenic MS patients?\n\n--Does exercise training have an effect on balance in sarcopenic MS patients?\n\n\\- Does exercise training have an effect on the risk of falling in sarcopenic MS patients?\n\nParticipants will:\n\nThey will continue combined exercise applications 3 days a week for 8 weeks. Evaluations will be made before the application and at the end of the 8 weeks. The data will be analyzed afterwards.",
     "url": "https://clinicaltrials.gov/study/NCT06595394"
-  },
-  {
-    "nct_id": "NCT05007483",
-    "title": "Efficacy of Diet on Quality of Life in Multiple Sclerosis",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2022-02-10",
-    "last_update": "2026-09-18",
-    "interventions": [
-      "BodyBio Balance Oil",
-      "Kirunal Fish Oil",
-      "BodyBio PC",
-      "Modified Paleolithic Elimination diet",
-      "Time Restricted Olive Oil Based (TROO) Ketogenic Diet",
-      "Usual diet with Dietary Guidelines for Americans Diet information"
-    ],
-    "summary": "The overarching goal of this project is to critically evaluate the efficacy of incorporating dietary guidance within multiple sclerosis (MS) care for improving long-term quality of life (QoL) compared to usual care. The primary objective of this study is to evaluate the effect of two dietary interventions (time restricted olive oil based (TROO) ketogenic and modified Paleolithic elimination) on MS QoL compared to usual care control (Dietary Guidelines for America), and the secondary objectives and the long-term effects on, motor function, low-contrast vision sensitivity, fatigue, mood, and disease activity assessed by brain imaging.",
-    "url": "https://clinicaltrials.gov/study/NCT05007483"
   },
   {
     "nct_id": "NCT05057676",
@@ -6137,24 +6186,6 @@
     ],
     "summary": "This randomized controlled study was planned to compare the effects of delivering the same exercise content face-to-face and through telerehabilitation in individuals diagnosed with multiple sclerosis. All participants will receive circuit training for 8 weeks. The program will consist of two sessions per week, each lasting approximately 60 minutes. Assessments will be performed before and after treatment. Participants will be divided into two groups according to the mode of delivery: face-to-face and telerehabilitation. Telerehabilitation sessions will be conducted synchronously (via live connection) twice a week.\n\nThe study population will consist of adults aged 18-65 years with a diagnosis of MS who attend Istanbul University-Cerrahpaşa Hospital. Individuals who meet the eligibility criteria will be included in the study on a voluntary basis after being informed about the study. Participants will be allocated to the groups using stratified randomization based on EDSS scores.\n\nThe circuit training program will consist of endurance-, resistance-, and balance-focused exercise components. The effects of the interventions will be evaluated in terms of walking endurance and speed, functional mobility, dynamic balance, lower-extremity functional muscle strength, perceived walking ability, fatigue, quality of life, and the physical and psychological impact of MS. All assessments will be performed before the intervention and at the end of the 8-week program.",
     "url": "https://clinicaltrials.gov/study/NCT07770620"
-  },
-  {
-    "nct_id": "NCT07660614",
-    "title": "A Study of LTX-002 in Adult Participants With Amyotrophic Lateral Sclerosis",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE1",
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-04-29",
-    "last_update": "2026-08-18",
-    "interventions": [
-      "LTX-002",
-      "Placebo (aCSF)"
-    ],
-    "summary": "This study will examine what happens when patients with amyotrophic lateral sclerosis (ALS) are given an investigational medication (study drug) known as LTX-002. Specifically, the researchers will be looking at safety, tolerability (if someone has any side effects from the drug), pharmacokinetics (what the body does to the study drug) and pharmacodynamics (what the study drug does to the body). The study will also investigate the effect of the drug on indicators of the severity of ALS, such as markers in blood and in the cerebrospinal fluid (the fluid that surrounds the brain and spinal cord, CSF) and on measures of the participant's ability to move, speak, and breathe.",
-    "url": "https://clinicaltrials.gov/study/NCT07660614"
   },
   {
     "nct_id": "NCT05147220",
@@ -11155,23 +11186,6 @@
     ],
     "summary": "The goal of this study is to use ultra-high-resolution (UHR) PET imaging to better understand how the brain and spinal cord change in healthy aging and in neurological and psychiatric disorders such as Alzheimer's disease (AD), Parkinson's disease and related movement disorders, amyotrophic lateral sclerosis (ALS), and psychotic disorders. Researchers will use the NeuroExplorer PET/CT system, a new scanner that can show very small structures in the brain and spinal cord in much more detail than regular PET.\n\nThe main questions this study aims to answer are:\n\n* How do small but important brain regions (like the locus coeruleus, substantia nigra, and thalamic nuclei) change in healthy aging?\n* What early brain changes occur in neurodegenerative and psychotic disorders, and can they help improve early diagnosis?\n\nParticipants will:\n\n* Undergo PET and MRI brain scans using different tracers that measure brain metabolism (18F-FDG), synaptic density (¹⁸F-SynVesT-1), dopamine transporters (¹⁸F-PE2I), and tau protein buildup (¹⁸F-MK6240).\n* Complete cognitive and clinical assessments related to memory, mood, and motor or psychiatric symptoms, depending on their group.\n\nThis study will include healthy volunteers and patients with mild cognitive impairment due to Alzheimer´s disease, ALS, Parkinson's disease and related disorders, or psychotic disorders.\n\nThe results will help create detailed brain imaging maps for healthy aging and identify early biomarkers for different diseases to support better diagnosis and treatment in the future.",
     "url": "https://clinicaltrials.gov/study/NCT07509125"
-  },
-  {
-    "nct_id": "NCT07451600",
-    "title": "Effectiveness of TMS on Spasticity and Balance for Patients With MS",
-    "status": "RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-03-01",
-    "last_update": "2026-04-03",
-    "interventions": [
-      "rTMS",
-      "sham rTMS"
-    ],
-    "summary": "Recently, non-invasive brain stimulation modalities such as transcranial magnetic stimulation (rTMS) and transcranial direct current stimulation have become treatment options. Among these methods, rTMS is a non-invasive brain stimulation technique that can affect descending corticospinal pathways, thereby modulating cortical excitability in the motor area where it is applied. This study will examine the effect of rTMS application on spasticity and balance in patients with multiple sclerosis. In addition, the indirect effects of the applications on gait pattern, joint range of motion, and pain will be evaluated.",
-    "url": "https://clinicaltrials.gov/study/NCT07451600"
   },
   {
     "nct_id": "NCT07507201",

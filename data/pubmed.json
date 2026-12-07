@@ -10439,6 +10439,98 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43008258/"
   },
   {
+    "pmid": "43145974",
+    "title": "Enlarged Perivascular Spaces are Associated With Focal Brain Inflammation in Pediatric Multiple Sclerosis.",
+    "date": "2026 Dec 7",
+    "journal": "Annals of neurology",
+    "authors": [
+      "Margoni M",
+      "Meani A",
+      "Pagani E",
+      "Garbagni A",
+      "Rubin M",
+      "Preziosa P",
+      "Moiola L",
+      "Filippi M",
+      "Rocca MA"
+    ],
+    "abstract": "The objective of this study was to quantify enlarged perivascular space (ePVS) number, volume, and regional distribution in patients with pediatric MS (pedMS) and healthy controls (HCs) and to explore their association with clinical disability and brain structural damage. Seventy patients with pedMS and 22 matched HCs underwent clinical and 3.0T brain magnetic resonance imaging (MRI) assessments. Expanded Disability Status Scale (EDSS) score and cerebrovascular risk factors (cVRFs, hypertension, dyslipidemia, hyperglycemia, obesity, smoking, and alcohol consumption) were collected. T2-hyperintense lesions were quantified on dual-echo sequences; ePVS count and volume were manually evaluated on T2-/T1-weighted images. Lesion and ePVS topography were mapped across 5 regions: periventricular, juxtacortical, deep white matter (WM), deep gray matter (GM), and infratentorial. Normalized brain volume (NBV), white, cortical (NCV), and thalamic volumes were derived using FSL-SIENAx. Three patients with pedMS and no HCs had a single cVRF. Patients with PedMS exhibited higher ePVS number/volume than HCs (all p false discover rates [pFDR] < 0.001). Regionally, higher ePVS number and volume were found in juxtacortical, deep WM, deep GM, and infratentorial regions (pFDR ≤ 0.032), but not in periventricular regions (pFDR ≥ 0.580). In pedMS, higher ePVS number in the whole brain and juxtacortical region associated with higher T2-hyperintense lesion number (r = 0.361, pFDR = 0.015 and r = 0.363, pFDR = 0.015, respectively). Higher ePVS volume in the whole brain and juxtacortical region associated with higher T2-hyperintense lesion volume (r = 0.296, pFDR = 0.043 and r = 0.309, pFDR = 0.041, respectively). No associations were found between ePVS number/volume and other measures (pFDR ≥ 0.315). Higher ePVS burden is detectable in pedMS and is associated to T2-hyperintense lesion burden, but not to disease duration, disability, or brain atrophy, suggesting early inflammatory-related perivascular involvement in MS pathophysiology. ANN NEUROL 2026.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145974/"
+  },
+  {
+    "pmid": "43145197",
+    "title": "Sleep disturbances in multiple sclerosis: a systematic review and meta-analysis of pharmacological and non-pharmacological interventions.",
+    "date": "2026 Dec 7",
+    "journal": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology",
+    "authors": [
+      "Sharma A",
+      "Raj R",
+      "Azmi MO",
+      "Agarwal H",
+      "Khan M",
+      "Kaur A",
+      "Puchakayala N",
+      "Gupta S",
+      "Qidwai K",
+      "Uwishema O",
+      "Malhotra HS",
+      "Panchawagh S",
+      "Nithyanandam A",
+      "Garg RK"
+    ],
+    "abstract": "Sleep disturbances affect approximately 60% of individuals with multiple sclerosis (MS) and substantially impair quality of life. Prior reviews have been limited by narrow intervention scope, inconsistent outcome measures, and treatment of sleep as a secondary endpoint. A systematic search of PubMed, Embase, Scopus, and Web of Science was conducted from inception through June 2026, following PRISMA 2020 guidelines (PROSPERO: CRD420251062853). Eligible studies were RCTs enrolling adults with MS reporting validated subjective or objective sleep outcomes. Risk of bias was assessed using the Cochrane Risk of Bias Tool, certainty of evidence using GRADE, and meta-analysis was performed where comparability existed using a random-effects model. We included 27 studies, of which 20 were at high risk of bias. CBT-I showed promising effects in a single pilot trial, but evidence is insufficient to confirm its efficacy relative to other interventions. Exercise and complementary therapies improved self-reported sleep inconsistently, often without objective confirmation or in small, high-risk trials, and pharmacological interventions showed limited effects. In the meta-analysis (19 studies, 21 comparisons, 1,264 participants), interventions lowered PSQI scores compared with controls (MD -2.46, 95% CI -3.46 to -1.47; P < 0.001), with considerable heterogeneity (I² = 92.8%). Egger's test indicated small-study effects or publication bias (P < 0.001), and certainty of evidence was very low. Interventions produced a modest average improvement in self-reported sleep quality, but the certainty of evidence is very low and no intervention class was clearly superior. CBT-I, the guideline-recommended first-line treatment for chronic insomnia, requires confirmation in larger MS trials; exercise, complementary, and educational interventions may serve as adjuncts, and pharmacotherapy may be reserved for specific indications. Larger, standardised trials with longer follow-up are needed.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145197/"
+  },
+  {
+    "pmid": "43144781",
+    "title": "When walking wears you down: the impact of motor fatigability on cognition and balance in people with Multiple Sclerosis.",
+    "date": "2026 Dec 6",
+    "journal": "Archives of physical medicine and rehabilitation",
+    "authors": [
+      "Cardini R",
+      "Bertoni R",
+      "Carpinella I",
+      "Pegorini C",
+      "Tacchino A",
+      "Grange E",
+      "Guidotti V",
+      "Gallo A",
+      "Budassi T",
+      "Lanfranco T",
+      "Sbragia E",
+      "Brichetto G",
+      "Solaro C",
+      "Rovaris M",
+      "Cattaneo D",
+      "Gervasoni E"
+    ],
+    "abstract": "To investigate the effects of walking-induced fatigability on cognition and balance in people with Multiple Sclerosis (PwMS) and to determine whether these effects differ according to trait fatigue severity. Multicenter cross-sectional study with repeated assessments performed before (PRE), immediately after (POST), and 30 minutes after (REST) a fatiguing walking test (FWT). Hospital-based neurorehabilitation facilities. One-hundred twenty PwMS classified according to the Modified Fatigue Impact Scale (MFIS) into high-fatigue (MS_HF;MFIS ≥38;n=57) and low-fatigue (MS_LF;MFIS <38;n=63) groups, and 30 healthy subjects (HS). Participants underwent a FWT of up to 30 minutes. Assessments, including static balance tests and the Brief International Cognitive Assessment for Multiple Sclerosis (BICAMS), were performed before and immediately after the task. During all procedures, participants wore three Inertial Measurement Units (IMUs) for kinematic data acquisition. Cognitive performance assessed with BICAMS and postural control sway amplitude and entropy assessed through IMUs. Cognition worsened after the FWT in MS_HF (BICAMS PRE=23.4 [21.1; 25.6],POST=20.5 [18.5;22.5], REST= 20.3[18.2;22.2], p=0.001), but not in HS (PRE=30.2[27.7; 32.9],POST=30.0[27.3;32.3], REST= 28.7[26.2;31.1]) and in MS_LF (PRE=26.3[24.3; 28.2],POST=25.8[23.9;27.8] REST= 25.0[23.0;27.0). Similarly, medio-lateral (ML) sway amplitude increased from PRE to POST in MS_HF(0.094[0.078-0.111] vs 0.130[0.110-0.160]m/s²;p=0.001 partially recovering at REST (0.10[0.08-0.12]). A similar trend was noticed in MS_LF(0.069[0.061-0.079] vs 0.087[0.077-0.100]m/s²; vs 0.07[0.06-0.08]; p=0.001), whereas HS remained stable. Sample entropy ML decreased in MS_HF(1.57[1.47-1.67] vs 1.38[1.29-1.47];p=0.001) and MS_LF(1.71[1.64-1.77] vs 1.61[1.55-1.69];p=0.001), with no relevant changes in HS. Walking-induced fatigability negatively affects both cognition and postural control in ML directions among PwMS, with greater consequences in individuals with high trait fatigue suggesting that the effects of fatigability extend beyond isolated motor or cognitive systems reflecting shared central mechanisms that influence multiple functional domains. Fatigue-based stratification may support the development of more personalized rehabilitation strategies.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144781/"
+  },
+  {
+    "pmid": "43144505",
+    "title": "A Review of Remibrutinib, a Highly Selective Bruton's Tyrosine Kinase Inhibitor, in Multiple Sclerosis.",
+    "date": "2026 Dec 6",
+    "journal": "CNS drugs",
+    "authors": [
+      "Wiendl H",
+      "Airas L",
+      "Bermel R",
+      "Hersh CM",
+      "Cenni B",
+      "Pulz R",
+      "Willi R",
+      "Oh J",
+      "Montalban X"
+    ],
+    "abstract": "Bruton's tyrosine kinase (BTK) inhibitors represent an emerging class of therapeutics for diverse autoimmune conditions, including multiple sclerosis (MS). BTK is expressed in multiple cell types, including B cells and myeloid cells, such as macrophages and microglia, which play a role in the pathogenesis of MS. By targeting BTK in these cells, BTK inhibitors have the potential to address both peripherally mediated and central nervous system (CNS)-compartmentalized inflammation and may reduce relapse rates and delay disability progression in MS. Here, we present an overview of the therapeutic potential and current state of clinical development of BTK inhibitors in MS. Special emphasis is placed on remibrutinib-a highly selective and potent, covalent, CNS-penetrant, oral BTK inhibitor-with a deep dive into the available data supporting its potential as a treatment option in relapsing MS (RMS) and secondary progressive MS (SPMS).",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144505/"
+  },
+  {
     "pmid": "43140029",
     "title": "Mechanistic and translational insights into exosomal microRNAs in autoimmune disease modulation.",
     "date": "2026 Dec 5",
@@ -10556,6 +10648,27 @@
     "abstract": "BackgroundPercutaneous glycerin rhizotomy is a minimally invasive surgical option for trigeminal neuralgia (TN) which offers rapid recovery but is often associated with shorter durations of pain relief relative to microvascular decompression. This study investigates the relationship between post-operative facial numbness and long-term pain outcomes in a large, contemporary cohort of patients undergoing initial glycerin rhizotomy for TN.MethodsThe electronic medical records of 175 patients who underwent glycerin rhizotomy between 2011 and 2022 were reviewed. These patients were dichotomized according to the presence or absence of numbness within 14 days of rhizotomy. Pain recurrence was captured at any point during the postoperative follow-up period rather than at a fixed time point and was recorded using the BNI pain scale (recurrence defined as BNI ≥ IIIb) up to last follow-up or until pain recurrence occurred. Multivariable ordinal regression, Kaplan-Meier analysis, and Cox proportional-hazards analysis were used to evaluate the relationship between immediate post-operative numbness and pain outcomes. The primary Cox regression model was adjusted for age, sex, race, multiple sclerosis, and immediate postoperative numbness; the proportional hazards assumption was confirmed using Schoenfeld residuals. A review of literature was performed exploring the relationship between postoperative sensory deficits and long-term pain outcomes.ResultsPatients with immediate post-operative facial numbness (n = 48) had a significantly lower recurrence rate (58.3% vs. 78.7%, p < 0.01) compared to those without numbness (n = 127), with a median follow-up of 69 days (IQR: 12-385 days) for patients without immediate numbness and 58 days (IQR: 11-317 days) for patients with immediate numbness. On multivariable ordinal regression analysis, immediate post-operative numbness was significantly associated with lower pain (p < 0.01) and greater numbness (p < 0.01). Additionally, Cox proportional-hazards analysis revealed that immediate numbness was independently associated with a 49% reduced risk of pain recurrence (HR: 0.51; 95% CI: 0.32-0.81; p < 0.01). In a review of literature across all rhizotomy procedures, patients who developed immediate postoperative sensory deficits were significantly more likely to achieve pain freedom (pooled RR = 1.45, 95% CI: 1.16-1.82, p < 0.01).ConclusionIn this study, we found that immediate facial numbness was significantly associated with reduced pain and a lower risk of pain recurrence. Clinically, although post-operative facial numbness is often considered an undesirable side effect of rhizotomy, our results suggest it may serve as a useful indicator for assessing likelihood of pain recurrence.",
     "category": "Безопасность лечения",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43132923/"
+  },
+  {
+    "pmid": "43144628",
+    "title": "Hyperreflective foci as a biomarker of retinal inflammation, degeneration, and visual function in multiple sclerosis and neuromyelitis optica spectrum disorder.",
+    "date": "2026 Dec 4",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Cao L",
+      "Kong L",
+      "Ma Y",
+      "Wang H",
+      "Wang X",
+      "Kwapong WR",
+      "Liu G",
+      "Zhao Y",
+      "Zhou H",
+      "Wu B"
+    ],
+    "abstract": "Hyperreflective foci (HRF) are potential biomarkers of inflammatory activity and neurodegeneration, yet their clinical significance in multiple sclerosis (MS) and neuromyelitis optica spectrum disorder (NMOSD) remains inadequately characterized. We aimed to systematically evaluate HRF in MS and NMOSD and assess their associations with optic neuritis (ON) history, visual function, and retinal degeneration. This multicenter, cross-sectional, and longitudinal study included MS and NMOSD patients from three tertiary hospitals in China. HRF burden (density and volume proportion) was analyzed using a validated artificial intelligence algorithm. ON history, expanded disability status scale (EDSS), visual acuity (VA), and optical coherence tomography (OCT) /angiography (OCTA)-derived sublayer thicknesses and microvascular densities were recorded. Final analysis included 1005 eyes from 550 participants (232 controls, 126 MS patients, 192 NMOSD patients). ON-affected eyes exhibited higher HRF burden compared to both non-ON eyes and control eyes (all p < 0.001), a prominence most marked in NMOSD. HRF burden was associated with VA and EDSS (most p < 0.05); ON history significantly modified the associations with EDSS but not those with VA. HRF burden was associated with retinal structural and microvascular alterations, including thinner RNFL/GCIPL and lower SVC/CC density, with layer-specific patterns differing by ON history. A combined model incorporating HRF and OCT/OCTA parameters achieved an AUC of 0.896 for concurrent visual impairment and showed predictive value for follow-up visual impairment. HRF burden represents a promising imaging biomarker for evaluating retinal involvement, disease severity, and visual outcomes in neuroinflammatory conditions.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144628/"
   },
   {
     "pmid": "43132333",
@@ -10784,6 +10897,18 @@
     "abstract": "Natalizumab is a highly effective therapy for relapsing-remitting multiple sclerosis (RRMS), but its use during pregnancy is limited by concerns regarding fetal exposure and maternal relapse risk. Placental transfer increases during the second trimester and peaks in the third trimester, while early discontinuation may trigger disease reactivation. This study evaluated outcomes following natalizumab discontinuation during the second trimester. This retrospective cohort study included 13 pregnant women with RRMS who continued natalizumab into the second trimester and discontinued before the third. Data collected included EDSS scores, relapse events, MRI findings, and pregnancy outcomes. The primary outcome was maternal disease activity, defined as clinical relapse and/or new MRI lesions during pregnancy or the peri-delivery period. All patients delivered healthy infants without natalizumab-related complications. Four patients (30.8%) experienced peri-delivery disease activity. Two developed clinical relapses after natalizumab discontinuation during pregnancy, one had a new asymptomatic enhancing lesion on MRI immediately postpartum, and one developed a clinical relapse three months postpartum despite restarting natalizumab seven weeks after delivery. All affected patients had new postpartum MRI lesions. Disease activity occurred exclusively in women who discontinued natalizumab at or before 20 weeks' gestation. Higher baseline EDSS was observed in patients with disease activity. Delivery mode and breastfeeding were not associated with relapse risk. Second-trimester discontinuation of natalizumab was associated with a measurable risk of peri-delivery disease activity, although relapse rates appeared lower than previously reported with discontinuation prior to or during the first trimester. All patients with disease activity discontinued treatment at or before 20 weeks' gestation, suggesting that earlier second-trimester discontinuation may carry greater risk. Larger prospective studies are needed to better define optimal discontinuation timing during pregnancy.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43142882/"
+  },
+  {
+    "pmid": "43144629",
+    "title": "Letter to the editor on \"The epidemiologic trend of multiple sclerosis in Razavi Khorasan Province, Iran in fifteen-year period\" published in Multiple Sclerosis and Related Disorders 93 (2025) 106217.",
+    "date": "2026 Dec 3",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Zarghami M"
+    ],
+    "abstract": "",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144629/"
   },
   {
     "pmid": "43105776",
@@ -14203,5 +14328,37 @@
     "abstract": "The age of the global population continues to increase with expectations that over the next several decades more than 2 billion individuals will reach the age of 60 or greater. With this increase in lifespan, the prevalence of non-communicable diseases has markedly risen with the disorders of cardiovascular disease and cognitive decline, including Alzheimer's disease and multiple sclerosis, existing at the forefront to impact the world's population with significant morbidity and mortality. Cardiovascular and cognitive decline disorders are intimately linked through mechanisms of vascular disease, inflammation, metabolic dysfunction, loss of cellular energy stores, and oxidative stress, but despite multi-modality treatments disease progression can continue with the disorders and may involve clinical complications. Given these challenges, innovative treatment strategies are warranted that can address the onset and progression of cardiovascular disease and cognitive decline that involve apolipoproteins, such as apolipoprotein E, sirtuins, such as silent mating type information regulation 2 homolog 1 (",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43140768/"
+  },
+  {
+    "pmid": "43146295",
+    "title": "Acupuncture for Multiple Sclerosis-Related Pain: Clinical Evidence and Mechanistic Insights from a Neuroimmune Perspective - A Narrative Review.",
+    "date": "2026",
+    "journal": "Journal of pain research",
+    "authors": [
+      "Wang J",
+      "Yang C",
+      "Zhu F",
+      "Hao M",
+      "Liu J",
+      "Ma L",
+      "Xu L"
+    ],
+    "abstract": "Pain is common in multiple sclerosis (MS) and poses a major therapeutic challenge. About 2/3 of patients with MS report pain, which severely impacts quality of life. Only partial pain relief can be achieved by drug therapies, which are often limited by dose-dependent side effects, thus leading to growing interest in non-pharmacological therapies. Acupuncture is considered to be a multi-target intervention for chronic pain disorders and might present a potential treatment for MS-associated pain. However, the precise role and mechanisms of acupuncture in pain relief in MS have not been comprehensively investigated. In this narrative review, we synthesized findings from experimental pain models and from clinical studies of acupuncture in MS in order to evaluate the biological plausibility of acupuncture for MS-related pain and to clarify the gaps that currently prevent a definitive assessment of its efficacy. We searched PubMed, Embase, Web of Science, the Cochrane Library, CNKI, Wanfang and VIP for literature published between 2000 and July 2026 and integrated these findings with current knowledge of MS pain neurobiology. Mechanistically, acupuncture engages pathways that overlap with those implicated in MS-related pain, including modulation of the acupoint microenvironment and peripheral afferent signaling, descending inhibitory control and supraspinal processing, suppression of microglial and astrocytic activation with reduced neuroinflammatory signaling, and reprogramming of peripheral immune responses. Clinically, only 7 studies have reported pain-related outcomes in patients with MS. Only one used sham electroacupuncture as the control, whereas the other found no advantage of traditional acupuncture over minimal non-acupoint acupuncture, although the relevant outcome did not directly assess pain. We conclude that acupuncture is biologically plausible for MS-related pain, but that current clinical evidence is insufficient to support a recommendation. Trials targeting a defined pain phenotype, using validated pain measures as the primary endpoint, with adequate sham controls and longer follow-up, are now needed.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146295/"
+  },
+  {
+    "pmid": "43146096",
+    "title": "An Epigenetic-Oxidative-Inflammatory Framework for PD: Insights from Global Bibliometric Analysis.",
+    "date": "2026",
+    "journal": "Journal of inflammation research",
+    "authors": [
+      "Liu M",
+      "Qiao P",
+      "Lei M"
+    ],
+    "abstract": "Parkinson's disease (PD) epigenetics is a rapidly evolving field, yet its global research landscape, thematic evolution, and intellectual structure have not been systematically characterized. We conducted a systematic bibliometric analysis of PD epigenetics research published between 2000 and 2025 using the Web of Science Core Collection. After deduplication and relevance screening, 1700 articles were included. Bibliometrix was used for descriptive analyses, VOSviewer for collaboration and keyword networks, and CiteSpace for co-citation, clustering, timeline, and burst analyses. Publication output increased substantially over the study period, with cumulative output showing a strong exponential fit ( PD epigenetics has evolved into a broader and increasingly interdisciplinary research field spanning molecular regulation, computational analysis, and translational investigation. Future progress will depend on higher-resolution molecular profiling, longitudinal study designs, computational integration of complex datasets, and rigorous standardization of CSF- and extracellular vesicle-based approaches.",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146096/"
   }
 ]
