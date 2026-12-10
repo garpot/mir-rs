@@ -417,6 +417,23 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43135276/"
   },
   {
+    "pmid": "43164741",
+    "title": "A Disease-Associated MLKL Variant Linked to Multiple Sclerosis Drives Spontaneous Demyelination.",
+    "date": "2027 Feb",
+    "journal": "Glia",
+    "authors": [
+      "Huang Y",
+      "Wu L",
+      "Wang W",
+      "Ma S",
+      "Wang Y",
+      "Ying Z"
+    ],
+    "abstract": "Myelin integrity is essential for nervous system function, yet mechanisms underlying its disruption remain incompletely understood. Here, we identify a pathogenic role for a human mixed lineage kinase domain-like pseudokinase (MLKL) frameshift variant (rs561839347) found in patients with primary progressive multiple sclerosis that generates a truncated protein (hMLKL 1-390) and drives spontaneous demyelination. hMLKL 1-390 induces marked myelin breakdown in both the central and peripheral nervous systems in vivo. This effect is restricted to myelinating glia expression and is not observed upon neuronal expression. Mechanistically, hMLKL 1-390 lacks the ability to execute canonical necroptotic cell death but associates with myelin membranes, binds sulfatide in vitro, and disrupts myelin structure. Mutational analysis further demonstrates that membrane-targeting motifs are required for its demyelinating activity. Together, these findings reveal a noncanonical, necroptosis-independent function of MLKL in regulating myelin stability and demonstrate that structural alterations in MLKL may contribute to demyelination through aberrant membrane interactions.",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164741/"
+  },
+  {
     "pmid": "42965793",
     "title": "Cuprizone-Induced Demyelination and Remyelination Models of Multiple Sclerosis.",
     "date": "2027",
@@ -10225,6 +10242,22 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43152066/"
   },
   {
+    "pmid": "43163862",
+    "title": "Epstein-Barr Virus-Associated Dysautonomia With a Postural Orthostatic Tachycardia Syndrome Phenotype: A Case Report.",
+    "date": "2026 Nov",
+    "journal": "Cureus",
+    "authors": [
+      "Ribeiro AM",
+      "Dâmaso F",
+      "Oliveira JC",
+      "Ribeiro G",
+      "Jesus S"
+    ],
+    "abstract": "Postural orthostatic tachycardia syndrome (POTS) is a heterogeneous form of cardiovascular autonomic dysfunction characterized by orthostatic intolerance and excessive postural tachycardia in the absence of orthostatic hypotension. Infectious diseases are recognized triggers of POTS, although an association specifically with Epstein-Barr virus (EBV) infection has been documented only in isolated case reports. The heterogeneous presentation and absence of disease-specific biomarkers can delay recognition, particularly when neurological symptoms suggest an alternative central nervous system disorder. A 26-year-old woman developed progressive neurological and autonomic symptoms following acute EBV infection, including cervical pain, distal paresthesia, hyperreflexia, recurrent urinary retention, palpitations, dizziness, and presyncope. Given the clinical presentation and a family history of multiple sclerosis, extensive investigation excluded structural, inflammatory, and demyelinating disorders of the central nervous system. Orthostatic intolerance subsequently became the predominant feature, and tilt-table testing demonstrated a heart rate increase from 96 to 143 beats per minute without orthostatic hypotension, fulfilling the diagnostic criteria for POTS. Propranolol was poorly tolerated, whereas ivabradine was associated with progressive clinical improvement. This case highlights a broader post-infectious, potentially immune-mediated neurological and autonomic syndrome following EBV infection, with POTS as its predominant cardiovascular manifestation. Recurrent urinary retention suggested autonomic involvement beyond the cardiovascular system, while the coexistence of sensory symptoms and hyperreflexia warranted careful exclusion of structural and inflammatory central nervous system disorders.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43163862/"
+  },
+  {
     "pmid": "42953809",
     "title": "The Emerging Role of Optogenetics in Multiple Sclerosis Research.",
     "date": "2026 May",
@@ -10734,6 +10767,111 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43155309/"
   },
   {
+    "pmid": "43162381",
+    "title": "[Medical cannabis in palliative care : miracle or smoke screen ?].",
+    "date": "2026 Dec 9",
+    "journal": "Revue medicale suisse",
+    "authors": [
+      "Dorsaz K",
+      "Massy-Chalverat M",
+      "Cantin B",
+      "Rey A"
+    ],
+    "abstract": "The use of medical cannabis is attracting growing interest, despite heterogeneous clinical evidence. This article reviews the main indications for medical cannabis in palliative care. Potentially beneficial effects have been reported in oncology, particularly regarding pain, chemotherapy-induced nausea and vomiting, appetite, and overall quality of life. Outside the oncological setting, benefits have also been observed, notably in spasticity associated with multiple sclerosis and in the psychological and behavioral symptoms related to dementia. However, given the limited level of evidence supporting these effects, the initiation of medical cannabis treatment should primarily be based on shared decision-making with patients.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162381/"
+  },
+  {
+    "pmid": "43161485",
+    "title": "FGF induces reversible oligodendrocyte disease states and myelin damage.",
+    "date": "2026 Dec 9",
+    "journal": "Nature",
+    "authors": [
+      "Weigel MK",
+      "Cooper MH",
+      "Zaghi M",
+      "Bridges CM",
+      "Gopakumar J",
+      "Ho PP",
+      "Schoof M",
+      "Klibaite U",
+      "Pedraza S",
+      "Agirre E",
+      "Tilton-Low G",
+      "Bestard-Cuche N",
+      "Kukanja P",
+      "Anderson LG",
+      "Rodriguez VV",
+      "Jones G",
+      "Perrino JJ",
+      "Jorgens DM",
+      "Terasaki MR",
+      "Williams A",
+      "Steinman L",
+      "Castelo-Branco G",
+      "Zuchero JB"
+    ],
+    "abstract": "Myelin-forming oligodendrocytes ensure rapid, energy-efficient signal conduction in the central nervous system, and their dysfunction is linked to neuroinflammatory and neurodegenerative disorders, including multiple sclerosis and Alzheimer's disease",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161485/"
+  },
+  {
+    "pmid": "43158997",
+    "title": "Vision Related Symptoms in Multiple Sclerosis: Analysis of Patient Registry Data.",
+    "date": "2026 Dec 9",
+    "journal": "Ophthalmic & physiological optics : the journal of the British College of Ophthalmic Opticians (Optometrists)",
+    "authors": [
+      "Joshi MR",
+      "Freeman J"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a chronic neurological condition with a protracted and progressive disease course. Over 70% of people with MS (PwMS) experience intermittent and recurrent visual symptoms over the course of the disease. Due to the intermittent and recurrent nature of symptoms in MS, it is paramount to track visual changes throughout the disease period. Registries systematically collect health status information longitudinally using predefined protocols. This study reports on visual symptoms experienced by PwMS registered in the South West Impact of MS (SWIMS) Project. A retrospective analysis of 1701 participants enroled in the SWIMS project was conducted. Five visual symptoms, i.e., blurry vision, double vision, colour vision, painful vision and other visual problems (such as difficulty reading, focussing) were analysed along with frequency of visits to an ophthalmologist. The impact of visual symptoms on functioning (MSWS-12), disability (PDDS) and quality of life (MSIS-29) was also assessed. Among the 1701 participants, 72% reported visual symptoms, with blurry vision (57%) and double vision (32%) being the most reported symptoms. Most of the vision-related symptoms occurred within the first 5 years following MS diagnosis. 52% of PwMS visited an ophthalmologist at least once during the study period. The visual symptoms were associated with worsening balance and mobility, higher patient-reported disability and poorer quality of life. Visual symptoms are a common manifestation of MS and are related to poorer functioning, disability and quality of life.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158997/"
+  },
+  {
+    "pmid": "43158981",
+    "title": "Bee Venom in Multiple Sclerosis: Preclinical Immunomodulatory Mechanisms, Neuroprotective Potential, Safety, and Translational Challenges.",
+    "date": "2026 Dec 9",
+    "journal": "Molecular neurobiology",
+    "authors": [
+      "Khakdan F",
+      "Farzin TR"
+    ],
+    "abstract": "Multiple sclerosis (MS) is characterized by immune-mediated injury within the central nervous system, leading to myelin disruption and limited regenerative capacity. Although current disease-modifying treatments attenuate peripheral immune activity, they provide limited support for neuroprotection or remyelination. Bee venom (BV), a complex mixture of bioactive peptides and enzymes, has attracted interest as a potential immunomodulatory and neuroprotective agent based primarily on preclinical evidence, although its clinical therapeutic efficacy remains unestablished. This review summarizes findings from experimental autoimmune encephalomyelitis (EAE) and cellular models, including BV2 microglia, N2a neurons, and oligodendrocyte precursor cells. Experimental studies suggest that BV and its components may exert immunomodulatory and neuroprotective effects. Melittin has been reported to modulate NF-κB and MAPK signaling and reduce proinflammatory mediators, including TNF-α, IL-1β, IL-6, iNOS, and COX-2, in activated microglia and astrocytes. BV phospholipase A",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158981/"
+  },
+  {
+    "pmid": "43158899",
+    "title": "Serum neurofilament light chain as a biomarker of neuro-axonal damage and disability progression in older adults with primary progressive MS.",
+    "date": "2026 Dec 9",
+    "journal": "Journal of neurology",
+    "authors": [
+      "Klein Kranenbarg RAM",
+      "Blok KM",
+      "Marques AM",
+      "van Hasselt Y",
+      "van Rooij J",
+      "Asahaad N",
+      "de Brabander C",
+      "Claes F",
+      "Hoppenbrouwers I",
+      "Jafari N",
+      "van Rooij L",
+      "Samijn J",
+      "Hofer L",
+      "Sandgren S",
+      "Kuhle J",
+      "Tintu AN",
+      "de Beukelaar J",
+      "Wokke B",
+      "Smolders J"
+    ],
+    "abstract": "We assessed whether baseline serum neurofilament light chain (sNfL) and glial fibrillary acidic protein (sGFAP) are associated with subsequent disability progression in people with primary progressive multiple sclerosis (PPMS), and explored underlying mechanisms leveraging genetic risk variant rs10191329. In a prospective PPMS cohort, 169 participants had 1-year and 155 also had 2-year follow-up. Baseline sNfL and sGFAP Z scores were acquired. Associations with Expanded Disability Status Scale (EDSS) progression were evaluated using logistic regression adjusted for age and disease-modifying treatment (DMT). Genetic associations with biomarker levels were assessed. Median age was 60 years [IQR 53-66]. Baseline sNfL and sGFAP correlated with EDSS: ρ = 0.24, p = 0.001; ρ = 0.23, p = 0.002 and Age-Related Multiple Sclerosis Severity (ARMSS) score: ρ = 0.23, p = 0.002; ρ = 0.20, p = 0.006, respectively. Higher sNfL was associated with increased odds of 2-year EDSS progression (OR 1.51 [95%CI 1.04-2.25], p = 0.028), with increasing effect sizes at lower baseline EDSS cut-offs, reaching OR 1.81 ([95%CI 1.07-3.31], p = 0.027) at EDSS≤5.5. Participants homozygous for rs10191329 In our relatively older PPMS cohort elevated sNfL, but not sGFAP, associated with early subsequent disability progression. Associations with rs10191329, but not anti-inflammatory therapies, suggest that neuro-axonal damage may drive progression in this group. Higher sGFAP in DMT-treated participants may reflect indication bias and a different role for GFAP in this subgroup. These findings highlight sNfL as biomarker for neuro-axonal damage and prognostication in progressive MS.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158899/"
+  },
+  {
     "pmid": "42987244",
     "title": "Impact of 2024 Revisions of Multiple Sclerosis Diagnostic Criteria in People With Radiologically Isolated Syndrome.",
     "date": "2026 Dec 8",
@@ -10916,6 +11054,19 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43152219/"
   },
   {
+    "pmid": "43160010",
+    "title": "Prognostic value of visual evoked potentials and baseline MRI lesion burden in early-onset multiple sclerosis: a retrospective cohort study with a median follow-up of eight years.",
+    "date": "2026 Dec 8",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Suknjaja V",
+      "Sakalaš L"
+    ],
+    "abstract": "Early-onset multiple sclerosis (EOMS) accounts for 3-5% of cases and is characterised by pronounced early inflammatory activity, yet markers that identify, at initial work-up, the patients at highest risk of early recurrence are not firmly established. The 2024 revisions of the McDonald criteria accepted the optic nerve as a topographical site for dissemination in space and endorsed visual evoked potentials (VEP) as evidence of its involvement, consolidating their diagnostic role while their prognostic role remains untested. We examined the association of baseline VEP findings and MRI lesion burden with the time to a second clinical demyelinating event in a retrospective cohort of 43 patients with a first event before 19 years of age (2003-2015), all with brain MRI and VEP at work-up; time to a second relapse was analysed by Kaplan-Meier and Cox regression with robustness and bootstrap analyses. Median age at onset was 16.0 years and median follow-up 96 months (356 patient-years). A second relapse occurred in 33 patients (76.7%; median 12 months). An abnormal VEP (29/43; 67.4%) was associated with a shorter time to relapse (12 versus 48 months; HR 2.27, 95% CI 1.03-4.99; log-rank p = 0.042), most strongly in patients without clinical optic neuritis (HR 3.65, 95% CI 1.38-9.64; p = 0.007), but did not retain significance multivariably (HR 1.92, 95% CI 0.84-4.39; p = 0.122); lesion burden showed no association. An abnormal baseline VEP may carry prognostic information in EOMS, particularly where visual-pathway involvement is subclinical. Given the sample size and retrospective design, the finding is hypothesis-generating and requires prospective confirmation.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43160010/"
+  },
+  {
     "pmid": "43145974",
     "title": "Enlarged Perivascular Spaces are Associated With Focal Brain Inflammation in Pediatric Multiple Sclerosis.",
     "date": "2026 Dec 7",
@@ -11092,6 +11243,23 @@
     "abstract": "Bruton's tyrosine kinase (BTK) inhibitors represent an emerging class of therapeutics for diverse autoimmune conditions, including multiple sclerosis (MS). BTK is expressed in multiple cell types, including B cells and myeloid cells, such as macrophages and microglia, which play a role in the pathogenesis of MS. By targeting BTK in these cells, BTK inhibitors have the potential to address both peripherally mediated and central nervous system (CNS)-compartmentalized inflammation and may reduce relapse rates and delay disability progression in MS. Here, we present an overview of the therapeutic potential and current state of clinical development of BTK inhibitors in MS. Special emphasis is placed on remibrutinib-a highly selective and potent, covalent, CNS-penetrant, oral BTK inhibitor-with a deep dive into the available data supporting its potential as a treatment option in relapsing MS (RMS) and secondary progressive MS (SPMS).",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43144505/"
+  },
+  {
+    "pmid": "43160011",
+    "title": "Concurrent MOG-IgG positivity and CSF oligoclonal bands: diagnostic evolution in the MS-MOGAD overlap.",
+    "date": "2026 Dec 6",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Sönmez MT",
+      "Şen S",
+      "Arslan Mehdiyev D",
+      "Yetkin MF",
+      "Koç S",
+      "Terzi M"
+    ],
+    "abstract": "Concurrent serum myelin oligodendrocyte glycoprotein immunoglobulin G (MOG-IgG) positivity and cerebrospinal fluid (CSF)-restricted oligoclonal bands (OCBs) complicate differentiation between multiple sclerosis (MS) and MOG antibody-associated disease (MOGAD). We assessed baseline diagnostic criteria fulfillment and longitudinal diagnostic evolution. This single-center retrospective study included patients with serum MOG-IgG positivity (fixed cell-based assay) and CSF-restricted type 2 OCBs identified during the same attack-related evaluation. Two neurologists, blinded to initial diagnoses and follow-up, independently assessed the 2024 McDonald lesion-distribution and CSF-based pathway and the 2023 MOGAD criteria at baseline. Longitudinal clinical, MRI, and serological findings and clinician-assigned diagnoses were reviewed. Of 52 MOG-IgG-positive patients, nine were included (six women; median onset age, 28 years; median follow-up, five years). Six fulfilled the McDonald pathway; three also met MOGAD components A and B but not C, while three had low-positive MOG-IgG without supporting features. The other three fulfilled all MOGAD criteria. Initially, six were diagnosed with MS and three with MOGAD. Two were later reclassified from MS to MOGAD after steroid-dependent recurrent optic neuritis or myelitis during MS-directed therapy. Steroid dependency occurred in four of five patients ultimately classified as MOGAD and none classified as MS. All three initially low-positive patients became clearly positive on retesting; two retained MS diagnoses. Emerging clinical phenotypes may alter assessment of whether MS or MOGAD provides a better alternative diagnosis, prompting diagnostic reclassification. Findings also raise the possibility of coexisting MS and MOGAD, with different attacks reflecting distinct inflammatory processes; larger longitudinal studies are needed.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43160011/"
   },
   {
     "pmid": "43140029",
@@ -11772,6 +11940,53 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43153775/"
   },
   {
+    "pmid": "43164738",
+    "title": "Food choices and mental health in people with multiple sclerosis.",
+    "date": "2026 Dec 10",
+    "journal": "Disability and rehabilitation",
+    "authors": [
+      "Brice G",
+      "James AP",
+      "Rudaizky D",
+      "Black LJ",
+      "Dunlop E",
+      "Russell RD"
+    ],
+    "abstract": "Diet quality may influence mental health in people with multiple sclerosis (MS); however, it is unclear how they perceive relationships between food choices and mental health. This qualitative study aimed to explore perceived relationships between food choices and mental health in people with MS, and barriers and facilitators to improving food choices and mental health. Eight focus groups were conducted with 37 adults with MS and two spouses/carers (77% women; median (IQR) age = 59 (21) years). Data were analysed using reflexive, experiential thematic analysis. Findings were contextualised using the capability, opportunity, motivation-behaviour (COM‑B) model and theoretical domains framework (TDF). Three themes were constructed: (1) the cyclical nature of food and mood relationships; (2) roadblocks to eating well for mental wellbeing; (3) personalised approaches to living well with MS. Barriers clustered mostly in the opportunity (physical) COM-B component, with additional capability constraints. Most facilitators mapped to motivation. People with MS described relationships between their food choices and mental health that were often cyclical in nature, alongside barriers and facilitators to healthy food choices and mental wellbeing. Future research could co-design dietary and mental health resources to support healthy food choices, mental wellbeing, and self-management in people with MS.",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164738/"
+  },
+  {
+    "pmid": "43164280",
+    "title": "Overactive Bladder as a Predictor of Neurocognitive Outcomes.",
+    "date": "2026 Dec 10",
+    "journal": "Neurourology and urodynamics",
+    "authors": [
+      "Kozlov M",
+      "Adler R",
+      "Goliger M",
+      "Lazar J",
+      "Blaivas JG",
+      "Wein AJ",
+      "Weiss JP"
+    ],
+    "abstract": "Overactive bladder (OAB) symptoms have been linked to central neuropathic mechanisms and are common in neurocognitive disorders such as Parkinson's and Alzheimer's disease. This study investigates whether OAB may be a harbinger of neurocognitive disorders in patients without established neurologic diagnoses. Using the TriNetX Research Network, patients with OAB were compared to matched controls. Patients with prior neurologic disease were excluded. Patients were propensity matched on demographics, comorbidities, and healthcare utilization variables. Outcomes included varying neurocognitive disorders. After matching, OAB was associated with increased risks of incident Lewy body disease (0.2% vs 0.1%; HR: 1.88 [1.45-2.44]), Parkinson's disease (1.1% vs 0.7%; HR: 1.71 [1.55-1.88]), hydrocephalus (0.4% vs 0.2%; HR: 1.70 [1.45-2.01]), mild cognitive impairment (1.7% vs 1.4%; HR: 1.43 [1.33-1.54]), and Alzheimer's disease (1.3% vs 1.1%; HR: 1.32 [1.21-1.43]). OAB patients also demonstrated higher hazards for vascular dementia (0.7% vs 0.6%; HR: 1.27 [1.13-1.41]), a finding that remained significant after Bonferroni correction. The association with multiple sclerosis (0.3% vs 0.2%; HR: 1.24 [1.04-1.48]) was nominally significant but did not survive correction for multiple comparisons, and no significant difference emerged for frontotemporal dementia (0.1% vs 0.1%; HR: 1.23 [0.92-1.63]). Overactive bladder was associated with higher risks of developing Alzheimer's disease, Parkinson's disease, LBD and hydrocephalus, supporting the strong role of a central neurogenic mechanism in a subset of patients with OAB. Accordingly, OAB may reflect early neural dysfunction, highlighting its potential role as an early marker of neurocognitive disease.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164280/"
+  },
+  {
+    "pmid": "43162091",
+    "title": "Reviewer Comment on Schneider et al. \"Real-World Clinician Experience with Serum Neurofilament Light Chain in Multiple Sclerosis: A 2-Year Survey from the Largest Canadian MS Centre\".",
+    "date": "2026 Dec 10",
+    "journal": "The Canadian journal of neurological sciences. Le journal canadien des sciences neurologiques",
+    "authors": [
+      "Nathoo N"
+    ],
+    "abstract": "",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162091/"
+  },
+  {
     "pmid": "43113024",
     "title": "A systems biology framework for deciphering cell-type-specific ubiquitin-proteasome dysregulation in Multiple Sclerosis.",
     "date": "2026 Dec 1",
@@ -12354,6 +12569,25 @@
     "abstract": "The years 2024 and 2025 represent an important period of development for medical cannabis therapy in Germany. In addition to updated guidelines, high-quality randomized trials have been published, expanding the evidence base for multiple indications. At the same time, the Cannabis Act, which came into effect in April 2024, has fundamentally changed the regulatory framework for prescribers. This review summarizes the prescribing-relevant scientific developments of 2024 and 2025 by indication. Based on updated guidelines, new study data on chronic pain, chemotherapy-induced nausea, spasticity in multiple sclerosis, endometriosis, insomnia, migraine, and geriatric indications are presented. For chronic low back pain, Phase III data are now available confirming a significant but moderate effect of a standardized cannabis extract. For chemotherapy-induced nausea, a new trial demonstrates significant benefits over placebo as an adjunct to standard prophylaxis. The endometriosis guideline lists cannabinoids as a pharmacological treatment option for the first time. For multiple sclerosis, updated guidelines confirm the high level of evidence for nabiximols in treatment-resistant spasticity. Evidence is growing but requires a differentiated assessment of objective and patient-centred endpoints as well as consistently individualized dose titration following the principle of \"start low, go slow\".",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43149875/"
+  },
+  {
+    "pmid": "43164749",
+    "title": "Exosomes Derived From Th2 Cells Alleviate Neurological Inflammation In Vivo and In Vitro Which Was Related to the Activation of NF-κB Pathway.",
+    "date": "2026 Dec",
+    "journal": "Immunity, inflammation and disease",
+    "authors": [
+      "Zhang F",
+      "Cao X",
+      "Xiong J",
+      "Peng Y",
+      "Gao L",
+      "Zhou M",
+      "Xia M",
+      "Xiong Y"
+    ],
+    "abstract": "Multiple sclerosis (MS), which can affect the central nervous system, is a chronic autoimmune disease. Exosomes can regulate immune function, as carriers of immune regulatory factors. Therefore, we aimed to explore Th2 cell-derived exosomes' functions and mechanism in cell model and in animal model. Exosomes were used in LPS induced inflammatory model of BV-2 cells, followed with the analysis of CCK8, ELISA, flow cytometry and WB. And the results showed exosomes can reduce the level of inflammation and oxidative stress, and down-regulate the expression of inflammatory-related proteins NLRP3 and NF-κB. Then NLRP3 protein was overexpressed in BV-2 cells and in the EAE mice model, exosomes were used to inhibit inflammatory both in vivo and in vitro, followed with the analysis of CCK8, ELISA, flow cytometry, WB, HE staining and immunohistochemistry. With the NLRP3 overexpression in cells and in EAE mice, exosomes showed the functions which can reduce the level of inflammation and oxidative stress. What' more, the WB results in vivo showed, the treatment with exosomes showed lower levels of Caspase 1, Cleaved IL-1β, and p-NF-κB/NF-κB. Therefore, we thought exosomes derived from Th2 cells can alleviate neurological inflammation in BV-2 cells and in EAE mice model, and the possible mechanism may be related to the changes of NF-κB/NLRP3 pathway.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164749/"
   },
   {
     "pmid": "42983836",
@@ -15244,5 +15478,43 @@
     "abstract": "The most common demyelinating diseases of the central nervous system (CNS) are multiple sclerosis (MS), myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD), and neuromyelitis optica spectrum disorders (NMOSD). The glymphatic system has been implicated in several neurological diseases. However, efforts to study its role in demyelinating diseases of the CNS has been limited by the small sample size. A search was conducted on March 17, 2026. Studies were included if they compared the choroid plexus (CP) volume, diffusivity along the perivascular space (DTI-ALPS), or perivascular space (PVS) number and volume between patients with MS, MOGAD or NMOSD and healthy controls (HCs). The weighted mean difference (WMD) and their related 95% confidence interval (95%CI) were used as the effect measures. We included a total of 3,563 participants from 33 articles. Patients with MS had higher CP volume (WMD=0.31; 95%CI: 0.14-0.48) and PVS number (WMD=6.02; 95%CI: 3.48-8.56) and volume (WMD=18.67; 95%CI: 5.06-32.27) and lower DTI-ALPS (WMD=-0.10; 95%CI: -0.14- -0.06) compared to HCs. Patients with NMOSD had lower DTI-ALPS (WMD=-0.15; 95%CI: -0.27- -0.02) compared to HCs. Our findings suggest alterations in the glymphatic system characteristics and function in MS and NMOSD. However, evidence is still limited due to complexity of interaction with other variables such as disease modifying therapies and sample size especially among patients with MOGAD.",
     "category": "Другие исследования",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43151346/"
+  },
+  {
+    "pmid": "43162719",
+    "title": "Comparative effects of exercise interventions on depressive symptoms in people with disabilities: a systematic review and network meta-analysis.",
+    "date": "2026",
+    "journal": "Frontiers in psychology",
+    "authors": [
+      "Niu J",
+      "Luo J",
+      "Zhang X",
+      "Lin Z",
+      "Li S",
+      "Shi Y",
+      "Feng D"
+    ],
+    "abstract": "Depressive symptoms are common across neurological, physical, and developmental conditions associated with disability and may further compound pain, fatigue, activity limitations, and loss of independence. Exercise is a scalable non-pharmacological intervention, yet the comparative effects of different exercise modalities in people with disabilities remain uncertain. We systematically reviewed randomized controlled trials evaluating structured exercise for depressive symptoms in people with disabilities. PubMed, the Cochrane Library, Embase, and Web of Science were searched from inception to July 2026. Standardized mean differences (SMDs) were synthesized using a frequentist random-effects network meta-analysis, with lower scores indicating greater symptom improvement. Risk of bias was assessed with RoB 2. We examined heterogeneity, global and local inconsistency, P-score rankings, leave-one-out analyses, comparator-focused sensitivity analyses, and small-study effects. Eighteen trials comprising 37 arms and 899 participants formed a connected network of aerobic, mind-body, multimodal, resistance, and control interventions. Eleven trials involved participants with multiple sclerosis. Heterogeneity was moderate (I Multimodal exercise showed the most consistent evidence of benefit, while aerobic and mind-body exercise showed additional benefits in the comparator-focused sensitivity analysis. Confidence in these findings is limited by risk of bias, heterogeneity, and the predominance of multiple sclerosis trials. Treatment rankings should therefore be interpreted alongside confidence intervals, certainty of evidence, feasibility, safety, and participant preference. https://www.crd.york.ac.uk/PROSPERO/view/CRD420261492940, identifier CRD420261492940.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162719/"
+  },
+  {
+    "pmid": "43162610",
+    "title": "Multimodal MRI characterization of cingulate structural and functional abnormalities and their clinical associations in multiple sclerosis.",
+    "date": "2026",
+    "journal": "Frontiers in neurology",
+    "authors": [
+      "Wang X",
+      "Shi Y",
+      "Zheng Z",
+      "Wang Z",
+      "Zhang Y",
+      "Qu Y",
+      "Wang S",
+      "Xia N",
+      "Han X"
+    ],
+    "abstract": "Cognitive impairment, depression, and anxiety are common non-motor manifestations of multiple sclerosis (MS), but their neuroimaging substrates remain incompletely understood. The cingulate region is involved in cognitive control, emotional regulation, and large-scale network integration. This study aimed to characterize structural, microstructural, and functional abnormalities of the cingulate region in MS using multimodal magnetic resonance imaging (MRI) and to examine their clinical associations. This retrospective study included 24 patients with MS and 12 healthy controls. Multimodal MRI comprised voxel-based morphometry (VBM), diffusion tensor imaging (DTI), and resting-state functional connectivity (FC) analysis. Gray matter volume (GMV), fractional anisotropy (FA), mean diffusivity (MD), and cingulate-centered FC were compared between groups. Cognitive function, depressive symptoms, anxiety symptoms, and neurological disability were assessed using the Montreal Cognitive Assessment (MoCA), Hamilton Depression Rating Scale (HAMD), Hamilton Anxiety Rating Scale (HAMA), and Expanded Disability Status Scale (EDSS). Whole-brain VBM showed reduced GMV in the left medial superior frontal gyrus, left anterior cingulate and paracingulate gyri, and bilateral orbital superior frontal gyri. Region of interest (ROI) analysis further demonstrated lower GMV in the bilateral anterior cingulate and paracingulate gyri. DTI revealed reduced FA in multiple white matter tracts, while ROI analysis showed decreased FA and increased MD in the left cingulate gyrus. Resting-state analysis demonstrated reduced FC between the bilateral cingulate gyrus and multiple cortical, subcortical, and cerebellar regions. Several nominal associations were observed between cingulate imaging measures and cognitive or emotional scores; however, none of the 16 planned clinical-imaging correlations survived FDR correction. In this exploratory multimodal MRI study, patients with MS showed complementary structural, diffusion, and functional abnormalities involving the cingulate region. The clinical-imaging associations should be considered exploratory and require confirmation in larger prospective cohorts.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162610/"
   }
 ]

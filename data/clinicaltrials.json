@@ -1,5 +1,63 @@
 [
   {
+    "nct_id": "NCT00001975",
+    "title": "Study of Skin Tumors in Tuberous Sclerosis",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2000-01-26",
+    "last_update": "2026-12-10",
+    "interventions": [],
+    "summary": "Tuberous sclerosis is a rare, hereditary disease in which patients develop multiple tumors. Although not cancerous, the tumors can affect various organs, including the heart, lungs, kidneys, skin, and central nervous system, with serious medical consequences. The severity of disease varies greatly among patients, from barely detectable to fatal. This study will investigate what causes skin tumors to develop in patients with this disease.\n\nPatients with tuberous sclerosis 18 years and older may enroll in this study. Participants will undergo a medical history and thorough skin examination by a dermatologist. Those with skin tumors will be asked to undergo biopsy (tissue removal) of up to eight lesions, under a local anesthetic, for research purposes. The biopsies will all be done the same day. The tissue samples will be used for: examination of genetic changes, measurement of certain proteins and other substances, and growing in culture to study the genetics of tuberous sclerosis.",
+    "url": "https://clinicaltrials.gov/study/NCT00001975"
+  },
+  {
+    "nct_id": "NCT00794352",
+    "title": "Comprehensive Multimodal Analysis of Neuroimmunological Diseases of the Central Nervous System",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2008-10-01",
+    "last_update": "2026-12-10",
+    "interventions": [],
+    "summary": "Inflammatory or degenerative diseases of the brain and spinal cord, such as multiple sclerosis, may be related to problems with an individual s immune system. However, more information is needed on the ways in which the cells of the immune system interact with the central nervous system (CNS). This study will compare tests performed on both healthy volunteers and individuals who have signs or symptoms of immune-related damage to their CNS.\n\nThis study will include two groups of subjects at least 12 years old. Subjects will either have symptoms of immune-related CNS damage, or will be healthy volunteers selected for comparison purposes.\n\nStudy participants will visit the NIH Clinical Center on an outpatient basis for an initial evaluation visit. During the visit, patients will provide a comprehensive medical history and undergo a neurological examination, and will provide blood samples for research purposes. The healthy volunteers will be asked to schedule a return visit for a magnetic resonance imaging (MRI) procedure, and may be asked to undergo other tests requested by the study researchers on an as-needed basis. The group of patients with symptoms of immune-related CNS damage will be asked to undergo a series of tests, including the following:\n\n* MRI procedures, with a minimum of three brain MRIs and one spinal cord MRI taken approximately 4 weeks apart\n* A diagnostic lumbar puncture, performed on an outpatient basis\n* Tests of brain and vision activity\n* Additional blood and tissue samples\n\nPatients with symptoms of immune-related CNS damage may be offered the opportunity to participate in additional followup tests with NIH researchers.\n\n...",
+    "url": "https://clinicaltrials.gov/study/NCT00794352"
+  },
+  {
+    "nct_id": "NCT07914257",
+    "title": "Non-invasive Brain Stimulation to Improve Memory in Multiple Sclerosis",
+    "status": "NOT_YET_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2027-01-03",
+    "last_update": "2026-12-10",
+    "interventions": [
+      "High Definition transcranial Direct Current Stimulation",
+      "Sham High Definition transcranial Direct Current Stimulation"
+    ],
+    "summary": "The purpose of the study is to test whether low-level electric stimulation, called High Definition transcranial Direct Current Stimulation (HDtDCS), on the part of the brain (i.e., left inferior frontal gyrus) thought to aid in memory will improve verbal retrieval in multiple sclerosis patients. The primary outcome measures are neuropsychological assessments of verbal retrieval, and the secondary measures are neuropsychological assessments of other cognitive abilities and electroencephalography (EEG) measures.",
+    "url": "https://clinicaltrials.gov/study/NCT07914257"
+  },
+  {
+    "nct_id": "NCT07875309",
+    "title": "An Online Tailored Cognitive Therapy-Based Intervention for Depression in Multiple Sclerosis: ACTION-MS Online",
+    "status": "NOT_YET_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2027-01-01",
+    "last_update": "2026-12-10",
+    "interventions": [
+      "ACTION-MS website - an 8-week cognitive behavioural therapy intervention for depression.",
+      "The 'Health and Wellbeing in MS' website"
+    ],
+    "summary": "Individuals with MS experience significantly high levels of depression which are higher than in any other chronic illness or neurological disorder. Depression can occur at any point in the course of the disease. Cognitive behavioural therapy (CBT) has been found to be effective in treating depression in people with MS. However, many individuals with MS who would benefit from CBT for depression do not participate in face-to-face treatment due to lack of clinician referral, accessibility, modality preference, cost, and mobility and travel issues due to health reasons.\n\nGiven the acceptability and preference for telehealth treatment options, digital-based psychological interventions can be another appealing treatment option as these programs have the ability to deliver interactive CBT treatments for depression to individuals with MS at a time and location convenient to the individual.\n\nThe current trial proposes to test the acceptability, effectiveness, satisfaction and cost-effectiveness of an 8-week online depression intervention targeting individuals with multiple sclerosis and compare this intervention with an 8-week online health and wellbeing in MS informational intervention.",
+    "url": "https://clinicaltrials.gov/study/NCT07875309"
+  },
+  {
     "nct_id": "NCT07370935",
     "title": "Core Endurance, Balance, and Walking in Multiple Sclerosis",
     "status": "COMPLETED",
@@ -45,6 +103,88 @@
     ],
     "summary": "The goal of this clinical trial is to learn whether balance training supported by stroboscopic glasses improves functional performance, gait, and fatigue in adults with multiple sclerosis (MS). The main questions it aims to answer are:\n\n* Does stroboscopic balance training reduce fatigue more than conventional balance training?\n* Does stroboscopic balance training improve balance, walking, and functional mobility more than conventional balance training? Researchers will compare balance training with stroboscopic glasses to the same balance training without the glasses.\n\nParticipants will:\n\n* Attend balance training sessions 2 days per week for 6 weeks (30-35 minutes per session)\n* Complete balance, walking, and fatigue assessments before and after the 6-week program",
     "url": "https://clinicaltrials.gov/study/NCT07981909"
+  },
+  {
+    "nct_id": "NCT07804004",
+    "title": "A Safety and Efficacy Study Evaluating CTX112 in Subjects With Refractory Neurologic Autoimmune Disease",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE1"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-11-20",
+    "last_update": "2026-12-09",
+    "interventions": [
+      "CTX112"
+    ],
+    "summary": "This is a single-arm, open-label, multicenter, ascending dose Phase 1/2 trial evaluating the safety and preliminary efficacy of CTX112 in adult participants with neurological autoimmune diseases (AIDs), including Progressive Multiple Sclerosis, relapsing Neuromyelitis Optica Spectrum Disorder, relapsing Myelin Oligodendrocyte Glycoprotein Antiody-Associated Disease, refractory AutoImmune Encephalitis, and refractory Stiff Person Syndrome",
+    "url": "https://clinicaltrials.gov/study/NCT07804004"
+  },
+  {
+    "nct_id": "NCT07757568",
+    "title": "Prospective Evaluation of De-Escalation From antiCD-20 Therapies to Dimethyl Fumarate (Tecfidera) or Diroximel Fumarate (Vumerity)",
+    "status": "COMPLETED",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2023-03-07",
+    "last_update": "2026-12-09",
+    "interventions": [
+      "Vumerity",
+      "Tecfidera"
+    ],
+    "summary": "The investigators propose a multi-center pilot study, which aims to evaluate safety and efficacy of fumarates as de-escalation therapy in clinically stable MS patients previously treated with anti-CD20 therapy.",
+    "url": "https://clinicaltrials.gov/study/NCT07757568"
+  },
+  {
+    "nct_id": "NCT04821596",
+    "title": "Study of the Mechanisms of Action of Cladribine in Multiple Sclerosis",
+    "status": "COMPLETED",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2020-07-13",
+    "last_update": "2026-12-09",
+    "interventions": [
+      "biological collection"
+    ],
+    "summary": "The main objective of the project is therefore to study and thus better understand the immunomodulatory / anti-inflammatory effects of cladribine during multiple sclerosis.\n\nMost current and developing therapies targeting the immune system have no effect on the progressive phase of MS, during which neurodegeneration plays a predominant role. As mentioned above, the very promising results of clinical trials with cladribine tablets for the early and progressive phase of the disease have revealed immunomodulatory properties and suggested potential neuroprotective effects.\n\nIt therefore plans to further dissect one of these two parameters by designing in vitro studies with peripheral blood mononuclear cells (PBMC) from healthy donors and MS patients.",
+    "url": "https://clinicaltrials.gov/study/NCT04821596"
+  },
+  {
+    "nct_id": "NCT07982182",
+    "title": "A Study of 6-Week Home-Based Neuromuscular Electrical Stimulation Training for Mobility in Perimenopausal and Early Postmenopausal Women With Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-11-01",
+    "last_update": "2026-12-09",
+    "interventions": [
+      "neuromuscular electrical stimulation"
+    ],
+    "summary": "The goal of this clinical trial is to learn whether six weeks of at-home muscle stimulation to the quadriceps (thigh muscles) can improve mobility and muscle function in women ages 40-60 with multiple sclerosis who are in late perimenopause or early postmenopause.\n\nThe main questions it aims to answer are:\n\nDoes muscle stimulation improve walking ability? Does it improve the ability to move between positions, such as standing up from a chair? Does it improve quadriceps muscle function?\n\nResearchers will also assess fatigue, sleep, cognition, physical function, body composition, physical activity, and whether changes are related to hormone levels or other markers of multiple sclerosis. No comparison group is described.\n\nParticipants will:\n\nAttend an in-person visit before training and another after training. Complete 18 at-home quadriceps muscle stimulation sessions over six weeks, about three sessions per week, with a rest day between sessions.\n\nRecord session details, such as stimulation intensity and time of day, using a secure online platform.\n\nParticipation lasts about eight weeks.",
+    "url": "https://clinicaltrials.gov/study/NCT07982182"
+  },
+  {
+    "nct_id": "NCT07982507",
+    "title": "Role of Ankle Assistance on Mobility in Individuals Who Exhibit Walking Impairments",
+    "status": "RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-10-08",
+    "last_update": "2026-12-09",
+    "interventions": [
+      "PF assistance",
+      "DF assistance",
+      "Both PF and DF assistance",
+      "EXO unpowered"
+    ],
+    "summary": "The ability to walk is a primary goal of older adults both with and without neurologic disorders. Natural aging can hinder walking independence through slower speeds and increased falls risks. Deficits in walking ability are often accelerated and amplified in individuals with neurologic conditions such as stroke. A primary contributor to walking impairment is a reduction in ankle push-off forces, arising from muscle weakness, tendon stiffness, and reduced neural drive, that contribute to forward propulsion. To address reduced ankle push off, ankle exoskeletons (EXOs) offer the ability to provide forces in parallel with ankle muscle-tendon units and can enhance push off during walking. Deficits in push off are crucial for accelerating and maintaining walking speed, whereas deficits in foot clearance can lead to trips, increasing the risk of falls. Along with assisting calf muscles, ankle EXOs can also supplement muscles responsible for dorsiflexion and thus prevent foot-drop and reduce the overall risk of a trip.\n\nWhile the literature on ankle EXOs continues to grow, the vast majority of studies investigate straight-line, level ground walking either overground or on treadmills. These laboratory environments are necessary to evaluate device efficacy, and elucidate biomechanical mechanisms, yet this 'mode' of walking is only one of many tasks necessary to ambulate in the real world. For independent mobility in ecologically valid environments, people must be able to ascend and descend stairs and ramps, perform wide and tight turns, start and stop, sit-to-stand and stand-to-sit, etc. There are several EXO studies investigating stair ascent/descent and sloped walking and some of the other real-world tasks, yet how people utilize ankle assistance during turning remains critically understudied. With the long-term goal of improving mobility in the real-world, the investigators propose to investigate how ankle assistance from an EXO impacts natural walking by incorporating figure-8 turning.",
+    "url": "https://clinicaltrials.gov/study/NCT07982507"
   },
   {
     "nct_id": "NCT07776743",
@@ -109,6 +249,56 @@
     ],
     "summary": "The overall purpose of this research is to determine whether new macromolecular measures optimized for whole brain (gray matter and white matter) magnetic resonance imaging (MRI), predict neuro-cognitive impairment in multiple sclerosis (MS) patients.",
     "url": "https://clinicaltrials.gov/study/NCT04415372"
+  },
+  {
+    "nct_id": "NCT07609719",
+    "title": "A Study of Ocrelizumab Administered Subcutaneously in Participants With Multiple Sclerosis Who Switch From an Approved Anti-CD20 Therapy",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE4"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-09-02",
+    "last_update": "2026-12-08",
+    "interventions": [
+      "OCR SC"
+    ],
+    "summary": "The purpose of this study is to assess the imaging biomarkers, patient outcomes, safety, tolerability, and treatment satisfaction of ocrelizumab (OCR) combined with recombinant human hyaluronidase (rHuPH20) administered subcutaneously (SC) in participants with relapsing multiple sclerosis (RMS) or primary progressive multiple sclerosis (PPMS) after switching from another anti-cluster of differentiation 20 (aCD20) therapy approved for RMS (ofatumumab SC, ublituximab-xiiy intravenous \\[IV\\], ocrelizumab IV) or PPMS (ocrelizumab IV).",
+    "url": "https://clinicaltrials.gov/study/NCT07609719"
+  },
+  {
+    "nct_id": "NCT07295847",
+    "title": "A Study of AZD0120 in Autoimmune Diseases",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-01-09",
+    "last_update": "2026-12-08",
+    "interventions": [
+      "AZD0120",
+      "SOC"
+    ],
+    "summary": "This trial is a Phase 1b/2, open-label, multi-center, clinical study of AZD0120, a BCMA/CD19 dual targeting CAR+ T-cell therapy, to evaluate the safety and tolerability in adult participants with systemic sclerosis (SSc), idiopathic inflammatory myopathies (IIM), or difficult-to-treat rheumatoid arthritis (D2T RA).",
+    "url": "https://clinicaltrials.gov/study/NCT07295847"
+  },
+  {
+    "nct_id": "NCT05177523",
+    "title": "Imaging the Interplay Between Axonal Damage and Repair in Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2018-09-04",
+    "last_update": "2026-12-08",
+    "interventions": [
+      "MRI",
+      "Neurocognitive examination for healthy subjects",
+      "blood sampling"
+    ],
+    "summary": "This project is to:\n\n1. Quantify differences in axonal integrity and organization in aMS versus naPMS patients.\n2. Quantify changes in axonal integrity and organization in aMS versus naPMS patients over a two-year period.\n3. Validate the combination of imaging parameters that best differentiate aMS versus naPMS patients using histopathology.",
+    "url": "https://clinicaltrials.gov/study/NCT05177523"
   },
   {
     "nct_id": "NCT07966426",
@@ -178,18 +368,6 @@
     ],
     "summary": "This open label, single arm study will evaluate the PK and PD effects of fenebrutinib in children and adolescents with RMS aged between 10 and \\< 18 years.\n\nThis study consists of a Dose Exploration Period and an Optional Extension Period. Eligible participants may choose to continue treatment with fenebrutinib in the optional extension period after completing the dose exploration period.",
     "url": "https://clinicaltrials.gov/study/NCT07161258"
-  },
-  {
-    "nct_id": "NCT00001975",
-    "title": "Study of Skin Tumors in Tuberous Sclerosis",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2000-01-26",
-    "last_update": "2026-12-07",
-    "interventions": [],
-    "summary": "Tuberous sclerosis is a rare, hereditary disease in which patients develop multiple tumors. Although not cancerous, the tumors can affect various organs, including the heart, lungs, kidneys, skin, and central nervous system, with serious medical consequences. The severity of disease varies greatly among patients, from barely detectable to fatal. This study will investigate what causes skin tumors to develop in patients with this disease.\n\nPatients with tuberous sclerosis 18 years and older may enroll in this study. Participants will undergo a medical history and thorough skin examination by a dermatologist. Those with skin tumors will be asked to undergo biopsy (tissue removal) of up to eight lesions, under a local anesthetic, for research purposes. The biopsies will all be done the same day. The tissue samples will be used for: examination of genetic changes, measurement of certain proteins and other substances, and growing in culture to study the genetics of tuberous sclerosis.\n\n...",
-    "url": "https://clinicaltrials.gov/study/NCT00001975"
   },
   {
     "nct_id": "NCT07451600",
@@ -867,34 +1045,6 @@
     ],
     "summary": "The present study aims to evaluate the effectiveness of two different exergaming systems in addition to conventional treatment on physical functional capacity, balance, muscle strength, spasticity in lower limbs and quality of life compared to an isolated conventional intervention in patients with multiple sclerosis. The secondary aim will be to compare the differences between both exergaming groups.",
     "url": "https://clinicaltrials.gov/study/NCT06196866"
-  },
-  {
-    "nct_id": "NCT00794352",
-    "title": "Comprehensive Multimodal Analysis of Neuroimmunological Diseases of the Central Nervous System",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2008-10-01",
-    "last_update": "2026-11-30",
-    "interventions": [],
-    "summary": "Inflammatory or degenerative diseases of the brain and spinal cord, such as multiple sclerosis, may be related to problems with an individual s immune system. However, more information is needed on the ways in which the cells of the immune system interact with the central nervous system (CNS). This study will compare tests performed on both healthy volunteers and individuals who have signs or symptoms of immune-related damage to their CNS.\n\nThis study will include two groups of subjects at least 12 years old. Subjects will either have symptoms of immune-related CNS damage, or will be healthy volunteers selected for comparison purposes.\n\nStudy participants will visit the NIH Clinical Center on an outpatient basis for an initial evaluation visit. During the visit, patients will provide a comprehensive medical history and undergo a neurological examination, and will provide blood samples for research purposes. The healthy volunteers will be asked to schedule a return visit for a magnetic resonance imaging (MRI) procedure, and may be asked to undergo other tests requested by the study researchers on an as-needed basis. The group of patients with symptoms of immune-related CNS damage will be asked to undergo a series of tests, including the following:\n\n* MRI procedures, with a minimum of three brain MRIs and one spinal cord MRI taken approximately 4 weeks apart\n* A diagnostic lumbar puncture, performed on an outpatient basis\n* Tests of brain and vision activity\n* Additional blood and tissue samples\n\nPatients with symptoms of immune-related CNS damage may be offered the opportunity to participate in additional followup tests with NIH researchers.",
-    "url": "https://clinicaltrials.gov/study/NCT00794352"
-  },
-  {
-    "nct_id": "NCT07609719",
-    "title": "A Study of Ocrelizumab Administered Subcutaneously in Participants With Multiple Sclerosis Who Switch From an Approved Anti-CD20 Therapy",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE4"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-09-02",
-    "last_update": "2026-11-30",
-    "interventions": [
-      "OCR SC"
-    ],
-    "summary": "The purpose of this study is to assess the imaging biomarkers, patient outcomes, safety, tolerability, and treatment satisfaction of ocrelizumab (OCR) combined with recombinant human hyaluronidase (rHuPH20) administered subcutaneously (SC) in participants with relapsing multiple sclerosis (RMS) or primary progressive multiple sclerosis (PPMS) after switching from another anti-cluster of differentiation 20 (aCD20) therapy approved for RMS (ofatumumab SC, ublituximab-xiiy intravenous \\[IV\\], ocrelizumab IV) or PPMS (ocrelizumab IV).",
-    "url": "https://clinicaltrials.gov/study/NCT07609719"
   },
   {
     "nct_id": "NCT06551519",
@@ -2220,24 +2370,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07497399"
   },
   {
-    "nct_id": "NCT07295847",
-    "title": "A Study of AZD0120 in Autoimmune Diseases",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE1",
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-01-09",
-    "last_update": "2026-11-10",
-    "interventions": [
-      "AZD0120",
-      "SOC"
-    ],
-    "summary": "This trial is a Phase 1b/2, open-label, multi-center, clinical study of AZD0120, a BCMA/CD19 dual targeting CAR+ T-cell therapy, to evaluate the safety and tolerability in adult participants with systemic sclerosis (SSc), idiopathic inflammatory myopathies (IIM), or difficult-to-treat rheumatoid arthritis (D2T RA).",
-    "url": "https://clinicaltrials.gov/study/NCT07295847"
-  },
-  {
     "nct_id": "NCT04544436",
     "title": "A Study to Evaluate the Efficacy, Safety and Pharmacokinetics (PK) of a Higher Dose of Ocrelizumab in Adults With Relapsing Multiple Sclerosis (RMS)",
     "status": "ACTIVE_NOT_RECRUITING",
@@ -2351,23 +2483,6 @@
     ],
     "summary": "The purpose of this randomized, double-blind, placebo-controlled, parallel group study is to determine the efficacy of frexalimab in delaying the disability progression and the safety up to 36 months double-blind administration of study intervention compared to placebo in male and female participants with nrSPMS (aged 18 to 60 years at the time of enrollment). People diagnosed with nrSPMS are eligible for enrollment as long as they meet all the inclusion criteria and none of the exclusion criteria. Study details include:\n\n* This event-driven study will end when the target number of 6-month cCDP events is achieved, and the study is expected to last 43 months from randomization of the first participant to the common study end.\n* The number of scheduled visits will be up to 25 (including 3 follow-up visits) with a visit frequency of every month for the first 6 months and then every 3 months.\n* If the prespecified number of events for 6-month cCDP is not reached by V21/W180, scheduled visits will continue every 3 months.",
     "url": "https://clinicaltrials.gov/study/NCT06141486"
-  },
-  {
-    "nct_id": "NCT07914257",
-    "title": "Non-invasive Brain Stimulation to Improve Memory in Multiple Sclerosis",
-    "status": "NOT_YET_RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-11-01",
-    "last_update": "2026-11-09",
-    "interventions": [
-      "High Definition transcranial Direct Current Stimulation",
-      "Sham High Definition transcranial Direct Current Stimulation"
-    ],
-    "summary": "The purpose of the study is to test whether low-level electric stimulation, called High Definition transcranial Direct Current Stimulation (HDtDCS), on the part of the brain (i.e., left inferior frontal gyrus) thought to aid in memory will improve verbal retrieval in multiple sclerosis patients. The primary outcome measures are neuropsychological assessments of verbal retrieval, and the secondary measures are neuropsychological assessments of other cognitive abilities and electroencephalography (EEG) measures.",
-    "url": "https://clinicaltrials.gov/study/NCT07914257"
   },
   {
     "nct_id": "NCT07667322",
@@ -3363,23 +3478,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07889271"
   },
   {
-    "nct_id": "NCT07804004",
-    "title": "A Safety and Efficacy Study Evaluating CTX112 in Subjects With Refractory Neurologic Autoimmune Disease",
-    "status": "NOT_YET_RECRUITING",
-    "phase": [
-      "PHASE1",
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-11-01",
-    "last_update": "2026-10-22",
-    "interventions": [
-      "CTX112"
-    ],
-    "summary": "This is a single-arm, open-label, multicenter, ascending dose Phase 1/2 trial evaluating the safety and preliminary efficacy of CTX112 in adult participants with neurological autoimmune diseases (AIDs), including Progressive Multiple Sclerosis, relapsing Neuromyelitis Optica Spectrum Disorder, relapsing Myelin Oligodendrocyte Glycoprotein Antiody-Associated Disease, refractory AutoImmune Encephalitis, and refractory Stiff Person Syndrome",
-    "url": "https://clinicaltrials.gov/study/NCT07804004"
-  },
-  {
     "nct_id": "NCT07689682",
     "title": "OPM- MEG in Non-immune And iMmune-medIated Neurological Disease",
     "status": "RECRUITING",
@@ -3893,23 +3991,6 @@
     ],
     "summary": "The overarching aim is to assess the role of microglial activation and norepinephrine transporter binding in pathogenesis of MS-related fatigue, using novel Positron Emission Tomography (PET) radiotracers, \\[F-18\\]PBR06 and \\[C-11\\]MRB.\n\nSpecific Aims:\n\nSpecific Aim 1: To determine the relationship of cerebral microglial activation, as assessed by \\[F-18\\]PBR06 PET, with MS-related fatigue.\n\nSpecific Aim 2: To determine the relationship of norepinephrine transporter (NET) binding, as assessed by \\[C-11\\]MRB PET, with MS-related fatigue.\n\nSpecific Aim 3: To determine the relationship of microglial activation and NET binding, with grey matter pathology (lesion load and brain atrophy) assessed using 7T MRI, and evaluate their independent contribution in development of MS-related fatigue.",
     "url": "https://clinicaltrials.gov/study/NCT04144257"
-  },
-  {
-    "nct_id": "NCT07875309",
-    "title": "An Online Tailored Cognitive Therapy-Based Intervention for Depression in Multiple Sclerosis: ACTION-MS Online",
-    "status": "NOT_YET_RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-11-01",
-    "last_update": "2026-10-15",
-    "interventions": [
-      "ACTION-MS website - an 8-week cognitive behavioural therapy intervention for depression.",
-      "The 'Health and Wellbeing in MS' website"
-    ],
-    "summary": "Individuals with MS experience significantly high levels of depression which are higher than in any other chronic illness or neurological disorder. Depression can occur at any point in the course of the disease. Cognitive behavioural therapy (CBT) has been found to be effective in treating depression in people with MS. However, many individuals with MS who would benefit from CBT for depression do not participate in face-to-face treatment due to lack of clinician referral, accessibility, modality preference, cost, and mobility and travel issues due to health reasons.\n\nGiven the acceptability and preference for telehealth treatment options, digital-based psychological interventions can be another appealing treatment option as these programs have the ability to deliver interactive CBT treatments for depression to individuals with MS at a time and location convenient to the individual.\n\nThe current trial proposes to test the acceptability, effectiveness, satisfaction and cost-effectiveness of an 8-week online depression intervention targeting individuals with multiple sclerosis and compare this intervention with an 8-week online health and wellbeing in MS informational intervention.",
-    "url": "https://clinicaltrials.gov/study/NCT07875309"
   },
   {
     "nct_id": "NCT07749690",
@@ -6646,21 +6727,6 @@
     ],
     "summary": "This study will evaluate the pharmacokinetics, pharmacodynamics, safety, immunogenicity, and radiological and clinical effects of subcutaneous (SC) administration of ocrelizumab compared with the intravenous (IV) infusion of ocrelizumab in patients with either relapsing multiple sclerosis (RMS) or primary progressive multiple sclerosis (PPMS).",
     "url": "https://clinicaltrials.gov/study/NCT05232825"
-  },
-  {
-    "nct_id": "NCT07757568",
-    "title": "Prospective Evaluation of De-Escalation From antiCD-20 Therapies to Dimethyl Fumarate (Tecfidera) or Diroximel Fumarate (Vumerity)",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2023-03-07",
-    "last_update": "2026-08-11",
-    "interventions": [
-      "Vumerity",
-      "Tecfidera"
-    ],
-    "summary": "The investigators propose a multi-center pilot study, which aims to evaluate safety and efficacy of fumarates as de-escalation therapy in clinically stable MS patients previously treated with anti-CD20 therapy.",
-    "url": "https://clinicaltrials.gov/study/NCT07757568"
   },
   {
     "nct_id": "NCT07756268",
@@ -12724,22 +12790,6 @@
     ],
     "summary": "The aim of this project is to assess properly the clinical efficacy of TolDec therapy by imaging, clinical and surrogate end-points related with the activity of the disease.",
     "url": "https://clinicaltrials.gov/study/NCT04530318"
-  },
-  {
-    "nct_id": "NCT04821596",
-    "title": "Study of the Mechanisms of Action of Cladribine in Multiple Sclerosis",
-    "status": "COMPLETED",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2020-07-13",
-    "last_update": "2026-02-18",
-    "interventions": [
-      "biological collection"
-    ],
-    "summary": "The main objective of the project is therefore to study and thus better understand the immunomodulatory / anti-inflammatory effects of cladribine during multiple sclerosis.\n\nMost current and developing therapies targeting the immune system have no effect on the progressive phase of MS, during which neurodegeneration plays a predominant role. As mentioned above, the very promising results of clinical trials with cladribine tablets for the early and progressive phase of the disease have revealed immunomodulatory properties and suggested potential neuroprotective effects.\n\nIt therefore plans to further dissect one of these two parameters by designing in vitro studies with peripheral blood mononuclear cells (PBMC) from healthy donors and MS patients.",
-    "url": "https://clinicaltrials.gov/study/NCT04821596"
   },
   {
     "nct_id": "NCT07412431",
@@ -21072,22 +21122,6 @@
     "interventions": [],
     "summary": "The Swiss-Ped-IBrainD is a national patient registry that collects information on diagnosis, symptoms, treatment, and follow-up of pediatric patients with an inflammatory brain disease in Switzerland. It was first implemented in 2020 in the pediatric clinic of the university hospital in Bern. Further centers all over Switzerland opened for recruitment after that: Aarau, Basel, Bellinzona, Chur, Geneva, Lausanne, Lucerne, St. Gallen, Winterthur and Zurich. The center in Fribourg is expected open for recruitment in 2025. The registry provides data for national and international monitoring and research. It supports research on inflammatory brain diseases in Switzerland and the exchange of knowledge between clinicians, researchers, and therapists. The registry aims to improve the treatment of children with inflammatory brain diseases and optimizing their health care and quality of life.",
     "url": "https://clinicaltrials.gov/study/NCT05017142"
-  },
-  {
-    "nct_id": "NCT05177523",
-    "title": "Imaging the Interplay Between Axonal Damage and Repair in Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2018-09-04",
-    "last_update": "2024-12-16",
-    "interventions": [
-      "MRI",
-      "Neurocognitive examination for healthy subjects",
-      "blood sampling"
-    ],
-    "summary": "This project is to:\n\n1. Quantify differences in axonal integrity and organization in aMS versus naPMS patients.\n2. Quantify changes in axonal integrity and organization in aMS versus naPMS patients over a two-year period.\n3. Validate the combination of imaging parameters that best differentiate aMS versus naPMS patients using histopathology.",
-    "url": "https://clinicaltrials.gov/study/NCT05177523"
   },
   {
     "nct_id": "NCT05808101",
