@@ -434,6 +434,24 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43164741/"
   },
   {
+    "pmid": "43169262",
+    "title": "Teriflunomide's role on Tax and HBZ expression in HTLV-1-associated myelopathy/tropical spastic paraparesis (HAM/TSP): a path towards targeted therapy.",
+    "date": "2027 Feb",
+    "journal": "New microbes and new infections",
+    "authors": [
+      "Ahmadi Ghezeldasht S",
+      "Rezaee SA",
+      "Miri R",
+      "Vahidi Z",
+      "Nahayati M",
+      "Boostani R",
+      "Mosavat A"
+    ],
+    "abstract": "Human T-cell leukaemia virus type 1 (HTLV-1) causes HAM/TSP, a chronic neuroinflammatory disease. The viral genes, HTLV-1 Teriflunomide had no significant effect on HTLV-1 Teriflunomide did not significantly alter HTLV-1 genes expression or PVL. These findings suggest that its therapeutic effects may be primarily mediated by modulation of lymphocyte proliferation rather than by direct effects on viral transcription. Future studies should evaluate combination strategies targeting both host cell dynamics and HTLV-1 gene expression.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169262/"
+  },
+  {
     "pmid": "42965793",
     "title": "Cuprizone-Induced Demyelination and Remyelination Models of Multiple Sclerosis.",
     "date": "2027",
@@ -759,6 +777,28 @@
     "abstract": "In primary Sjögren's Syndrome (pSS), neurologic involvement is not uncommon. We aim to determine the frequency of central and/or peripheral neurological involvement in patients with pSS and factors that influence neurological involvement. It was a retrospective cross-sectional study. 50 pSS patients, 50 controls were included. Neurological examinations, cognitive tests, Beck Depression Inventory (BDI), Fatigue Severity Scale (FSS), Leeds Assessment of Neuropathic Symptoms & Signs Pain Scale (LANSS), electromyography (EMG) were carried out on both groups. Neuroimaging and needle EMG were performed only in the patient group. The healthy controls did not undergo these procedures. 96% of the cases were female (median age 51.8 ± 8.21 years). Thirty-three (66%) of the cases had at least one neurologic complaint. The most common complaints were sensory symptoms including numbness, burning, and paresthesia in the extremities in 42%. In 46% of the cases, cranial MRI revealed lesions. The pSS group exhibited significantly higher scores in BDI, FSS. The pSS group had significantly lower values in comprehensive cognitive tests. This study represents the first application of the Brief International Cognitive Assessment for Multiple Sclerosis (BICAMS) battery to evaluate cognitive phenotypes in pSS. Unilateral entrapment neuropathy was found in 34% of the patients, while bilateral entrapment neuropathy was found in 8%. The occurrence of entrapment neuropathy was significantly higher in the pSS group (p = 0,009). Electrophysiological parameters revealed no myopathic, polyneuropathic. The cutaneous silent period (CSP) responses were not detected significant differences to controls. Headache was observed in 36% (n = 18) of cases. Depression, fatigue, cognitive impairment, carpal tunnel syndrome and headache were found more common in pSS patients. Consequently, in pSS patients, conducting a thorough neurological assessment to identify neurological manifestations is essential.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43155626/"
+  },
+  {
+    "pmid": "43167497",
+    "title": "Reliability of seven computerized adaptive tests from the patient-reported outcomes measurement information system (PROMIS®) in people with multiple sclerosis.",
+    "date": "2026 Sep 18",
+    "journal": "Journal of patient-reported outcomes",
+    "authors": [
+      "de Wind A",
+      "Tamminga SJ",
+      "Terwee CB",
+      "Haverman L",
+      "van Muilekom MM",
+      "de Boer AG",
+      "Hoving JL",
+      "Damman O",
+      "Beckerman H",
+      "van Leeuwen LM",
+      "de Jong BA"
+    ],
+    "abstract": "To reduce patients' burden of completing lengthy questionnaires, Computerized Adaptive Tests (CATs) of the Patient-Reported Outcomes Measurement Information System (PROMIS®) are being implemented in multiple sclerosis (MS) care. The purpose of this study is to assess the test-retest reliability of seven PROMIS CATs in people with MS which is crucial for interpretation of changes in PROMIS CAT scores. This observational study was conducted in an academic hospital where the PROMIS CATs Fatigue, Depression, Anxiety, Physical Function, Sleep Disturbance, Ability to Participate in Social Roles and Activities, and Pain Interference, are routinely taken in the MS outpatient clinics. People with MS aged ≥ 18 years, who completed at least one PROMIS CAT were invited for a retest within 28 days. To assess reliability of the PROMIS CATs, Intraclass Correlation Coefficients (ICC), Standard Error of Measurements (SEM) and Smallest Detectable Change (SDC) were calculated. The final study sample consisted of 58 people with MS. Forty-six (78%) participants were younger than 55, and 39 (66%) were female. The ICC (with 95% CI) of the PROMIS CAT item bank T-scores ranged from 0.59 (0.31-0.79) (Pain Interference), 0.75 (0.60-0.85) (Anxiety), 0.78 (0.64-0.86) (Depression), 0.85 (0.75-0.91) (Fatigue), 0.86 (0.75-0.92) (Participation), 0.86 (0.77-0.92) (Sleep Disturbance) to 0.86 (0.75-0.93) (Physical Function). SEM and SDC ranged from 4.1 and 11.6 for Pain Interference to 2.3 and 6.3 for Physical Function. Reliability of the PROMIS CATs was sufficient to good, except for Pain Interference which needs further investigation.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167497/"
   },
   {
     "pmid": "43150274",
@@ -1178,6 +1218,87 @@
     "abstract": "We present four cases of fatal tick-borne encephalitis (TBE) in patients with multiple sclerosis (MS). Two of the patients had ongoing treatment with rituximab. One was treated with cladribine and had stopped treatment with rituximab four years previously. One had no treatment for MS. None of the patients were vaccinated. The case fatality rate for TBE is generally low, and the severe outcomes of these four patients illustrate how patients with MS may have multiple risk factors for severe infection. These cases highlight the importance of TBE-vaccination in patients with MS in endemic areas, if possible, before start of immunosuppressive treatments.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43151332/"
+  },
+  {
+    "pmid": "43169129",
+    "title": "Assessing the feasibility of a Virtual Memory, Attention, and Problem-Solving Skills Intervention for Persons with multiple sclerosis (VMAPSS-MS).",
+    "date": "2026 Oct-Dec",
+    "journal": "Multiple sclerosis journal - experimental, translational and clinical",
+    "authors": [
+      "Stuifbergen AM",
+      "Becker H",
+      "Henneghan AM",
+      "Grimes D",
+      "Kim N",
+      "Paulhill M"
+    ],
+    "abstract": "Cognitive impairment is common in multiple sclerosis (MS) and can negatively affect function, employment, and quality of life. The Memory, Attention, and Problem Solving Skills for Persons with MS (MAPSS-MS) program, a multimodal cognitive rehabilitation intervention combining compensatory cognitive strategies and computerized cognitive training (CCT), previously demonstrated positive effects on cognitive outcomes. However, participation in the in-person program was limited by transportation, fatigue, distance, and scheduling barriers. To evaluate the feasibility of a virtual adaptation of MAPSS-MS (VMAPSS-MS). In this pilot randomized controlled trial, 21 adults with MS and self-reported cognitive difficulties were randomly assigned to either VMAPSS-MS ( Participants reported high acceptability and satisfaction despite some challenges with online data collection and CCT engagement. Although no group-by-time effects were significant ( VMAPSS-MS is feasible for persons with MS in a virtual format. Larger trials are needed to determine efficacy. This trial was registered in ClinicalTrials.gov prior to enrollment of the first participant. NCT06709768, Virtual Memory Attention and Problem Solving Skills for Persons with Multiple Sclerosis.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169129/"
+  },
+  {
+    "pmid": "43168912",
+    "title": "Combined [(11)C]PBR28 PET and quantitative T(1) mapping reveal choroid plexus alterations in multiple sclerosis.",
+    "date": "2026 Oct-Dec",
+    "journal": "Multiple sclerosis journal - experimental, translational and clinical",
+    "authors": [
+      "Senthil S",
+      "Thevakumaran R",
+      "Blinder S",
+      "Kostikov A",
+      "Arnaoutelis R",
+      "Rosa-Neto P",
+      "Moore GW",
+      "Arnold DL",
+      "Narayanan S",
+      "Rudko DA"
+    ],
+    "abstract": "The choroid plexus (CP), central to cerebrospinal fluid (CSF) regulation and immune cell trafficking, has been implicated in multiple sclerosis (MS). To investigate (1) the utility of translocator protein-positron emission tomography (TSPO-PET) standardized uptake value ratio (SUVR) for interrogating alterations in CP pathology in people with MS and (2) the relationship between CP SUVR values and both CP T Quantitative T1 (qT CP SUVR, CP qT Our findings support elevated TSPO-related myeloid cell density in the CP, alongside structural alterations. CP volume emerges as a complementary MRI marker of inflammation rather than a direct surrogate for TSPO-PET tracer uptake. The inverse CP SUVR-qT",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168912/"
+  },
+  {
+    "pmid": "43168908",
+    "title": "Differential regulation of key metabolic markers in immune cell subsets of multiple sclerosis patients after hypoxic and normoxic training - A pilot study.",
+    "date": "2026 Oct-Dec",
+    "journal": "Multiple sclerosis journal - experimental, translational and clinical",
+    "authors": [
+      "Stiglbauer V",
+      "Brasanac J",
+      "Zimbalski LK",
+      "El-Ahmad L",
+      "Boschmann M",
+      "Müller DN",
+      "Synn H",
+      "Steinmetzger K",
+      "Sattler A",
+      "Kotsch K",
+      "Paul F",
+      "Gold SM",
+      "Gamradt S"
+    ],
+    "abstract": "Exercise has beneficial clinical effects in multiple sclerosis (MS), yet its impact on immune cell metabolism and function remains insufficiently characterized, particularly within the context of randomized controlled trials (RCTs). To investigate the effects of normoxic versus hypoxic exercise training on immunometabolism in MS patients. In this pilot study, we performed immunometabolic profiling of 30 relapse-remitting MS (RRMS) patients participating in an RCT comparing normoxic ( These findings suggest that normoxic and hypoxic exercise induce distinct immunometabolic adaptations across T cell subsets in MS patients. These data provide initial evidence that exercise training modulates T cell immunometabolism and may thereby influence immune function in MS.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168908/"
+  },
+  {
+    "pmid": "43168830",
+    "title": "Serum myelin oligodendrocyte glycoprotein as an indicator of diagnosis and disease activity in multiple sclerosis.",
+    "date": "2026 Oct-Dec",
+    "journal": "Multiple sclerosis journal - experimental, translational and clinical",
+    "authors": [
+      "Oh U",
+      "Kwegyir-Aggrey A",
+      "Mufti F",
+      "Dintino C",
+      "Buxhoeveden S",
+      "McVoy J",
+      "Canissario R",
+      "Goldman MD"
+    ],
+    "abstract": "Protein components of myelin, such as myelin oligodendrocyte glycoprotein (MOG), are potentially informative biomarkers of demyelination, but questions remain about the significance and usefulness of blood MOG protein levels in multiple sclerosis (MS). In a case-control study, serum MOG protein and neurofilament light chain (NfL) levels were measured and compared between MS and controls to determine the extent to which MOG levels are associated with the diagnosis and disease activity of MS. Serum MOG protein levels were higher in MS ( MOG protein levels are elevated in the blood of individuals with MS and may be associated with disease activity.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168830/"
   },
   {
     "pmid": "42942479",
@@ -3999,6 +4120,25 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43109061/"
   },
   {
+    "pmid": "43170054",
+    "title": "Optical imaging can detect alterations in resting-state oxygenated and deoxygenated hemoglobin coupling.",
+    "date": "2026 Oct",
+    "journal": "Neurophotonics",
+    "authors": [
+      "Iester C",
+      "Bonzano L",
+      "Biggio M",
+      "Pedullà L",
+      "Brichetto G",
+      "Brigadoi S",
+      "Cutini S",
+      "Bove M"
+    ],
+    "abstract": "Neurovascular coupling (NVC) is the physiological mechanism that allows cerebral blood flow to dynamically adapt to neuronal activity, ensuring adequate oxygen supply to meet metabolic demands through a localized increase in oxyhemoglobin (HbO) and a decrease in deoxyhemoglobin (HbR) in response to neural activation. NVC alterations are implicated in several neurological disorders. Direct assessment of NVC requires concurrent measurements of neuronal and vascular activity or complex physiological modeling. Simple hemodynamic markers associated with neurovascular function are still lacking. We investigated whether functional near-infrared spectroscopy (fNIRS) could detect alterations in resting-state cortical hemodynamics by enabling the direct measurement of HbO and HbR concentration changes. Resting-state fNIRS was recorded in healthy controls and people with multiple sclerosis (PwMS), a neurological condition associated with neurovascular impairment. Compared with controls, PwMS showed a smaller absolute difference in HbO and HbR concentration changes, and a weaker correlation between them, consistent with altered hemodynamic regulation. A clustering analysis distinguished PwMS from healthy controls with classification accuracy reaching 80%. These findings position fNIRS as a simple, noninvasive tool for characterizing resting-state cortical hemodynamics. HbO-HbR analysis may provide indirect information on neurovascular function and identify promising hemodynamic markers for future multimodal investigations.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170054/"
+  },
+  {
     "pmid": "43007891",
     "title": "The Effect of Acupressure on Beta-Endorphin, Hypocretin, Cognition, and Patient-Reported Outcome Measures in Multiple Sclerosis Patients.",
     "date": "2026 Nov-Dec 01",
@@ -5992,6 +6132,26 @@
     "abstract": "Multiple sclerosis (MS) involves interconnected immune and central nervous system (CNS) inflammatory responses that drive demyelination, neuroaxonal injury, and inadequate repair. Although interleukin-17 (IL-17) is implicated in experimental autoimmune encephalomyelitis (EAE) and inflammatory MS lesions, its pathogenic functions cannot be interpreted independently of other mediators. This review integrates the IL-23/Th17/IL-17 axis with IL-1β, IL-6, tumor necrosis factor (TNF)-α, interferon (IFN)-γ, and granulocyte-macrophage colony-stimulating factor (GM-CSF). We distinguish receptor-specific mechanisms-such as IL-17RA/RC-Act1-TRAF6-from convergence on NF-κB, MAPK, and JAK/STAT transcriptional programs. We then consider how these pathways influence immune-cell differentiation, CNS barriers, astrocyte and microglial activation, oligodendrocyte-lineage vulnerability, and remyelination. An evidence-based synthesis highlights important discrepancies between EAE perturbations, human observational studies, and clinical therapeutic outcomes, including the risks of broad cytokine blockade. We propose that cytokine combinations, cellular context, and disease phase-not IL-17 abundance alone-may better explain inflammatory persistence and repair failure. These ideas generate testable hypotheses for compartment-resolved biomarkers and mechanistically targeted therapies, while recognizing that their clinical utility remains to be established. This review additionally proposes a cytokine-network framework in which IL-17-associated inflammatory effects are interpreted alongside IL-1β, IL-6, IL-23, TNF-α, IFN-γ, and GM-CSF. Their receptor-specific pathways converge on NF-κB-, MAPK-, and JAK/STAT-dependent programs, with important differences among immune, endothelial, glial, and oligodendrocyte-lineage cells. Distinguishing experimental causality from clinical evidence may clarify why targeting individual cytokines has not consistently translated into benefit in MS.",
     "category": "Ремиелинизация и восстановление",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43125752/"
+  },
+  {
+    "pmid": "43169586",
+    "title": "Butyrylcholinesterase: pathological mechanisms, biomarker potentials and advances in inhibitor research.",
+    "date": "2026 Nov 27",
+    "journal": "RSC medicinal chemistry",
+    "authors": [
+      "Ning R",
+      "Cao X",
+      "Wang K",
+      "Zhou Z",
+      "Liu X",
+      "Zhang Y",
+      "Huang D",
+      "Wu Y",
+      "Sang Z"
+    ],
+    "abstract": "Butyrylcholinesterase (BuChE), also known as pseudocholinesterase and serum cholinesterase, is a serine hydrolase homologous to acetylcholinesterase (AChE), and plays a key role in a variety of physiological and pathological processes. In neurodegenerative diseases such as Alzheimer's disease (AD) and Parkinson's disease (PD)-related dementia, changes in BuChE activity affect disease progression and are involved in pathological processes such as amyloid deposition and neuroinflammation. In conditions such as cocaine addiction, obesity, and lipid metabolism disorders, BuChE is involved in drug metabolism, appetite regulation, and lipid metabolism, respectively. At the same time, changes in BuChE levels in plasma and tissues can be used as diagnostic or prognostic markers for a variety of diseases. This review critically emphasizes the medicinal-chemistry progress of synthetic selective BuChE inhibitors over the past decade. BuChE inhibitors have shown certain potential in improving diseases such as AD and cocaine addiction, and play a role in regulating the cholinergic system and affecting amyloid deposition. In addition, the genetic and structural characteristics of BuChE are closely related to its function, and it also has important application value in multiple sclerosis, organophosphorus poisoning and other diseases. It should be noted that many disease-relevant associations are observational, and direct human causal evidence remains limited. In-depth research on BuChE and its inhibitors can help provide new strategies for the treatment and diagnosis of related diseases.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169586/"
   },
   {
     "pmid": "43099867",
@@ -10872,6 +11032,20 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43158899/"
   },
   {
+    "pmid": "43168466",
+    "title": "Neuromyelitis optica spectrum disorder and myelin oligodendrocyte glycoprotein antibody-associated disease: distinct biology, diagnosis, and treatment.",
+    "date": "2026 Dec 9",
+    "journal": "Current opinion in neurology",
+    "authors": [
+      "Anderson DS",
+      "Dias Veloso V",
+      "Chen JJ"
+    ],
+    "abstract": "Neuromyelitis optica spectrum disorder (NMOSD) and myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD) share syndromes but differ in cellular target, imaging signature, relapse risk, and treatment response. Misclassification carries immediate therapeutic consequences. This review summarizes advances in pathogenesis, diagnosis, prognosis, and treatment. Neuropathologic work has clarified characteristic complement-mediated astrocytic injury in aquaporin-4-positive (AQP4+) NMOSD lesions vs. the more variable complement deposition seen in MOGAD. Live cell-based assays improve antibody detection, CSF MOG-IgG testing may identify a subset of seronegative MOGAD, and resolution of T2 lesions on follow-up imaging distinguishes MOGAD from multiple sclerosis with high accuracy, while referral cohort data underscore frequent alternative diagnoses among patients labeled with double-seronegative NMOSD. Serum GFAP and neurofilament light show attack-associated changes and distinct temporal kinetics but are not yet ready to guide treatment. In therapeutics, phase 3 data support obinutuzumab β in AQP4+ NMOSD, discontinuation cohorts have begun to characterize relapse risk after MOGAD treatment withdrawal, and the phase 3 METEOROID trial reported the first positive randomized relapse-prevention result in MOGAD. In NMOSD and MOGAD, diagnosis rests on concordance among clinical phenotype, MRI, and antibody testing. Similar syndromes do not make these disorders variants of one disease, and management should reflect their distinct biology.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168466/"
+  },
+  {
     "pmid": "42987244",
     "title": "Impact of 2024 Revisions of Multiple Sclerosis Diagnostic Criteria in People With Radiologically Isolated Syndrome.",
     "date": "2026 Dec 8",
@@ -11067,6 +11241,21 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43160010/"
   },
   {
+    "pmid": "43166070",
+    "title": "Beyond access to AQP4-IgG testing: Diagnostic delay in neuromyelitis optica spectrum disorder-a cross-sectional study from Upper Egypt.",
+    "date": "2026 Dec 8",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Mahmoud DM",
+      "Bahey El-Deen H",
+      "Nasreldein A",
+      "Ezz El-Deen MY"
+    ],
+    "abstract": "Diagnostic delay in neuromyelitis optica spectrum disorder (NMOSD) is often attributed to limited access to aquaporin-4 antibody (AQP4-IgG) testing, but whether access alone explains it is unclear. We aimed to identify independent predictors of diagnostic delay across two eras of testing availability in Upper Egypt and to identify factors associated with misdiagnosis as multiple sclerosis (MS). This cross-sectional study reviewed the NMOSD registries of two tertiary centers and included 103 patients meeting the 2015 international consensus criteria. Multivariable linear regression on log-transformed delay assessed testing era (before versus from 2020, when routine AQP4-IgG testing began), first specialty contacted, serostatus and presenting phenotype; results are reported as time ratios (TR). Firth penalized logistic regression assessed predictors of MS misdiagnosis. Median time to diagnosis was 0.42 years (interquartile range [IQR] 0.00-4.00; range 0-30) and fell after 2020 (4.00 [IQR 0.25-6.00] versus 0.16 years [IQR 0.00-1.00], p < 0.001). First specialty nevertheless predicted delay independently of era: each step away from neuroimmunological expertise lengthened delay 3.45-fold (95% CI 2.32-5.12; p < 0.001). AQP4-IgG seronegativity (TR 2.70) and monofocal presentation (TR 1.79) were also independently associated with longer delay. Seventy-seven patients (74.8%) had a previous misdiagnosis, 23 (29.9%) as MS. Radiological misdiagnosis was the only independent predictor of MS misdiagnosis (adjusted odds ratio 3.51, 95% CI 1.10-11.24). Diagnostic delay therefore has a modifiable healthcare-pathway component, centered on first-specialty contact and radiological interpretation, and a disease-related component rooted in seronegative and monofocal presentations. Closing the testing gap alone will not close the diagnostic gap.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166070/"
+  },
+  {
     "pmid": "43145974",
     "title": "Enlarged Perivascular Spaces are Associated With Focal Brain Inflammation in Pediatric Multiple Sclerosis.",
     "date": "2026 Dec 7",
@@ -11196,6 +11385,22 @@
     "abstract": "Multiple sclerosis (MS) is a chronic neuroinflammatory and neurodegenerative disease that influences the central nervous system. However, whether longitudinal changes in disease severity are related to changes in the dynamic functional organization of the brain remains poorly investigated. Therefore, in a cohort of 33 patients, the present study investigated dynamic changes in brain states and their association with clinical characteristics by using resting-state dynamic functional connectivity (dFC), an approach used to measure how the states change over time within individuals. Specifically, three whole-brain dynamic functional connectivity parameters, namely, mean dwell time (MDT), state prevalence (Prev), and inter-transition interval (ITI), were estimated by using a sliding window analysis and k-means clustering with a two-state dFC model. Results of linear mixed-effects models based on data from all the sessions showed that there were no significant time effects on any of the dFC or clinical parameters. However, log(MDT S) was negatively associated with Brain Parenchymal Fraction (BPF), and log(ITI) was positively associated with the Expanded Disability Status Scale (EDSS). Furthermore, we found no significant cross-sectional differences in dFC parameters when comparing the patients to 26 age- and sex-matched healthy controls. The findings suggest that the observed associations between the dFC parameters and specific clinical variables are more likely to reflect between-subject differences than within-subject changes. Given the limited sample size and relatively mild disability of most patients, these findings require independent validation in larger cohorts to clarify their potential neurophysiological or clinical relevance.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43147348/"
+  },
+  {
+    "pmid": "43166068",
+    "title": "The deep structure of cognitive complaint in multiple sclerosis.",
+    "date": "2026 Dec 7",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Roberts S",
+      "Kuznetsova V",
+      "D'Aprano F",
+      "Kalincik T",
+      "Malpas CB"
+    ],
+    "abstract": "Cognitive complaints are common in multiple sclerosis (MS) but are often discounted due to overlap with fatigue, psychopathology, and other non-cognitive symptoms. This study examined whether the content, form, and contextual framing of complaints provide clinically meaningful insights, and whether descriptive features can differentiate patients from healthy controls, and distinguish cognitively impaired from preserved patients. Forty-seven patients with MS and 51 healthy controls completed semi-structured interviews designed to replicate specialist cognitive consultations. Transcripts were double-coded using a clinico-descriptive framework, with one rater blinded to group. Bayesian analyses compared descriptive features of complaint across groups and examined associations with cognitive and non-cognitive measures. A taxonomy of 30 features emerged, spanning observable behaviours, patient-reported experiences, and contextual framing. Compared with controls, patients more often showed reduced fluency, reported slowed cognitive proficiency and sentence formulation difficulties, and framed complaints as persistent, progressive, emotionally charged, and functionally disruptive. Within MS patients, impairment was marked by descriptions of complex apraxia and corroboration by informants, whereas preserved patients more often produced detailed, well-contextualised, and ruminative accounts. These patterns were largely unrelated to fatigue, sleep disturbance, or psychopathology. Cognitive complaints in MS follow a structured and distinctive pattern that carries diagnostic value beyond the secondary effects of fatigue or mood. Their significance lies not only in what patients report, but in how these concerns are expressed and framed within routine clinical encounters. Attention to these features may reveal aspects of cognitive function that are not fully captured by current assessment approaches in MS.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166068/"
   },
   {
     "pmid": "43144781",
@@ -11757,6 +11962,20 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43155851/"
   },
   {
+    "pmid": "43166069",
+    "title": "Response to 'Comment on \"Prevalence and clinical associations of sleep-disordered breathing in multiple sclerosis: a systematic review and meta-analysis\"'.",
+    "date": "2026 Dec 3",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Ponda DJ",
+      "Wong FO",
+      "Edwards L"
+    ],
+    "abstract": "",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166069/"
+  },
+  {
     "pmid": "43105776",
     "title": "Exposome-guided precision neurorehabilitation: A scoping review of biology, circuits, exposure, and recovery.",
     "date": "2026 Dec 22",
@@ -11940,6 +12159,22 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43153775/"
   },
   {
+    "pmid": "43167420",
+    "title": "Exercise as a candidate neuroimmune modulator in depression: integrating molecular mechanisms and clinical translation.",
+    "date": "2026 Dec 11",
+    "journal": "European archives of psychiatry and clinical neuroscience",
+    "authors": [
+      "Vergara Nieto ÁA",
+      "Diaz AH",
+      "Millán MH",
+      "Oyarzo DS",
+      "Gacitúa JA"
+    ],
+    "abstract": "Major depressive disorder is a leading cause of global disability, and despite advances in pharmacological treatment, remission rates remain insufficient and adverse effects limit adherence. Physical exercise is a low-risk, low-cost intervention with a plausible, though not yet demonstrated, neurobiological rationale. This narrative review synthesizes evidence from 98 sources published mainly between 2020 and 2026, including randomized controlled trials, systematic reviews, and meta-analyses, examining the effects of aerobic, resistance, concurrent, and high-intensity interval training (HIIT) on depression. The evidence spans diagnosed major depressive disorder, elevated depressive symptoms on validated scales, subthreshold depression, and samples not selected for depression; these strata are distinguished throughout, since findings from non-diagnosed samples do not establish efficacy in major depressive disorder. The 2026 update of the Cochrane review found that exercise may reduce depressive symptoms compared with control conditions (57 trials, 2,189 participants; SMD = - 0.67, 95% CI - 0.82 to - 0.52; low-certainty evidence), with a smaller effect in the seven trials at lowest risk of bias (SMD = - 0.46) and little to no difference from psychological therapy (10 trials, 414 participants; moderate certainty) or pharmacotherapy (5 trials, 330 participants; low certainty). The largest network meta-analysis (218 randomized trials, n = 14,170) reported reductions versus active controls from g = - 0.42 (tai chi or qigong) to g = - 0.62 (walking or jogging), but only one included trial met Cochrane criteria for low risk of bias and confidence in the estimates was low to very low. Pooled estimates in older adults (SMD = - 0.23 to - 0.68 by modality), postpartum women (SMD = - 0.52), breast cancer survivors (SMD = - 0.63), children and adolescents (SMD = - 0.64), multiple sclerosis (Hedges' g = 0.52 favoring exercise) and Parkinson's disease (SMD = - 0.71) point in the same direction, but most come from samples not selected for depression and from small trials at high or unclear risk of bias. Evidence specific to HIIT and concurrent training consists mainly of small or pilot trials, often in non-diagnosed samples and often without significant between-group differences. At the mechanistic level, exercise has been proposed to act on hypothalamic-pituitary-adrenal (HPA) axis regulation, neurotrophic signaling (BDNF, IGF-1), neuroimmune signaling, and dopaminergic and endogenous opioid systems. In humans this evidence is limited to peripheral surrogate biomarkers whose link to symptom change has not been demonstrated; suppression of TLR4 and NLRP3 signaling has been shown only in rodent models; and in depressed populations meta-analyses have found no consistent chronic effect of exercise on IL-6, IL-1β or TNF-α, one of them reporting a small increase, rather than a decrease, in TNF-α. Exercise preserved hippocampal volume in animal models of depression but not in human studies. The gut-brain axis, myokines such as irisin (FNDC5), extracellular vesicles, and lactate signaling are emerging candidate mechanisms that rest predominantly on preclinical evidence. Risk of bias within trials is the dominant limitation (only one of the 218 trials in the largest network meta-analysis met Cochrane criteria for low risk of bias), alongside expectancy effects inherent to unblinded exercise trials, few and small head-to-head comparisons with established treatments, protocol heterogeneity, and scarce long-term and biomarker follow-up. Future research should prioritize adequately powered trials with active comparators, blinded outcome assessment, and mediation analyses that integrate neuroimaging and biomarker measures. Current evidence, which is of low to very low certainty, supports offering supervised exercise as an adjunct to established treatment for depressive symptoms and, consistent with current guidelines, as an option that may be considered for people with mild depression who prefer it, with monitoring of response. Its favorable risk profile, low cost and broader health benefits make it a reasonable option to discuss with patients. Its position relative to psychotherapy and pharmacotherapy, and its role in moderate-to-severe or treatment-resistant depression, await adequately powered trials with active comparators and low risk of bias.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167420/"
+  },
+  {
     "pmid": "43164738",
     "title": "Food choices and mental health in people with multiple sclerosis.",
     "date": "2026 Dec 10",
@@ -11985,6 +12220,96 @@
     "abstract": "",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43162091/"
+  },
+  {
+    "pmid": "43168211",
+    "title": "Cerebrospinal Fluid Kappa Free Light Chain in the Real World: The Role of Blood-CSF Barrier.",
+    "date": "2026 Dec 10",
+    "journal": "Journal of clinical laboratory analysis",
+    "authors": [
+      "Berek K",
+      "Schmidauer M",
+      "Auer M",
+      "Di Pauli F",
+      "Walde J",
+      "Deisenhammer F",
+      "Hegen H"
+    ],
+    "abstract": "κ-free light chains (κ-FLC) have emerged as new biomarker of intrathecal B cell activity to support the diagnosis of inflammatory neurological diseases such as multiple sclerosis (MS). To determine the agreement between absolute cerebrospinal fluid (CSF) κ-FLC concentration and CSF-restricted oligoclonal bands (OCB) in the real world, and to compare the agreement to the κ-FLC index. A retrospective analysis was conducted in patients who had κ-FLC measurement between December 2023 and December 2024 at Medical University of Innsbruck. κ-FLC in CSF and serum were measured via nephelometry. OCB were detected by isoelectric focusing and immunoblotting. Threshold for positivity was defined as ≥ 0.096 mg/dL for CSF κ-FLC concentration, ≥ 3 CSF-restricted bands for OCB and ≥ 6.1 for κ-FLC index. In a total of 632 samples, CSF κ-FLC concentrations showed a median of 0.029 mg/dL ranging up to 4.18 mg/dL. Among 226 samples with a CSF κ-FLC concentration above an upper limit of normal of 0.054 mg/dL, agreement with OCB was higher for κ-FLC index (87%) than for absolute CSF κ-FLC concentration (77%, p = 0.005). Albumin quotient (Q κ-FLC index is superior to CSF κ-FLC concentration in reflecting intrathecal immunoglobulin synthesis due to the consideration of blood-CSF barrier function.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168211/"
+  },
+  {
+    "pmid": "43167518",
+    "title": "Not All Anti-CD20 Switches Are Equal: Outcomes of Ocrelizumab-to-Ofatumumab Transition in Multiple Sclerosis in a Real-World Multicenter Cohort.",
+    "date": "2026 Dec 10",
+    "journal": "BioDrugs : clinical immunotherapeutics, biopharmaceuticals and gene therapy",
+    "authors": [
+      "Saenz Kämpfer N",
+      "Fousse M",
+      "Groß L",
+      "Diebold F",
+      "Bewarder M",
+      "Pawlitzki M",
+      "Meuth SG",
+      "Axhausen F",
+      "Pfeuffer S",
+      "Grothe M",
+      "Inojosa H",
+      "Ziemssen T",
+      "Konen FF",
+      "Bucak E",
+      "Skripuletz T",
+      "Groppa S",
+      "Stögbauer J"
+    ],
+    "abstract": "Whether switching between anti-CD20 therapies can address treatment-related issues in relapsing multiple sclerosis (RMS) without compromising disease control is uncertain. We evaluated the clinical and immunological consequences of switching from ocrelizumab to ofatumumab in routine clinical practice. We performed a multicenter retrospective cohort study of people with RMS who switched from ocrelizumab to ofatumumab between March 2021 and September 2025 because of an unsatisfactory treatment experience. Clinical disease activity, infections, immunoglobulin concentrations, and lymphocyte subsets were assessed at the time of switching and during 12 months of follow-up. The primary outcome was resolution of the problem that prompted treatment modification. The overall cohort comprised 1541 people with RMS treated with ocrelizumab. A lateral switch was performed on 78 of these (5.1%). Disease activity remained stable after switching, with no significant change in disability or annualized relapse rate. The frequency of recurrent infections decreased from 30.8% with ocrelizumab to 15.4% after 12 months of ofatumumab (p = 0.0005). In contrast, IgG concentrations continued to decline (p < 0.0001), and hypogammaglobulinemia remained strongly associated with recurrent infections. Ofatumumab induced complete CD19+ B-cell depletion in patients with incomplete depletion during ocrelizumab treatment. Overall, the problem prompting the switch was resolved in 62 of 78 patients (80%). Resolution was observed in all patients switched for disease progression, incomplete B-cell depletion, or wearing-off, whereas higher disability was independently associated with treatment failure (p = 0.003). Switching from ocrelizumab to ofatumumab maintained disease control and was associated with fewer recurrent infections, but did not halt immunoglobulin decline. The benefit of switching depended on both the indication for treatment modification and the degree of disability. Ofatumumab may be particularly useful in patients with inadequate B-cell depletion, disease progression, or wearing-off, especially when disability is limited. In patients with greater disability, however, the likelihood of resolving the problem prompting the switch was substantially lower. Switching solely because of hypogammaglobulinemia is unlikely to be beneficial and cannot be recommended as a strategy to halt immunoglobulin decline.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167518/"
+  },
+  {
+    "pmid": "43166615",
+    "title": "Innate and Adaptive Immunity Interactions: Implications of Neuroinflammation in Cognitive Impairment.",
+    "date": "2026 Dec 10",
+    "journal": "Neuroscience and biobehavioral reviews",
+    "authors": [
+      "Fidalgo B",
+      "Fernandes A"
+    ],
+    "abstract": "Cognitive Impairment (CI) represents a growing burden in modern society with little to no effective treatments currently available. The mechanisms underlying CI remain poorly understood, though neuroinflammation has emerged as a key driver across multiple disorders of the Central Nervous System (CNS). Historically, the CNS was viewed as immune-privileged, fully isolated from our immune system, as the presence of peripheral immune cells in the brain was always associated with a pathological event. Decades of research have refined our understanding of the immune privilege status of the brain, showing that these systems are under continuous and bidirectional communication, supporting neuroimmune functions beyond immune surveillance and protection. Specifically, the crosstalk between CNS-specific T cells and microglia appears to positively contribute to cognitive functions, such as learning and memory. However, under various inflammatory conditions, this crosstalk might be disrupted, with profound implications in cognitive functions. In this review, we explore the evidence of this crosstalk in sustained neuroinflammation as well as in other brain alterations such as demyelination and altered synaptic activity that are intimately associated with CI. We highlight the role of the innate and adaptive immune systems in the CNS, particularly microglia and T cells, respectively, and how their abnormal crosstalk may be a potential driver of the alterations observed in CI across different inflammatory conditions including Aging; Alzheimer´s Disease; Multiple Sclerosis and Viral infections.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166615/"
+  },
+  {
+    "pmid": "43165872",
+    "title": "The relationship between cognitive flexibility and psychological inflexibility in clinical and non-clinical populations: A cross-sectional correlational study.",
+    "date": "2026 Dec 10",
+    "journal": "Applied neuropsychology. Adult",
+    "authors": [
+      "Montaner X",
+      "Martínez-Vallès M"
+    ],
+    "abstract": "Cognitive flexibility (neuropsychology) and psychological flexibility (acceptance-based therapies) arise from distinct traditions; their relationship remains unclear. To examine the relationship between cognitive flexibility, analyzed through its set-shifting, inhibitory, and processing-speed components, and psychological inflexibility, and their association with life satisfaction. Sixty-two hospital staff members and 57 outpatients with long COVID, multiple sclerosis, mild cognitive impairment, or vascular brain injury completed the Trail Making Test, the Stroop Test, the AAQ-II, the CFQ, and the Satisfaction with Life Scale. After adjustment for age and education, patients performed worse on all executive indices and reported more experiential avoidance (AAQ-II). No statistically significant associations were detected between the set-shifting indices and psychological inflexibility. In age-adjusted analyses, only the association of Stroop color-word performance (CW-correct) with the AAQ-II survived false discovery rate (FDR) correction ( Associations were small and sensitive to covariate adjustment and multiplicity correction. The clearest association involved Stroop color-word performance, although its inhibitory specificity could not be established. Both domains should be assessed separately.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165872/"
+  },
+  {
+    "pmid": "43165314",
+    "title": "The role of within-day negative mood states on pain and fatigue in adults with multiple sclerosis.",
+    "date": "2026 Dec 10",
+    "journal": "Rehabilitation psychology",
+    "authors": [
+      "Mistretta EG",
+      "Rogers AH",
+      "Turner AP",
+      "Ehde DM",
+      "Alschuler KN",
+      "Fritz NE",
+      "Kratz AL"
+    ],
+    "abstract": "Common symptoms of multiple sclerosis (MS) like depression, pain, and fatigue, fluctuate over time, causing significant distress. The interplay of these symptoms, rather than their individual severity, predicts important physical and mental health outcomes. The role of negative mood states on pain and fatigue within-day is less understood. This study uses ecological momentary assessment to examine how negative mood states relate to momentary changes in pain and fatigue in MS. In this observational study, people with MS ( When negative mood was declining/low, people with MS experienced reduced momentary fatigue ( Negative mood state is a significant predictor of momentary fatigue controlling for other factors. This underscores the importance of negative mood as a mechanism affecting momentary fatigue in people with MS. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165314/"
   },
   {
     "pmid": "43113024",
@@ -12588,6 +12913,21 @@
     "abstract": "Multiple sclerosis (MS), which can affect the central nervous system, is a chronic autoimmune disease. Exosomes can regulate immune function, as carriers of immune regulatory factors. Therefore, we aimed to explore Th2 cell-derived exosomes' functions and mechanism in cell model and in animal model. Exosomes were used in LPS induced inflammatory model of BV-2 cells, followed with the analysis of CCK8, ELISA, flow cytometry and WB. And the results showed exosomes can reduce the level of inflammation and oxidative stress, and down-regulate the expression of inflammatory-related proteins NLRP3 and NF-κB. Then NLRP3 protein was overexpressed in BV-2 cells and in the EAE mice model, exosomes were used to inhibit inflammatory both in vivo and in vitro, followed with the analysis of CCK8, ELISA, flow cytometry, WB, HE staining and immunohistochemistry. With the NLRP3 overexpression in cells and in EAE mice, exosomes showed the functions which can reduce the level of inflammation and oxidative stress. What' more, the WB results in vivo showed, the treatment with exosomes showed lower levels of Caspase 1, Cleaved IL-1β, and p-NF-κB/NF-κB. Therefore, we thought exosomes derived from Th2 cells can alleviate neurological inflammation in BV-2 cells and in EAE mice model, and the possible mechanism may be related to the changes of NF-κB/NLRP3 pathway.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43164749/"
+  },
+  {
+    "pmid": "43170479",
+    "title": "Multiple Sclerosis: An Updated Clinical Review.",
+    "date": "2026 Dec",
+    "journal": "European journal of neurology",
+    "authors": [
+      "Ramirez AD",
+      "Dobson R",
+      "Giovannoni G",
+      "Reyes S"
+    ],
+    "abstract": "Multiple sclerosis (MS) is the most common non-traumatic disabling disease affecting young adults. The underlying causal pathway leading to the development of MS remains opaque, yet complex gene-environment interactions play a role. This is a narrative review on pathology, prodromal signs, clinical presentation and treatment of MS. The epidemiology of MS indicates that genetic propensity, low vitamin D, smoking, solvent exposure, air pollution and childhood obesity are likely to contribute to disease development, although the exact mechanisms remains unknown. Epstein-Barr virus, which causes infectious mononucleosis, is also necessary but not sufficient to develop MS. Recent updates to diagnostic criteria, which do not necessarily require dissemination in time, facilitate an earlier diagnosis of MS, including in the pre-symptomatic phases of the disease. Alongside this, treatments for MS have increased in number and efficacy. This progress has improved our understanding of the phenotypes in relation to both inflammatory disease activity and underlying progression independent of relapses. As a result, we now face a situation where we have the potential to treat pre-symptomatic and smouldering MS and potentially investigate preventive strategies. Although significant progress has been made in understanding and treating MS, the field continues to evolve. The primary objective of current disease-modifying treatment should be no evident inflammatory disease activity and limiting end-organ damage. In parallel, holistic management of MS should include optimising brain, metabolic and social health. Further research should focus on advancing strategies for managing progressive forms of MS and exploring remyelination therapies.",
+    "category": "Ремиелинизация и восстановление",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170479/"
   },
   {
     "pmid": "42983836",
@@ -15516,5 +15856,83 @@
     "abstract": "Cognitive impairment, depression, and anxiety are common non-motor manifestations of multiple sclerosis (MS), but their neuroimaging substrates remain incompletely understood. The cingulate region is involved in cognitive control, emotional regulation, and large-scale network integration. This study aimed to characterize structural, microstructural, and functional abnormalities of the cingulate region in MS using multimodal magnetic resonance imaging (MRI) and to examine their clinical associations. This retrospective study included 24 patients with MS and 12 healthy controls. Multimodal MRI comprised voxel-based morphometry (VBM), diffusion tensor imaging (DTI), and resting-state functional connectivity (FC) analysis. Gray matter volume (GMV), fractional anisotropy (FA), mean diffusivity (MD), and cingulate-centered FC were compared between groups. Cognitive function, depressive symptoms, anxiety symptoms, and neurological disability were assessed using the Montreal Cognitive Assessment (MoCA), Hamilton Depression Rating Scale (HAMD), Hamilton Anxiety Rating Scale (HAMA), and Expanded Disability Status Scale (EDSS). Whole-brain VBM showed reduced GMV in the left medial superior frontal gyrus, left anterior cingulate and paracingulate gyri, and bilateral orbital superior frontal gyri. Region of interest (ROI) analysis further demonstrated lower GMV in the bilateral anterior cingulate and paracingulate gyri. DTI revealed reduced FA in multiple white matter tracts, while ROI analysis showed decreased FA and increased MD in the left cingulate gyrus. Resting-state analysis demonstrated reduced FC between the bilateral cingulate gyrus and multiple cortical, subcortical, and cerebellar regions. Several nominal associations were observed between cingulate imaging measures and cognitive or emotional scores; however, none of the 16 planned clinical-imaging correlations survived FDR correction. In this exploratory multimodal MRI study, patients with MS showed complementary structural, diffusion, and functional abnormalities involving the cingulate region. The clinical-imaging associations should be considered exploratory and require confirmation in larger prospective cohorts.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43162610/"
+  },
+  {
+    "pmid": "43170072",
+    "title": "Evaluating melatonin in selected autoimmune diseases: A circadian-redox-immune regulation framework for adjunctive research.",
+    "date": "2026",
+    "journal": "BioMedicine",
+    "authors": [
+      "Le HBC",
+      "Somsri K",
+      "Bhunyakarnjanarat T",
+      "Hirankarn N",
+      "Leelahavanichkul A"
+    ],
+    "abstract": "Autoimmune diseases are biologically heterogeneous, and the therapeutic relevance of melatonin cannot be inferred from its generic classification as a circadian hormone, antioxidant, or immune modulator. This structured critical narrative review evaluates the mechanistic basis and translational status of melatonin across selected autoimmune disease contexts while explicitly separating endogenous/circadian biology from evidence generated by exogenous supplementation. PubMed/MEDLINE and Scopus were searched from database inception through 14 August 2026 using a two-stage disease-scoping and disease-specific strategy. The final reconciled evidence map comprised 154 unique primary reports representing 144 studies or study families. Evidence was evaluated across six non-compensatory domains: disease-linked endogenous/circadian evidence, mechanistic specificity, target-tissue relevance, disease-specific human target engagement, clinical signal, and pharmacological/safety feasibility. Mechanistic and target-tissue evidence was strongest in Sjögren's disease, multiple sclerosis, and rheumatoid arthritis, whereas systemic lupus erythematosus and autoimmune uveitis showed important but more limited disease-specific translational links; lupus nephritis remained predominantly preclinical. Across all evaluated contexts, disease-specific human target engagement after melatonin administration was not demonstrated. Human intervention evidence comprised 19 study or study-family units, concentrated in multiple sclerosis and rheumatoid arthritis, and was heterogeneous, with symptom or systemic pharmacodynamic signals not consistently accompanied by disease-control outcomes. The 300-mg/day MELATOMS-1 regimen also illustrates that safety findings must be interpreted in relation to exposure and treatment context rather than generalized across melatonin use. Current evidence therefore does not establish melatonin as a disease-modifying therapy in autoimmunity. Future research should use indication-specific, mechanism-linked programs that establish clinically feasible exposure and human target engagement before definitive disease-control efficacy testing.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170072/"
+  },
+  {
+    "pmid": "43168813",
+    "title": "From viral pressure to private oligoclonality: a TCRβ repertoire sequencing study of post-COVID multiple sclerosis.",
+    "date": "2026",
+    "journal": "Frontiers in immunology",
+    "authors": [
+      "Maghrebi O",
+      "Amoriello R",
+      "Ballerini C",
+      "Bellucci G",
+      "Portaccio E",
+      "Amato MP",
+      "Salvetti M",
+      "Ballerini C"
+    ],
+    "abstract": "Viral infection and vaccination reshape host T cell receptor (TCR) repertoires, yet how the SARS-CoV-2 pandemic has imprinted autoimmune-prone immune systems remains unclear. Here, we analyze how antiviral and autoimmune T cells resolve SARS-CoV-2 exposure in Multiple Sclerosis (MS). We sequenced the bulk TCRβ repertoire from the peripheral blood of newly diagnosed pandemic onset MS patients (n=31), with documented SARS-CoV-2 infection and/or vaccination. Our locally-generated TCR data were analyzed alongside published repertoires (n=184) from pre-pandemic MS, healthy, vaccinated, and acute/convalescent COVID-19 cohorts. Pandemic-onset MS repertoires showed reduced evenness, TRBV-TRBJ skewing, and sample-restricted convergence motifs in clone networks compared to healthy and pre-pandemic MS. Pandemic-onset MS repertoires contained few annotated SARS-CoV-2-specific TCRs and minimal overlap with viral epitope-specific panels; k-mer-based principal component analysis separated MS (pre and post-COVID) from infection and vaccination repertoires. These findings reveal a highly individualized TCRβ repertoire in treatment-naïve pandemic-onset MS, showing no clear persistent SARS-CoV-2 imprint compared to standard antiviral responses. Overall, the findings support the hypothesis that SARS-CoV-2 antigenic exposure may interact with an MS prone immune background by favoring individualized immune-repertoire remodeling rather than a uniform public antiviral response.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168813/"
+  },
+  {
+    "pmid": "43168606",
+    "title": "STAT1 pathway activation is associated with lower brain volumes in patients with early multiple sclerosis: an exploratory study.",
+    "date": "2026",
+    "journal": "Frontiers in immunology",
+    "authors": [
+      "Manconi ML",
+      "Orlandi R",
+      "Gobbin F",
+      "Butturini E",
+      "Carcereri De Prati A",
+      "Mariotto S",
+      "Gajofatto A"
+    ],
+    "abstract": "Multiple sclerosis (MS) is an immune-mediated disease, which has been linked - among other mechanisms - to dysregulation of Signal Transducer and Activator of Transcription 1 (STAT1) pathway. Phosphorylated-STAT1 (pSTAT1), which is the activated form of the protein, leads to cellular responses implicated in inflammation. This exploratory prospective cohort study involved 29 patients aged 18-40 years, recently diagnosed with MS; we performed a clinical evaluation and brain MRI scan at baseline in all patients and at follow-up in a subgroup of 20 patients. We quantified STAT1 activation by western blot in peripheral blood mononuclear cells collected at enrolment and expressed it as the ratio of pSTAT1 to total STAT1. We then tested its association with clinical variables, global and regional brain volumes and their annualized variations on MRI using multivariable linear regression models. We found a statistically significant association of p-STAT1/STAT1 ratio with thalamus (B = -1,237.10, 95% CI [-2,359; -115.53], p = .032), cerebellar cortex (B = -9,939.44, 95% CI [-19,064.04, -814.84], p = .034), and caudate nucleus (B = -616.52; 95% CI [-1,053.80, -179.22], p = .008) volumes on baseline MRI, adjusting for estimated intracranial volume. These associations were not significant after adjusting for sex, age, and disease duration. In the longitudinal analysis, no significant associations of pSTAT1/STAT1 ratio with MRI and clinical variables were found. These findings suggest a possible association between STAT1 activation and low brain volumes in early MS, to be confirmed in larger longitudinal studies.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168606/"
+  },
+  {
+    "pmid": "43168576",
+    "title": "Bidirectional neurodegeneration from optic radiation lesions in multiple sclerosis.",
+    "date": "2026",
+    "journal": "Frontiers in neurology",
+    "authors": [
+      "Liu A",
+      "Tayem AJ",
+      "Luskin E",
+      "Quah B",
+      "Nair SM",
+      "Has Silemek AC",
+      "Zabala G",
+      "Calsavara V",
+      "Locke L",
+      "Barreras P",
+      "Kaisey M",
+      "Sicotte NL",
+      "Sati P",
+      "Al-Louzi O"
+    ],
+    "abstract": "Trans-synaptic degeneration (TSD) from optic radiation (OR) lesions may occur bidirectionally along the visual pathway in multiple sclerosis (MS): retrograde TSD (rTSD) affects the retinal ganglion cells, and anterograde TSD (aTSD) affects the primary visual cortex. Paramagnetic rim lesions (PRLs) are chronic active inflammatory lesions identified on susceptibility-based MRI and are associated with lesion expansion and worsening disability in MS. The dynamics of PRL-driven neurodegeneration in MS are poorly understood, and their association with bidirectional neurodegeneration in the visual pathway is unknown. In this cross-sectional single-center study, people with MS (pwMS) underwent optical coherence tomography (OCT) and brain MRI, along with diffusion tensor imaging and high-resolution submillimeter susceptibility-weighted imaging. Diffusion tensor imaging (DTI) tractography was used for OR isolation, and bidirectional measures of visual pathway neurodegeneration were calculated using hemisphere-matched ganglion cell inner plexiform layer (GCIPL) projection thicknesses and cortical thickness in the cuneus, lingual gyrus, and pericalcarine cortex obtained using FreeSurfer and matched to the corresponding hemisphere with OR lesions. Linear regression assessed associations of hemisphere-matched cortical thickness with rTSD magnitude, PRL presence, quantitative susceptibility mapping (QSM), and T1 relaxometry. PwMS with prior optic neuritis (ON) were excluded to avoid confounding from anterior visual pathway injury. A total of 55 pwMS (mean age: 41.5 ± 12.4 years; 69% women; 12 PRL+, 43 PRL-) were included. Higher QSM and T1 values in OR lesions were associated with greater rTSD [ PRLs in the OR are associated with bidirectional neurodegeneration along the visual pathway and may help identify pwMS at risk for progressive visual pathway damage.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168576/"
   }
 ]

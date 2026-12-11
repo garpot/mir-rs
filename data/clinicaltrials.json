@@ -1,5 +1,68 @@
 [
   {
+    "nct_id": "NCT06591429",
+    "title": "Smoldering Inflammation in MS",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2024-06-19",
+    "last_update": "2026-12-11",
+    "interventions": [
+      "Radiotracer [11C]-CS1P1",
+      "Radiotracer [11C]-DPA-713",
+      "anti-CD20 MS treatment",
+      "Radiotracer [12F]-FDG"
+    ],
+    "summary": "The goal of this observational study is to learn about inflammation in those with relapsing remitting Multiple Sclerosis (MS). The main questions it aims to answer are:\n\n* How does abnormal neural inflammation compare to cellular and molecular inflammation in MS?\n* Once treated, why does abnormal inflammation persist?",
+    "url": "https://clinicaltrials.gov/study/NCT06591429"
+  },
+  {
+    "nct_id": "NCT07821411",
+    "title": "A Real-World Study of Ofatumumab in Multiple Sclerosis Patients in Germany and Japan",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2026-07-31",
+    "last_update": "2026-12-11",
+    "interventions": [],
+    "summary": "This study aims to evaluate the real-world persistence and adherence to ofatumumab (OMB) treatment in adult patients with relapsing multiple sclerosis (RMS). This is a non-interventional study using administrative claims data available in Germany and Japan.",
+    "url": "https://clinicaltrials.gov/study/NCT07821411"
+  },
+  {
+    "nct_id": "NCT05704361",
+    "title": "A Study to Investigate the Safety, Tolerability, and Processing by the Body of Intravenous and Subcutaneous RO7121932 Administration in Participants With Multiple Sclerosis",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "PHASE1"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2021-08-11",
+    "last_update": "2026-12-11",
+    "interventions": [
+      "RO7121932 IV",
+      "RO7121932 SC"
+    ],
+    "summary": "The primary purpose of the study is to evaluate the safety and tolerability of a single-ascending intravenous (IV) dose (Part 1), a single-ascending subcutaneous (SC) dose (Part 2), and multiple ascending SC doses (Part 3), and multiple-ascending SC doses following a single IV dose (Part 4) of RO7121932 in participants with multiple sclerosis (MS). Only Parts 1 and 2 of the study will be conducted in the United States, whereas Parts 1, 2, 3, and 4 will be conducted in all other participating countries outside the United States.",
+    "url": "https://clinicaltrials.gov/study/NCT05704361"
+  },
+  {
+    "nct_id": "NCT05378100",
+    "title": "Ketamine for Multiple Sclerosis Fatigue",
+    "status": "COMPLETED",
+    "phase": [
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2023-01-25",
+    "last_update": "2026-12-11",
+    "interventions": [
+      "Ketamine",
+      "Midazolam"
+    ],
+    "summary": "The proposed study is a single-center, phase II, randomized, double-blind, parallel-group, active-placebo-controlled trial of intravenous low-dose ketamine in patients with MS fatigue.",
+    "url": "https://clinicaltrials.gov/study/NCT05378100"
+  },
+  {
     "nct_id": "NCT00001975",
     "title": "Study of Skin Tumors in Tuberous Sclerosis",
     "status": "RECRUITING",
@@ -56,6 +119,83 @@
     ],
     "summary": "Individuals with MS experience significantly high levels of depression which are higher than in any other chronic illness or neurological disorder. Depression can occur at any point in the course of the disease. Cognitive behavioural therapy (CBT) has been found to be effective in treating depression in people with MS. However, many individuals with MS who would benefit from CBT for depression do not participate in face-to-face treatment due to lack of clinician referral, accessibility, modality preference, cost, and mobility and travel issues due to health reasons.\n\nGiven the acceptability and preference for telehealth treatment options, digital-based psychological interventions can be another appealing treatment option as these programs have the ability to deliver interactive CBT treatments for depression to individuals with MS at a time and location convenient to the individual.\n\nThe current trial proposes to test the acceptability, effectiveness, satisfaction and cost-effectiveness of an 8-week online depression intervention targeting individuals with multiple sclerosis and compare this intervention with an 8-week online health and wellbeing in MS informational intervention.",
     "url": "https://clinicaltrials.gov/study/NCT07875309"
+  },
+  {
+    "nct_id": "NCT00001532",
+    "title": "Role of Genetic Factors in the Development of Lung Disease",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "1996-09-13",
+    "last_update": "2026-12-10",
+    "interventions": [],
+    "summary": "This study is designed to evaluate the genetics involved in the development of lung disease by surveying genes involved in the process of breathing and examining the genes in lung cells of patients with lung disease.\n\nThe study will focus on defining the distribution of abnormal genes responsible for processes directly involved in different diseases affecting the lungs of patients and healthy volunteers.\n\nOptional CT Sub-study\n\nThe standard CT scan will be compared to the low dose radiation CT scan for the 150 subjects enrolled in the sub-study to assess the variation between the two techniques. Specifically, the quantitative computer aided detection of lung CT abnormalities from LAM can be compared to assess whether low radiation dose CT exams is an alternative to conventional CT to monitor disease\n\nstatus.\n\nThis optional sub-study will be offered to up to 100 adult subjects with lung disease and up to 50 children age 9 and older with CF. Children will not be enrolled in the optional CT sub-study unless they have had a standard CT scan for medical purposes to use in comparison. One additional low dose radiation CT scan of the chest may be done as part of this sub-study when these subjects have their next annual CT scan.",
+    "url": "https://clinicaltrials.gov/study/NCT00001532"
+  },
+  {
+    "nct_id": "NCT07749157",
+    "title": "A Study of Subcutaneously Administered RO7845860 in Participants With Relapsing Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE1"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-12-14",
+    "last_update": "2026-12-10",
+    "interventions": [
+      "RO7845860"
+    ],
+    "summary": "The purpose of this study is to assess the safety, tolerability, pharmacokinetics (PK) and, pharmacodynamics (PD) of subcutaneously administered RO7845860 in participants with relapsing multiple sclerosis (RMS).",
+    "url": "https://clinicaltrials.gov/study/NCT07749157"
+  },
+  {
+    "nct_id": "NCT04054050",
+    "title": "Bright Light Therapy for Sleep Disturbance in People With Multiple Sclerosis",
+    "status": "COMPLETED",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2021-02-22",
+    "last_update": "2026-12-10",
+    "interventions": [
+      "Light therapy"
+    ],
+    "summary": "Sleep disturbance is common in people with multiple sclerosis (MS) and contributes to diminished quality of life. Bright light therapy may be an innovative strategy to reduce sleep disturbance in MS, possibly through its effects on a subtype of retinal ganglion cells that help regulate circadian rhythms and sleep. This pilot study will evaluate whether, in people with MS, bright light therapy reduces sleep disturbance and explore whether light therapy improves function of these cells.",
+    "url": "https://clinicaltrials.gov/study/NCT04054050"
+  },
+  {
+    "nct_id": "NCT07654699",
+    "title": "Active and Mindful - A Mind-Body Programme for People With Multiple Sclerosis: a Feasibility Study Protocol",
+    "status": "COMPLETED",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2024-05-01",
+    "last_update": "2026-12-10",
+    "interventions": [
+      "Active and Mindful Program"
+    ],
+    "summary": "The purpose of this exploratory study is to evaluate the feasibility and acceptability of the \"Active and Mindful\" home-based mind-body exercise program for individuals diagnosed with Multiple Sclerosis (MS) in Portugal and Spain.\n\nMultiple Sclerosis often leads to physical and psychological challenges that impact health-related quality of life. Mind-body exercise programs combined with remote supervision present an accessible, flexible alternative to traditional center-based rehabilitation. This study assesses the practicality of implementing a 9-month online intervention delivered via video-conferencing, focusing on recruitment rates, retention, participant attendance, and overall satisfaction. Secondarily, the study explores pre-to-post changes in clinical and psychological indicators such as perceived physical exertion and health-related quality of life.",
+    "url": "https://clinicaltrials.gov/study/NCT07654699"
+  },
+  {
+    "nct_id": "NCT03740295",
+    "title": "Impact of Ketone Bodies and Epigallocatechin Gallate in Multiple Sclerosis",
+    "status": "COMPLETED",
+    "phase": [
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2018-10-05",
+    "last_update": "2026-12-10",
+    "interventions": [
+      "Coconut oil and epigallocatechin gallate",
+      "Placebo"
+    ],
+    "summary": "Based on the fact that the fundamental pathogenic mechanism of the Multiple Sclerosis (MS) disease is neuroinflammation, related in turn to cellular oxidation and mitochondrial alterations, this project aims to assess the impact of a nutritional intervention on the evolution of MS patients in their different slopes. To this end, the administration of medium-chain triglycerides, whose metabolism produces the increase of ketone bodies in the blood, will be carried out; and another of the antioxidant polyphenol epigallocatechin gallate. This procedure will be applied over 4 months, based on a isocaloric Mediterranean diet, with a population for the study of 80 patients with different variants of the disease. The assessment of the intervention will be carried out every two months, at motor-functional, anthropometric, cognitive and emotional, inflammatory, and oxidation levels.",
+    "url": "https://clinicaltrials.gov/study/NCT03740295"
   },
   {
     "nct_id": "NCT07370935",
@@ -301,6 +441,23 @@
     "url": "https://clinicaltrials.gov/study/NCT05177523"
   },
   {
+    "nct_id": "NCT06170970",
+    "title": "Solriamfetol for the Treatment of Multiple Sclerosis Fatigue",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2024-06-01",
+    "last_update": "2026-12-08",
+    "interventions": [
+      "Solriamfetol",
+      "Placebo"
+    ],
+    "summary": "Fatigue is a prevalent and disabling symptom in Multiple Sclerosis (MS), affecting up to 90% of patients. Current treatments, including off-label prescriptions of wake-promoting agents, have shown limited effectiveness. Previous research indicates that these agents may be beneficial specifically for MS patients with concomitant excessive daytime sleepiness. This study uses a randomized, double-blind, placebo-controlled crossover design. Participants will undergo a 10-day lead-in with he medication/placebo, followed by two four-week treatment periods separated by a one-week washout. Outcomes will be measured primarily using the Modified Fatigue Impact Scale (MFIS), with additional exploratory measures collected via a smartphone app that assesses fatigue through keystroke dynamics. This novel approach to fatigue measurement aims to capture real-time variations and provide more granular data than traditional self-report questionnaires.",
+    "url": "https://clinicaltrials.gov/study/NCT06170970"
+  },
+  {
     "nct_id": "NCT07966426",
     "title": "Multinuclear MRI in Central Nervous System Autoimmune Diseases",
     "status": "NOT_YET_RECRUITING",
@@ -413,18 +570,6 @@
     "url": "https://clinicaltrials.gov/study/NCT01617395"
   },
   {
-    "nct_id": "NCT00001532",
-    "title": "Role of Genetic Factors in the Development of Lung Disease",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "1996-09-13",
-    "last_update": "2026-12-07",
-    "interventions": [],
-    "summary": "This study is designed to evaluate the genetics involved in the development of lung disease by surveying genes involved in the process of breathing and examining the genes in lung cells of patients with lung disease.\n\nThe study will focus on defining the distribution of abnormal genes responsible for processes directly involved in different diseases affecting the lungs of patients and healthy volunteers.\n\nOptional CT Sub-study\n\nThe standard CT scan will be compared to the low dose radiation CT scan for the 150 subjects enrolled in the sub-study to assess the variation between the two techniques. Specifically, the quantitative computer aided detection of lung CT abnormalities from LAM can be compared to assess whether low radiation dose CT exams is an alternative to conventional CT to monitor disease\n\nstatus.\n\nThis optional sub-study will be offered to up to 100 adult subjects with lung disease and up to 50 children age 9 and older with CF. Children will not be enrolled in the optional CT sub-study unless they have had a standard CT scan for medical purposes to use in comparison. One additional low dose radiation CT scan of the chest may be done as part of this sub-study when these subjects have their next annual CT scan....",
-    "url": "https://clinicaltrials.gov/study/NCT00001532"
-  },
-  {
     "nct_id": "NCT07782450",
     "title": "A Study to Learn About a Medicine Called PF-08154225 in Participants With Autoimmune Diseases",
     "status": "NOT_YET_RECRUITING",
@@ -473,6 +618,20 @@
     ],
     "summary": "The primary purpose of this study is to evaluate the long-term safety of fenebrutinib in participants with MS who were previously enrolled in one of the eligible Roche-sponsored parent studies, including, but not limited to FENhance I (NCT04586010), FENhance II (NCT04586023), FENtrepid (NCT04544449), and FENopta (NCT05119569).",
     "url": "https://clinicaltrials.gov/study/NCT07937852"
+  },
+  {
+    "nct_id": "NCT06143514",
+    "title": "A Study Evaluating the Presence and Concentration of BRIUMVI™ (Ublituximab) in Breast Milk",
+    "status": "COMPLETED",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2024-03-26",
+    "last_update": "2026-12-07",
+    "interventions": [
+      "No intervention"
+    ],
+    "summary": "The primary objective of the lactation study is to characterize the presence and concentration of BRIUMVI™ in breast milk among breastfeeding participants who receive BRIUMVI™ therapeutically for the treatment of relapsing forms of multiple sclerosis (RMS).",
+    "url": "https://clinicaltrials.gov/study/NCT06143514"
   },
   {
     "nct_id": "NCT06809192",
@@ -661,6 +820,22 @@
     "url": "https://clinicaltrials.gov/study/NCT07660614"
   },
   {
+    "nct_id": "NCT03523858",
+    "title": "A Study to Evaluate Ocrelizumab Treatment in Participants With Progressive Multiple Sclerosis (PMS); Spinal Cord Magnetic Resonance Imaging (MRI) Country-specific Sub Study in Participants With PMS Treated in MN39159; Italy-specific Sub Study Measuring Disability in PMS Using an Engineered Glove",
+    "status": "COMPLETED",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2018-05-28",
+    "last_update": "2026-12-03",
+    "interventions": [
+      "Ocrelizumab"
+    ],
+    "summary": "This study is a prospective, multicenter, open-label, single-arm effectiveness and safety study in participants with progressive multiple sclerosis (PMS). The U.S.A and Canada-specific sub study will evaluate the effect ocrelizumab on lesion activity by adding cervical spinal cord MRIs at the time of participants' brain MRIs in the main study. The Italy-specific sub study will evaluate the ability of the GAS system (a system consisting of two sensor-engineered gloves to quantitatively measure the finger opposition movement in uni- and bi-manual conditions) to detect changes over time in upper limb function, in a subgroup of PMS participants enrolled in the main study.",
+    "url": "https://clinicaltrials.gov/study/NCT03523858"
+  },
+  {
     "nct_id": "NCT07844070",
     "title": "A Study of Disease Modifying Therapy Use in Women With Multiple Sclerosis Before, During, and After Pregnancy",
     "status": "COMPLETED",
@@ -671,23 +846,6 @@
     "interventions": [],
     "summary": "This study aims to assess the real-world patterns of disease modifying therapy (DMT) use before, during, and after pregnancy in women with multiple sclerosis (MS). The study will use a pooled closed claims database containing closed payer medical and pharmacy claims data for patients in the United States (US).",
     "url": "https://clinicaltrials.gov/study/NCT07844070"
-  },
-  {
-    "nct_id": "NCT06591429",
-    "title": "Smoldering Inflammation in MS",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2024-06-19",
-    "last_update": "2026-12-02",
-    "interventions": [
-      "Radiotracer [11C]-CS1P1",
-      "Radiotracer [11C]-DPA-713",
-      "anti-CD20 MS treatment",
-      "Radiotracer [12F]-FDG"
-    ],
-    "summary": "The goal of this observational study is to learn about inflammation in those with relapsing remitting Multiple Sclerosis (MS). The main questions it aims to answer are:\n\n* How does abnormal neural inflammation compare to cellular and molecular inflammation in MS?\n* Once treated, why does abnormal inflammation persist?",
-    "url": "https://clinicaltrials.gov/study/NCT06591429"
   },
   {
     "nct_id": "NCT06966128",
@@ -2659,22 +2817,6 @@
     "url": "https://clinicaltrials.gov/study/NCT00001465"
   },
   {
-    "nct_id": "NCT07749157",
-    "title": "A Study of Subcutaneously Administered RO7845860 in Participants With Relapsing Multiple Sclerosis",
-    "status": "NOT_YET_RECRUITING",
-    "phase": [
-      "PHASE1"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-12-14",
-    "last_update": "2026-11-05",
-    "interventions": [
-      "RO7845860"
-    ],
-    "summary": "The purpose of this study is to assess the safety, tolerability, pharmacokinetics (PK) and, pharmacodynamics (PD) of subcutaneously administered RO7845860 in participants with relapsing multiple sclerosis (RMS).",
-    "url": "https://clinicaltrials.gov/study/NCT07749157"
-  },
-  {
     "nct_id": "NCT07360977",
     "title": "Myrosinase Bioactivated Gglucoraphanin for the Treatment of Neurodegenerative Diseases (GRA-MYR-ND)",
     "status": "ACTIVE_NOT_RECRUITING",
@@ -3237,20 +3379,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07890974"
   },
   {
-    "nct_id": "NCT06143514",
-    "title": "A Study Evaluating the Presence and Concentration of BRIUMVI™ (Ublituximab) in Breast Milk",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2024-03-26",
-    "last_update": "2026-10-27",
-    "interventions": [
-      "No intervention"
-    ],
-    "summary": "The primary objective of the lactation study is to characterize the presence and concentration of BRIUMVI™ in breast milk among breastfeeding participants who receive BRIUMVI™ therapeutically for the treatment of relapsing forms of multiple sclerosis (RMS).",
-    "url": "https://clinicaltrials.gov/study/NCT06143514"
-  },
-  {
     "nct_id": "NCT02486562",
     "title": "iConquerMS™ - A Patient-Powered Research Network for Multiple Sclerosis",
     "status": "RECRUITING",
@@ -3695,18 +3823,6 @@
     ],
     "summary": "Background:\n\nIn people with multiple sclerosis (MS), brain and cerebrospinal fluid (CSF) biomarkers indicate inflammation or disease. Researchers want to see if 4 drugs given alone or combined affect MS biomarkers. They want to see if a change in biomarker levels can predict which drugs a person with MS might respond to.\n\nObjective:\n\nTo see if signs of inflammation in CSF help predict a person s response to different drugs.\n\nEligibility:\n\nPeople ages 18 and older who:\n\n* Are in protocol 09-I-0032\n* Have progressive MS\n* Can stand and walk a few steps\n* Take an MS drug\n\nDesign:\n\nParticipants will be screened in protocol 09-I-0032.\n\nParticipants will take 1 of the 4 study drugs. Researchers will call after 1 month to see how they are doing. Some will start a second drug. They may take each drug or combination for up to 18 months.\n\nParticipants will have 2 visits a year for up to 6 years. Visits include:\n\n* Medical history\n* Physical exam\n* Blood and heart tests\n* X-rays and scans\n* Eye exam and tear collection\n* Lumbar puncture: A needle inserted between back bones removes some CSF.\n* Lymphocytapheresis: Blood is removed through a needle in one arm and run through a machine. The blood is returned through a needle in the other arm.\n* A sensor on the forehead records blood flow and oxygen use.\n* Participants may get a device for testing at home.\n\nParticipants will stop taking the drugs if they have taken 2 drugs together for 18 months or if they do not do well on the drugs.\n\nParticipants will be called 3 months later to see how they are doing.",
     "url": "https://clinicaltrials.gov/study/NCT03109288"
-  },
-  {
-    "nct_id": "NCT07821411",
-    "title": "A Real-World Study of Ofatumumab in Multiple Sclerosis Patients in Germany and Japan",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2026-07-31",
-    "last_update": "2026-10-20",
-    "interventions": [],
-    "summary": "This study aims to evaluate the real-world persistence and adherence to ofatumumab (OMB) treatment in adult patients with relapsing multiple sclerosis (RMS). This is a non-interventional study using administrative claims data available in Germany and Japan.",
-    "url": "https://clinicaltrials.gov/study/NCT07821411"
   },
   {
     "nct_id": "NCT04047628",
@@ -4163,22 +4279,6 @@
     ],
     "summary": "Multiple sclerosis (MS) is a chronic immune-mediated disease of the central nervous system that may cause a broad range of motor and non-motor symptoms. New or worsening neurological symptoms in people with MS are frequently interpreted as a possible relapse. However, relapse-like episodes are not always caused by new inflammatory disease activity and may instead reflect infection, fever, comorbidities, fluctuations of pre-existing symptoms, or an overlapping functional neurological disorder. Functional motor disorders (FMDs) are characterized by altered voluntary motor control and may present with weakness, tremor, gait disturbance, postural instability, abnormal movements, or impaired motor performance. These manifestations may resemble MS-related symptoms and may coexist with established structural neurological disease. In people with MS, functional motor symptoms may therefore be misclassified as relapse or disease progression, potentially leading to unnecessary investigations, corticosteroid treatment, inappropriate escalation of disease-modifying therapy, avoidable healthcare use, and delayed access to appropriate rehabilitation. Despite growing recognition of FMD-MS overlap, its prevalence, clinical characteristics, and optimal management remain insufficiently defined. This multicenter prospective study aims to improve the identification, characterization, and management of FMD-MS overlap in people with MS presenting with acute neurological symptom worsening. The study consists of two sequential and interconnected parts.\n\nPart A is an observational, cross-sectional diagnostic and prevalence study. A total of 192 adults with MS according to the 2017 revisions of the McDonald criteria and reporting new or worsening neurological symptoms within the previous 30 days will be enrolled at two tertiary MS centers in Italy. No study-assigned treatment will be administered during Part A. Participants will undergo a standardized multidimensional assessment including demographic and MS-related clinical information, neurological examination, evaluation of positive functional motor signs, disability and functional measures, gait and balance assessments, patient-reported outcome measures, and review of laboratory and magnetic resonance imaging findings obtained as part of routine clinical care when clinically indicated.\n\nThe primary aim of Part A is to estimate the prevalence of FMD-MS overlap, also referred to in the protocol as functional pseudorelapse, among people with MS presenting with acute symptom worsening. Additional aims are to distinguish FMD-MS overlap from true MS relapse and other causes of symptom worsening and to identify demographic, clinical, functional, gait, balance, psychological, quality-of-life, and routine-care imaging characteristics associated with each diagnostic category.\n\nPart B is a pilot randomized, assessor-blinded, active-controlled rehabilitation study. Approximately 26 participants with confirmed FMD-MS overlap identified during Part A and meeting the additional rehabilitation eligibility criteria will enter Part B. These 26 participants are included within the overall cohort of 192 participants and are not an additional study population.\n\nParticipants entering Part B will be randomized in a 1:1 ratio to either a targeted FMD-specific multidisciplinary rehabilitation programme or conventional MS rehabilitation. The experimental programme will include five consecutive days of in-person rehabilitation focused on education regarding functional symptom mechanisms, movement retraining using attentional-redirection strategies, and development of an individualized self-management plan. This will be followed by a 12-week home-based programme supported by weekly telemedicine sessions. The active comparator will consist of conventional MS rehabilitation addressing mobility, strength, gait, balance, endurance, fatigue management, and functional independence, without protocolized FMD-specific techniques.\n\nPart B aims to assess the feasibility, safety, and preliminary efficacy of the FMD-specific rehabilitation programme compared with conventional MS rehabilitation. Outcomes will be assessed at baseline, immediately after the five-day intervention, and at three months. The main efficacy outcome will be change in functional motor symptom severity, with additional evaluation of disability, functional performance, gait, balance, fatigue, pain, emotional functioning, quality of life, healthcare utilization, and costs.\n\nOverall, the study is expected to provide prospective evidence on the frequency and clinical profile of FMD-MS overlap and preliminary evidence on whether a mechanism-specific rehabilitation approach may improve outcomes in affected people with MS.",
     "url": "https://clinicaltrials.gov/study/NCT07856485"
-  },
-  {
-    "nct_id": "NCT04054050",
-    "title": "Bright Light Therapy for Sleep Disturbance in People With Multiple Sclerosis",
-    "status": "COMPLETED",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2021-02-22",
-    "last_update": "2026-10-09",
-    "interventions": [
-      "Light therapy"
-    ],
-    "summary": "Sleep disturbance is common in people with multiple sclerosis (MS) and contributes to diminished quality of life. Bright light therapy may be an innovative strategy to reduce sleep disturbance in MS, possibly through its effects on a subtype of retinal ganglion cells that help regulate circadian rhythms and sleep. This pilot study will evaluate whether, in people with MS, bright light therapy reduces sleep disturbance and explore whether light therapy improves function of these cells.",
-    "url": "https://clinicaltrials.gov/study/NCT04054050"
   },
   {
     "nct_id": "NCT07868887",
@@ -5481,23 +5581,6 @@
     ],
     "summary": "The researchers want to find out if an electronic application called MS CATCH can enhance patients' and doctors' experiences during and in between clinical visits. MS CATCH is a smartphone-based tool which allows patients to enter their mood related symptoms at regular intervals, which is then available to their Neurologist in their electronic medical record. The neurologist is also able to view additional information from their medical record, and receives alerts for changes reported by the patient that raise concern for the patient's mental health.",
     "url": "https://clinicaltrials.gov/study/NCT05865405"
-  },
-  {
-    "nct_id": "NCT05704361",
-    "title": "A Study to Investigate the Safety, Tolerability, and Processing by the Body of Intravenous and Subcutaneous RO7121932 Administration in Participants With Multiple Sclerosis",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "PHASE1"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2021-08-11",
-    "last_update": "2026-09-14",
-    "interventions": [
-      "RO7121932 IV",
-      "RO7121932 SC"
-    ],
-    "summary": "The primary purpose of the study is to evaluate the safety and tolerability of a single-ascending intravenous (IV) dose (Part 1), a single-ascending subcutaneous (SC) dose (Part 2), and multiple ascending SC doses (Part 3), and multiple-ascending SC doses following a single IV dose (Part 4) of RO7121932 in participants with multiple sclerosis (MS). Only Parts 1 and 2 of the study will be conducted in the United States, whereas Parts 1, 2, 3, and 4 will be conducted in all other participating countries outside the United States.",
-    "url": "https://clinicaltrials.gov/study/NCT05704361"
   },
   {
     "nct_id": "NCT03650452",
@@ -7446,22 +7529,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07507331"
   },
   {
-    "nct_id": "NCT03523858",
-    "title": "A Study to Evaluate Ocrelizumab Treatment in Participants With Progressive Multiple Sclerosis",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2018-05-28",
-    "last_update": "2026-07-23",
-    "interventions": [
-      "Ocrelizumab"
-    ],
-    "summary": "This study is a prospective, multicenter, open-label, single-arm effectiveness and safety study in participants with progressive multiple sclerosis (PMS).",
-    "url": "https://clinicaltrials.gov/study/NCT03523858"
-  },
-  {
     "nct_id": "NCT02687633",
     "title": "Early Behavioral Intervention to Improve Social Communication Function in Infants With Tuberous Sclerosis Complex",
     "status": "COMPLETED",
@@ -8157,22 +8224,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06901687"
   },
   {
-    "nct_id": "NCT07654699",
-    "title": "Active and Mindful - A Mind-Body Programme for People With Multiple Sclerosis: a Feasibility Study Protocol",
-    "status": "COMPLETED",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2024-03-01",
-    "last_update": "2026-06-29",
-    "interventions": [
-      "Active and Mindful Program"
-    ],
-    "summary": "The purpose of this exploratory study is to evaluate the feasibility and acceptability of the \"Active and Mindful\" home-based mind-body exercise program for individuals diagnosed with Multiple Sclerosis (MS) in Portugal and Spain.\n\nMultiple Sclerosis often leads to physical and psychological challenges that impact health-related quality of life. Mind-body exercise programs combined with remote supervision present an accessible, flexible alternative to traditional center-based rehabilitation. This study assesses the practicality of implementing a 9-month online intervention delivered via video-conferencing, focusing on recruitment rates, retention, participant attendance, and overall satisfaction. Secondarily, the study explores pre-to-post changes in clinical and psychological indicators such as perceived physical exertion and health-related quality of life.",
-    "url": "https://clinicaltrials.gov/study/NCT07654699"
-  },
-  {
     "nct_id": "NCT02795052",
     "title": "Neurologic Stem Cell Treatment Study",
     "status": "RECRUITING",
@@ -8840,23 +8891,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07233044"
   },
   {
-    "nct_id": "NCT06170970",
-    "title": "Solriamfetol for the Treatment of Multiple Sclerosis Fatigue",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2024-06-01",
-    "last_update": "2026-06-09",
-    "interventions": [
-      "Solriamfetol",
-      "Placebo"
-    ],
-    "summary": "Fatigue is a prevalent and disabling symptom in Multiple Sclerosis (MS), affecting up to 90% of patients. Current treatments, including off-label prescriptions of wake-promoting agents, have shown limited effectiveness. Previous research indicates that these agents may be beneficial specifically for MS patients with concomitant excessive daytime sleepiness. This study uses a randomized, double-blind, placebo-controlled crossover design. Participants will undergo a 10-day lead-in with he medication/placebo, followed by two four-week treatment periods separated by a one-week washout. Outcomes will be measured primarily using the Modified Fatigue Impact Scale (MFIS), with additional exploratory measures collected via a smartphone app that assesses fatigue through keystroke dynamics. This novel approach to fatigue measurement aims to capture real-time variations and provide more granular data than traditional self-report questionnaires.",
-    "url": "https://clinicaltrials.gov/study/NCT06170970"
-  },
-  {
     "nct_id": "NCT04633759",
     "title": "Low Load Resistance Training Using Blood Flow Restriction for People With Multiple Sclerosis",
     "status": "COMPLETED",
@@ -9387,23 +9421,6 @@
     ],
     "summary": "This study looks to characterize gradients of dysfunction in the autonomic nervous system in patients with clinically diagnosed multiple sclerosis. The autonomic nervous system plays key roles in regulation of blood pressure, skin blood flow, and bladder health- all issues that individuals with multiple sclerosis typically suffer. Focusing on blood pressure regulation, the most precise metric with broad clinical applicability, the investigators will perform laboratory-based tests to probe the body's ability to generate autonomic responses. For both individuals with multiple sclerosis and uninjured controls, laboratory-based experiments will utilize multiple parallel recordings to identify how the autonomic nervous system is able to inhibit and activate signals. The investigators anticipate that those with autonomic dysfunction with multiple sclerosis will exhibit abnormalities in these precise metrics. The investigators will look to see if any substantial connections exist between different degrees of preserved autonomic function and secondary autonomic complications from multiple sclerosis. In accomplishing this, the investigators hope to give scientists important insights to how the autonomic nervous system works after multiple sclerosis and give physicians better tools to manage these secondary autonomic complications.",
     "url": "https://clinicaltrials.gov/study/NCT07012135"
-  },
-  {
-    "nct_id": "NCT05378100",
-    "title": "Ketamine for Multiple Sclerosis Fatigue",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2023-01-01",
-    "last_update": "2026-05-28",
-    "interventions": [
-      "Ketamine",
-      "Midazolam"
-    ],
-    "summary": "The proposed study is a single-center, phase II, randomized, double-blind, parallel-group, active-placebo-controlled trial of intravenous low-dose ketamine in patients with MS fatigue.",
-    "url": "https://clinicaltrials.gov/study/NCT05378100"
   },
   {
     "nct_id": "NCT07606521",
@@ -42440,23 +42457,6 @@
     ],
     "summary": "This will be a 1:1 randomized open label trial. European and outside Europe centres will be involved. Aim of the project is to conduct a head-to-head comparison of effectiveness of two approved disease modifying treatments (DMTs) in patients with relapsing remitting multiple sclerosis (RRMS). The term effectiveness refers to efficacy in a real life setting: this is intended to be in fact the first pragmatic multi-centre randomised controlled trial to directly assess the effectiveness of the new oral agents approved for MS (fingolimod/FTY versus dimethyl-fumarate/DMF) on disease activity, disability progression, quality of life, functioning and symptoms. It will be a randomized trial taking place in clinical care setting and comparing existing therapies, any of which may constitute standard care for naive patients or sub optimal responders to first-line drugs. Post hoc analysis will also identify the better treatment strategy on the different patient subgroups. Patient overall disease experience will be considered for the first time as the most important outcome. In fact, in addition to classical \"no evidence of disease activity\" (NEDA), a new composite NEDA taking account also of patient point of view and quality of life, will be proposed. Finally,the specific effectiveness profile of the two DMTs will be addressed, by exploring comparative benefits on different outcomes (disease activity, disability progression, brain atrophy, quality of life, fatigue, psychiatric and cognitive symptoms, medication satisfaction).",
     "url": "https://clinicaltrials.gov/study/NCT03345940"
-  },
-  {
-    "nct_id": "NCT03740295",
-    "title": "Impact of Ketone Bodies and Epigallocatechin Gallate in Multiple Sclerosis",
-    "status": "COMPLETED",
-    "phase": [
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2018-10-05",
-    "last_update": "2019-10-31",
-    "interventions": [
-      "Coconut oil and epigallocatechin gallate",
-      "Placebo"
-    ],
-    "summary": "Based on the fact that the fundamental pathogenic mechanism of the Multiple Sclerosis (MS) disease is neuroinflammation, related in turn to cellular oxidation and mitochondrial alterations, this project aims to assess the impact of a nutritional intervention on the evolution of MS patients in their different slopes. To this end, the administration of medium-chain triglycerides, whose metabolism produces the increase of ketone bodies in the blood, will be carried out; and another of the antioxidant polyphenol epigallocatechin gallate. This procedure will be applied over 6 months, based on a isocaloric Mediterranean diet, with a population for the study of 80 patients with different variants of the disease. The assessment of the intervention will be carried out every two months, at motor-functional, anthropometric, cognitive and emotional, inflammatory, and oxidation levels.",
-    "url": "https://clinicaltrials.gov/study/NCT03740295"
   },
   {
     "nct_id": "NCT03256851",
