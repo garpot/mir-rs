@@ -552,6 +552,37 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43099469/"
   },
   {
+    "pmid": "43179264",
+    "title": "Evidence-Based Clinical Practice Guidelines on Epidural Stimulation for Chronic Pain: A Consensus Report From a Multispecialty Working Group From the North American Neuromodulation Society.",
+    "date": "2026 Sep 5",
+    "journal": "Neuromodulation : journal of the International Neuromodulation Society",
+    "authors": [
+      "Hunt C",
+      "Elmofty DH",
+      "Ali RP",
+      "Anitescu M",
+      "Ball T",
+      "Ben-Haim S",
+      "Darrow DP",
+      "Ferguson K",
+      "Ho JS",
+      "Holland MT",
+      "Kim P",
+      "Malik T",
+      "Patel RG",
+      "Rabotnikov Y",
+      "Sdrulla A",
+      "Tomycz ND",
+      "Zemmar A",
+      "Pilitsis JG",
+      "D'Souza RS",
+      "Raskin JS"
+    ],
+    "abstract": "Epidural neuromodulation platforms include spinal cord stimulation (SCS) and dorsal root ganglion (DRG) stimulation. Condition-specific approvals exist for adult patients across both platforms, with expanding indications that lack a comprehensive analysis of the clinical data. We conducted a comprehensive evidence appraisal of SCS and DRG stimulation for indication-specific chronic pain conditions and generated stratified recommendations informed by the quality, strength, and certainty of the evidence. The North American Neuromodulation Society convened an Epidural Stimulation Guideline Development Group consisting of a multidisciplinary expert panel from its membership, with conflict-of-interest governance and oversight from the Guidelines Oversight Committee. A systematic literature search of Ovid MEDLINE, Embase, Cochrane CENTRAL, and Scopus was conducted through July 1, 2025. Eligible studies evaluated epidural SCS or DRG stimulation for chronic pain from persistent spinal pain syndrome type I (PSPS I), painful diabetic neuropathy (PDN), length-dependent peripheral neuropathy (LDPN), spinal cord injury or insult (SCI), central poststroke pain (CPSP), fibromyalgia, and multiple sclerosis (MS). The primary outcome was pain reduction, with multiple secondary outcomes reported related to quality of life and improved function. Evidence was graded using the United States Preventive Services Task Force recommendation grades and levels of certainty and agreed upon by a modified Delphi consensus approach. Recommendation strength and level of certainty varied according to indication. Grade A recommendations were assigned to SCS for PSPS I and PDN. Grade C recommendations were assigned to SCS for LDPN, SCI, CPSP, and DRG stimulation for PDN. Evidence was absent, insufficient, or suggested a small net benefit for SCS for fibromyalgia and MS. Evidence was absent for DRG stimulation for PSPS I, SCI, CPSP, fibromyalgia, and MS. There were no Grade B recommendations. Functional and quality-of-life outcomes were inconsistently reported across studies. Variation in study methods, clinical syndromes, device parameters, and reporting structure all limit the reliability of the data and the certainty of the recommendations. These guidelines provide indication-specific epidural stimulation recommendations to aid decision-making for clinicians and payors. Epidural stimulation platforms for emerging diagnoses are increasingly being offered to patients; these guidelines support these strategies for patients with refractory pain because of PSPS I, PDN, LDPN, SCI, and CPSP. SCS for MS may have limited benefit. Future research supporting epidural stimulation for specific indications will benefit from homogeneous minimal data sets, randomized clinical trials, patient-reported outcomes, and long-term follow-up.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179264/"
+  },
+  {
     "pmid": "42939314",
     "title": "Gyroscopic Radiosurgery for Trigeminal Neuralgia: Results of a Retrospective Series of >50 Patients.",
     "date": "2026 Sep 30",
@@ -11239,6 +11270,28 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43171974/"
   },
   {
+    "pmid": "43179875",
+    "title": "e-ESPRIMO: Co-design and pilot evaluation of an integrated mind-body e-health intervention for people with multiple sclerosis and moderate-to-severe disability.",
+    "date": "2026 Dec 9",
+    "journal": "Journal of psychosomatic research",
+    "authors": [
+      "Giusto G",
+      "Donisi V",
+      "Filosa A",
+      "Mazzi MA",
+      "Poli S",
+      "Gajofatto A",
+      "Orlandi R",
+      "Crestani M",
+      "Gandolfi M",
+      "Cavedon V",
+      "Rimondini M"
+    ],
+    "abstract": "The effects of integrated psychosocial and physical interventions have not been investigated in people with multiple sclerosis (PwMS) with moderate-to-severe disability. This study describes the co-design and pilot testing of e-ESPRIMO, an online adaptation of the original biopsychosocial ESPRIMO programme (Explore, Support, and Promote Resilience In young adults with Multiple sclerOsis) tailored to the needs of PwMS with moderate-to-severe disability. A pilot mixed-methods study was conducted in two phases. First, the intervention was co-designed involving PwMS, healthcare professionals, and e-Health experts using surveys and focus groups. Second, e-ESPRIMO was piloted in PwMS with moderate-to-severe disability. e-ESPRIMO consisted of an 8-week synchronous online group-based programme integrating adapted physical activity and psychosocial sessions. Thirty participants were enrolled, 22 completed e-ESPRIMO, and 18 completed pre- and post-intervention assessments. Co-design findings highlighted psychological wellbeing, safe and personalized physical activity, and social connectedness as key priorities, with accessibility emerging as a cross-cutting need. e-ESPRIMO had high ratings for usefulness, feasibility, and technological usability. Significant improvements were observed in perceived overall health (p = .001) and the Goal Setting dimension of self-efficacy (p = .028). Although no improvement in motor outcomes emerged, no significant deterioration in motor outcomes was observed. Qualitative findings highlighted the value of peer support, shared experiences, personal growth, and integrated mind-body strategies. e-ESPRIMO appears to be a feasible and acceptable integrated e-Health intervention and showed promising preliminary effects on perceived health and self-efficacy. Larger controlled studies are needed to confirm these preliminary findings and further investigate the mechanisms underlying intervention-related change.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179875/"
+  },
+  {
     "pmid": "42987244",
     "title": "Impact of 2024 Revisions of Multiple Sclerosis Diagnostic Criteria in People With Radiologically Isolated Syndrome.",
     "date": "2026 Dec 8",
@@ -12498,6 +12551,21 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43174470/"
   },
   {
+    "pmid": "43180505",
+    "title": "Ependymal cells as therapeutic targets for the periventricular surface-in gradient of myelinated axon loss in progressive multiple sclerosis.",
+    "date": "2026 Dec 2",
+    "journal": "Research square",
+    "authors": [
+      "Singh V",
+      "Kim J",
+      "Chomyk A",
+      "Trapp BD"
+    ],
+    "abstract": "While immune-mediated cerebral white matter demyelination plays an important role in multiple sclerosis (MS), it is now recognized that pathological mechanisms independent of demyelination also contribute to neurological disability. We previously described a surface-in gradient of myelinated axon loss at the posterior horn of the lateral ventricle that occurs independent of demyelination. The present study investigates how ependymal cell pathology and ependymal cell loss may contribute to periventricular myelinated axon loss in the absence of demyelination. Spatial transcriptomics identified 771 differentially expressed genes (DEGs) in MS ependymal cells that were associated with altered cell surface polarity, reduced cell adhesion, altered cytoskeleton, increased cellular respiration, and altered lipid metabolism. Pathologically, cilia, which regulate CSF flow were absent and adherens junctions that maintain continuity of the ependymal lining, were significantly altered. These changes and alterations of ependymal cell lipid metabolism preceded a significant loss (52.9%) of the ependymal lining of the lateral ventricle. Loss of the ependymal barrier in postmortem MS brains increased the surface-in gradient of myelinated axon loss by approximately 20%. Ependymal cell transmembrane DEGs and cerebrospinal fluid (CSF) from MS patients identified the chemokine receptor CXCR2 as a possible mediator of ependymal pathology in MS. CXCR2 and phosphorylation of the activation site at serine 347 were significantly increased in MS ependymal cells and several ligands for CXCR2 were increased in CSF of people with MS. The lack of periventricular surface-in gradients in control brains supports a CSF-based etiology of myelinated axon loss in MS and adds to the growing evidence that CSF plays an active role in MS pathogenesis. Based on these results, ependymal cells should be considered as a therapeutic target in MS that can be independent of cerebral white matter demyelination.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180505/"
+  },
+  {
     "pmid": "43177889",
     "title": "Susceptibility-based MRI biomarkers in Susac syndrome frequency, morphology, and MS differential diagnosis.",
     "date": "2026 Dec 12",
@@ -12556,6 +12624,59 @@
     "abstract": "Up to 50% of individuals with multiple sclerosis (MS) experience depression during their lifetime, yet the underlying neural mechanisms remain unclear. This study aimed to characterize alterations in brain network organization associated with depressive symptoms in patients with MS. Fifty-three patients with relapsing-remitting MS underwent resting-state high-density electroencephalography (EEG). Depressive symptoms were assessed using the Beck Depression Inventory-Second Edition (BDI-Ⅱ). Fourteen patients were classified as having depressive symptoms (MSD), while 39 patients were classified as having no depressive symptoms (MSND). EEG microstate analysis was performed using common templates derived from pooled EEG data. Source-level functional connectivity and graph-theoretical analyses were used to evaluate global and nodal brain network properties. Associations between EEG-derived measures and BDI-Ⅱ scores were also examined. Five common templates (microstate 1-5) were identified, and the MSD group had a significantly shorter mean duration of microstate 4 than the MSND group. However, this difference was not reproduced in the four-class solution. In the delta frequency band, the MSD group exhibited reduced local efficiency, normalized clustering coefficient, and small-worldness index. At the nodal level, betweenness centrality, degree centrality, and nodal efficiency of the right pars triangularis were significantly higher in patients with MSD. Betweenness and degree centrality in the right pars triangularis were positively correlated with BDI-Ⅱ scores. However, after adjustment for anxiety symptoms and disease duration, these associations did not reach statistical significance after false discovery rate correction. These findings suggest that depressive symptoms in multiple sclerosis are associated with differences in EEG microstate characteristics and brain network organization.",
     "category": "Симптомы и прогрессирование",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43173326/"
+  },
+  {
+    "pmid": "43180118",
+    "title": "Quantitative magnetization transfer imaging: methods, validation, interpretation and challenges.",
+    "date": "2026 Dec 12",
+    "journal": "Magnetic resonance imaging",
+    "authors": [
+      "Gore JC"
+    ],
+    "abstract": "Quantitative magnetization transfer (qMT) imaging seeks to characterize tissue primarily by quantifying the concentration of macromolecules that interact with water. QMT derives parameters from a two-pool model of exchange of magnetization rather than through the sequence-dependent magnetization transfer ratio (MTR) which is used clinically to modify image contrast. The principal measures obtained are the pool size ratio (PSR) (which is related to the macromolecular proton fraction (MPF)), the rate of exchange between semi-solid and free water protons, and the relaxation rates of the two pools. Methods developed over the past three decades range from multi-offset, multi-power saturation experiments to steady-state and balanced steady-state free precession (SSFP) approaches, single-point MPF mapping, selective inversion recovery (SIR), and newer fingerprinting and hybrid-state techniques. Their differences reflect compromises between acquisition efficiency and the number of model parameters that can be determined independently. We examine the physical assumptions, practical performance, and validation of these approaches, and pay particular attention to the interpretation of PSR and MPF as measures of myelin in the brain and spine. Histological studies and meta-analyses place MPF among the MRI measures most strongly associated with myelin content, but neither PSR nor MPF is specific to myelin. Other macromolecules contribute to the semi-solid pool, and changes in tissue water content alter both measures. Applications in multiple sclerosis, spinal cord disease, development, neurodegeneration, oncology, and other tissues illustrate both their utility and their limitations. Nevertheless, qMT is used mainly in research applications only. The principal obstacles to wider adoption are shared by the available methods and include (i) a lack of standardized acquisition, modeling and reporting; (ii) a trade-off between scan time and the number of parameters that can be estimated independently; (iii) limited evidence of reproducibility across scanners and sites; (iv) uncertainty about whether the constraints that make fast methods possible hold in diseased tissue; (v) the absence of vendor-supported implementations; and (vi) the scarcity of solid evidence that qMT adds clinical value beyond simpler measures. We discuss these challenges, indicate where each class of method may be most useful, and identify the methodological and validation priorities most likely to advance qMT toward routine use.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180118/"
+  },
+  {
+    "pmid": "43180008",
+    "title": "IFN-gamma as a main mediator of early hippocampal network dysfunction related to behavioral alterations in experimental multiple sclerosis.",
+    "date": "2026 Dec 12",
+    "journal": "Neurobiology of disease",
+    "authors": [
+      "Bellingacci L",
+      "Mancini A",
+      "Sciaccaluga M",
+      "Taddei AA",
+      "Pariano M",
+      "Nutarelli S",
+      "Canonichesi J",
+      "Emiliano E",
+      "Menculini G",
+      "Costa C",
+      "Tozzi A",
+      "Romani L",
+      "Centonze D",
+      "Parnetti L",
+      "Di Filippo M"
+    ],
+    "abstract": "Biological mechanisms underlying behavioral and psychiatric disturbances in multiple sclerosis (MS) remain incompletely understood. Particular attention has been given to the hippocampus, which plays a major role in emotional regulation, due to its high sensitivity to neuroinflammation. In this context, interferon-gamma (IFN-γ) deserves attention, being implicated in synaptic and behavioral alterations. Here, we combined behavioral and electrophysiological approaches in experimental MS, including IFN-γ knockout (KO) models, to investigate early circuit dysfunction and affective symptoms. We found that early affective and motivational alterations emerge during the pre-symptomatic phase and are associated with marked hippocampal network changes. Most of these alterations were transient and largely resolved at later disease stages. Genetic ablation of IFN-γ prevented both behavioral and synaptic alterations, supporting a critical role for this cytokine in the emergence of early hippocampal dysfunction. Together, these findings suggest IFN-γ as a key mediator linking neuroinflammation to hippocampal dysfunction and affective alterations in experimental multiple sclerosis.",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180008/"
+  },
+  {
+    "pmid": "43179534",
+    "title": "Efficacy of transcranial direct current stimulation (tDCS) on cognitive impairment in multiple sclerosis: A systematic review.",
+    "date": "2026 Dec 12",
+    "journal": "Applied neuropsychology. Adult",
+    "authors": [
+      "Paspala D",
+      "Dimitriou NK",
+      "Nasios G",
+      "Messinis L"
+    ],
+    "abstract": "Cognitive impairment affects up to 65% of persons with multiple sclerosis (pwMS), significantly impacting their quality of life. The present systematic review evaluates the efficacy of transcranial direct current stimulation (tDCS) as a neuromodulatory intervention for cognitive impairment in pwMS. Following PRISMA guidelines, a comprehensive search was conducted across PubMed, Scopus, and Web of Science (inception to December 2025). The review included 17 studies, involving 689 participants. Selection criteria focused on adult pwMS receiving tDCS (standalone or combined with cognitive rehabilitation [CR]) with standardized pre- and post-intervention cognitive assessments. Risk of bias was assessed using the Cochrane RoB tool. The dorsolateral prefrontal cortex (DLPFC) emerged as the most frequent stimulation target, yielding significant improvements across multiple cognitive domains. While standalone stimulation also showed benefits, particularly in processing speed and attention, findings suggested a synergistic effect when tDCS was combined with CR, yielding better and more sustained outcomes regarding processing speed, attention, executive functions, visuospatial perception and memory. Although responsiveness appeared more prominent in relapsing-remitting MS and lower Expanded Disability Status Scale (EDSS) scores, evidence suggests that clinical benefits may also extend to patients with greater disability. However, these findings should be interpreted with caution; significant methodological heterogeneity, small sample sizes, and inconsistent outcomes across different cortical targets currently limit the generalizability of the results and preclude definitive clinical recommendations. TDCS is a promising, safe, and low-cost adjunct for cognitive management in MS. Future research should prioritize large-scale, standardized Randomized Controlled Trials (RCTs) to refine optimal stimulation parameters and long-term durability.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179534/"
   },
   {
     "pmid": "43167420",
@@ -16467,5 +16588,51 @@
     "abstract": "Trans-synaptic degeneration (TSD) from optic radiation (OR) lesions may occur bidirectionally along the visual pathway in multiple sclerosis (MS): retrograde TSD (rTSD) affects the retinal ganglion cells, and anterograde TSD (aTSD) affects the primary visual cortex. Paramagnetic rim lesions (PRLs) are chronic active inflammatory lesions identified on susceptibility-based MRI and are associated with lesion expansion and worsening disability in MS. The dynamics of PRL-driven neurodegeneration in MS are poorly understood, and their association with bidirectional neurodegeneration in the visual pathway is unknown. In this cross-sectional single-center study, people with MS (pwMS) underwent optical coherence tomography (OCT) and brain MRI, along with diffusion tensor imaging and high-resolution submillimeter susceptibility-weighted imaging. Diffusion tensor imaging (DTI) tractography was used for OR isolation, and bidirectional measures of visual pathway neurodegeneration were calculated using hemisphere-matched ganglion cell inner plexiform layer (GCIPL) projection thicknesses and cortical thickness in the cuneus, lingual gyrus, and pericalcarine cortex obtained using FreeSurfer and matched to the corresponding hemisphere with OR lesions. Linear regression assessed associations of hemisphere-matched cortical thickness with rTSD magnitude, PRL presence, quantitative susceptibility mapping (QSM), and T1 relaxometry. PwMS with prior optic neuritis (ON) were excluded to avoid confounding from anterior visual pathway injury. A total of 55 pwMS (mean age: 41.5 ± 12.4 years; 69% women; 12 PRL+, 43 PRL-) were included. Higher QSM and T1 values in OR lesions were associated with greater rTSD [ PRLs in the OR are associated with bidirectional neurodegeneration along the visual pathway and may help identify pwMS at risk for progressive visual pathway damage.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43168576/"
+  },
+  {
+    "pmid": "43180624",
+    "title": "Vaccination timing relative to Anti-CD20 initiation is associated with 12-month hepatitis B seroprotection in multiple sclerosis: A real-world cohort study.",
+    "date": "2026",
+    "journal": "Therapeutic advances in neurological disorders",
+    "authors": [
+      "Zanghì A",
+      "Rutigliano C",
+      "Di Filippo PS",
+      "Moretti MC",
+      "Avolio C",
+      "D'Amico E"
+    ],
+    "abstract": "Anti-CD20 therapies may impair vaccine-induced humoral immunity in people with multiple sclerosis (MS). Hepatitis B virus (HBV) vaccination is recommended before B-cell-depleting therapies, but real-world determinants of HBV seroprotection during anti-CD20 treatment remain incompletely defined. To evaluate clinical and treatment-related factors associated with HBV seroprotection at 12 months in patients with MS receiving anti-CD20 therapies. Retrospective, single-centre, real-world cohort study. We included patients with MS treated with ocrelizumab, ofatumumab, or ublituximab and available HBV vaccination and anti-HBs data. Vaccination timing was defined according to whether vaccination was completed before or around anti-CD20 initiation. Patients classified as non-vaccinated/refusing vaccination or HBV chronic/non-eligible were excluded. The primary outcome was HBV seroprotection at 12 months after anti-CD20 initiation, defined as anti-HBs ≥10 IU/L. Multivariable logistic regression assessed independent predictors of response. Among 216 eligible patients, 120 were vaccinated before anti-CD20 initiation and 96 around treatment initiation. Among them, protective anti-HBs titres at 12 months were achieved by 110/120 patients vaccinated before anti-CD20 therapy and 34/96 vaccinated around treatment initiation, corresponding to response rates of 91.7% and 35.4%, respectively. In multivariable analysis, vaccination before anti-CD20 initiation was the strongest independent predictor of HBV seroprotection (adjusted OR 25.84, 95% CI 5.52-120.92; p<0.001). Age, sex, body mass index, disease duration, Expanded Disability Status Scale score, previous treatment exposure, and anti-CD20 agent were not independently associated with response. Vaccination timing was strongly associated with HBV seroprotection at 12 months. Early HBV screening and vaccination before anti-CD20 initiation should be prioritized whenever feasible.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180624/"
+  },
+  {
+    "pmid": "43178855",
+    "title": "HERVs as viral organelles of the genome: endosymbiosis dysregulation in autoimmunity, neurodegeneration, and cancer.",
+    "date": "2026",
+    "journal": "Frontiers in immunology",
+    "authors": [
+      "Simula ER",
+      "Cossu D",
+      "Sechi LA"
+    ],
+    "abstract": "Every eukaryotic cell carries traces of ancient evolutionary integrations, episodes in which foreign genetic material was acquired and gradually brought under the host's regulatory control. In Lynn Margulis's endosymbiotic theory, the mitochondrion originated from a free-living bacterium, integrated into host physiology. The human genome preserves similar traces of multiple ancient retroviral integration events. In fact, about 8% of its DNA is of retroviral origin. Human Endogenous Retroviruses (HERVs) derive from ancient germline infections that were not eliminated but instead silenced, epigenetically regulated, and in some cases adapted for host physiological functions, analogous to the mitochondrial genome. We propose that HERVs may be viewed as genomic endosymbiotic remnants, regulated components of the host genome broadly comparable to, but not equivalent, to organelles of endosymbiotic origin. Like mitochondria, HERVs constitute stably inherited genetic elements subject to host-mediated regulatory control. Most loci are repressed by default, whereas a defined minority is transcribed under strict locus-, tissue- and stage-specific permissive programmes. The physiological baseline is therefore regulated, context-restricted expression rather than absolute silence. Building on this comparison, we explore the hypothesis that a subset of immune-mediated, neurodegenerative and oncological conditions may be associated with a partial loss or opportunistic co-optation of this regulatory control over endogenous retroviral elements. Looking at Multiple Sclerosis (MS), Type 1 Diabetes (T1D), and Amyotrophic Lateral Sclerosis (ALS) as case studies, we examine how distinct trigger signals, including Epstein-Barr virus (EBV) in MS, microbial exposures associated with T1D, particularly Mycobacterium avium subsp. paratuberculosis, and endogenous TDP-43 proteinopathy in ALS, may contribute to reactivation or dysregulation of HERVs. Coxsackievirus B, an established candidate environmental trigger of T1D, is considered as a potential additional example, although a direct mechanistic link between CVB infection and HERV activation remains to be established. We further review evidence that tumours express transmembrane envelope proteins whose conserved immunosuppressive domain impairs immune-cell function, although most mechanistic evidence derives from gammaretroviral homologues rather than from HERVs in human tumours. We term this model \"endosymbiotic dysregulation\" and extent it from infection-triggered autoimmunity and neurodegeneration to tumour immune evasion, discussing implications from biomarkers and HERV-directed therapies.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178855/"
+  },
+  {
+    "pmid": "43178709",
+    "title": "Targeted quantum dots: A novel approach for diagnosis and treatment of neurodegenerative diseases.",
+    "date": "2026",
+    "journal": "Iranian journal of basic medical sciences",
+    "authors": [
+      "Jahazi K",
+      "Etemad L",
+      "Marouzi S",
+      "Hashemi M"
+    ],
+    "abstract": "Nanotechnology-based approaches using quantum dots (QDs) are attracting growing attention for neurodegenerative diseases. These include carbon- and graphene-based nanostructures, ZnO QDs, and emerging black phosphorus nanomaterials, all of which serve as multifunctional theranostic platforms. QDs possess unique properties derived from their crystalline inorganic lattice structures, strong ionic/covalent bonding, optical features, and tunable surfaces. These attributes enhance their applicability in drug delivery, molecular imaging, and biosensors. Furthermore, the ability of QDs to cross the blood-brain barrier (BBB) via receptor-mediated, adsorptive, or carrier-assisted pathways has driven the development of advanced surface functionalization strategies to improve targeting specificity and biocompatibility. This review focuses on the application of targeted QDs in major neurodegenerative disorders, including Alzheimer's disease (AD), Parkinson's disease (PD), and multiple sclerosis (MS), highlighting recent preclinical advances, diagnostic and therapeutic mechanisms, and BBB transport strategies. Despite these advances, challenges such as long-term toxicity, biological stability, regulatory approval, and scalable synthesis must be addressed to realize the clinical potential of QD-based nanomedicine in neuroscience fully.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178709/"
   }
 ]
