@@ -1,5 +1,42 @@
 [
   {
+    "nct_id": "NCT06053749",
+    "title": "An Observational Study to Learn About the Interferon-beta Exposure of Pregnant Women During the Second and Third Trimester in Finland and Sweden",
+    "status": "COMPLETED",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2024-03-20",
+    "last_update": "2026-12-14",
+    "interventions": [
+      "Avonex (IFNβ-1-a, Biogen Netherlands B.V)",
+      "Rebif (IFNβ-1-a, Merck Europe B.V.)",
+      "Extavia (IFNβ-1-b, Novartis Europharm Limited)",
+      "Betaseron (IFN-β-1-b, BAY86-5046, Bayer AG)",
+      "Plegridy (Peg IFNβ-1-a, Biogen Netherlands B.V)",
+      "MS disease modifying drugs (MSDMDs)"
+    ],
+    "summary": "Observational data have suggested no increased risk of adverse pregnancy outcomes associated with exposure to interferon-beta (IFNB) before or during pregnancy. After the emergence of these data, the European Medicines Agency approved a label change for IFNB in September 2019, stating that use of IFNB during pregnancy may be considered, if clinically needed. However, limited data on pregnancies exposed in the 2nd and 3rd trimesters were observed.\n\nINFORM is a secondary use of data drug utilisation study (DUS) to determine late pregnancy exposure (i.e. during the 2nd and 3rd trimester) to IFNB in Finland and Sweden, which will inform whether the number of exposed pregnancies is adequate to conduct a cohort study on adverse pregnancy outcomes, with a focus on late pregnancy exposure.\n\nThe number of pregnancies will be initially reported three years after the revised label implementation (September 2019) and will include data on pregnancies from 1996 in Finland and from 2005 in Sweden up through 31 December 2022. If the number of pregnancies is deemed adequate for conducting the cohort study on adverse pregnancy outcomes, this DUS will be finalised with the drug utilisation data accrued up through 31 December 2022. If the number of pregnancies until 31 December 2022 is deemed inadequate, this study may be continued and the primary and secondary objectives may be examined five years after the revised label implementation, including pregnancies until 31 December 2024.",
+    "url": "https://clinicaltrials.gov/study/NCT06053749"
+  },
+  {
+    "nct_id": "NCT07991490",
+    "title": "Effects of Dynamic Neuromuscular Stabilization and Proprioceptive Neuromuscular Facilitation Exercises in Multiple Sclerosis",
+    "status": "NOT_YET_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2027-01",
+    "last_update": "2026-12-14",
+    "interventions": [
+      "Dynamic Neuromuscular Stabilization (DNS) Exercises",
+      "Proprioceptive Neuromuscular Facilitation (PNF) Exercises",
+      "Conventional Physiotherapy"
+    ],
+    "summary": "The goal of this clinical trial is to investigate the effects of Dynamic Neuromuscular Stabilization (DNS) and Proprioceptive Neuromuscular Facilitation (PNF) exercises on neurofilament light chain (NfL) levels, trunk stability, and balance in people with multiple sclerosis (MS).\n\nThe main questions it aims to answer are:\n\n* Do DNS and PNF exercises affect blood NfL levels in people with multiple sclerosis?\n* Do DNS and PNF exercises improve core stability and balance? Researchers will compare the DNS exercise group and the PNF exercise group with the control group to evaluate the effects of these exercise approaches on NfL levels, core stability, and balance.\n\nParticipants will:\n\n* Be assigned to one of three groups: DNS, PNF, or control.\n* Participate in the assigned intervention three days per week for six weeks.\n* Complete all assessments before and after the intervention, including serum NfL measurements, core stability tests, dynamic and static balance assessments, the Katz Index of Independence in Activities of Daily Living, and the Multiple Sclerosis Quality of Life-54 (MSQoL-54).",
+    "url": "https://clinicaltrials.gov/study/NCT07991490"
+  },
+  {
     "nct_id": "NCT06591429",
     "title": "Smoldering Inflammation in MS",
     "status": "ACTIVE_NOT_RECRUITING",
@@ -61,6 +98,23 @@
     ],
     "summary": "The proposed study is a single-center, phase II, randomized, double-blind, parallel-group, active-placebo-controlled trial of intravenous low-dose ketamine in patients with MS fatigue.",
     "url": "https://clinicaltrials.gov/study/NCT05378100"
+  },
+  {
+    "nct_id": "NCT07299019",
+    "title": "A Study of Orelabrutinib in Patients With Secondary Progressive Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-03-23",
+    "last_update": "2026-12-11",
+    "interventions": [
+      "Orelabrutinib",
+      "Placebo"
+    ],
+    "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with non-active Secondary Progress MS. Patients will be treated for approximately 24 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 990 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
+    "url": "https://clinicaltrials.gov/study/NCT07299019"
   },
   {
     "nct_id": "NCT00001975",
@@ -198,6 +252,18 @@
     "url": "https://clinicaltrials.gov/study/NCT03740295"
   },
   {
+    "nct_id": "NCT00001248",
+    "title": "Magnetic Resonance Imaging (MRI) to Evaluate Activity of Multiple Sclerosis (MS)",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "1992-07-23",
+    "last_update": "2026-12-10",
+    "interventions": [],
+    "summary": "Studies performed under 89-N-0045 are designed to examine the natural history of multiple sclerosis (MS) using MRI and immunological measures. In addition to studying the natural history of untreated patients, the natural history of patients receiving approved disease-modifying therapies of MS will be examined. In both cohorts of patients levels of disease activity on MRI will be compared with immunological characteristics in order to help identify disease mechanism. Patients with either definite MS (based either on clinical or combined clinical and MRI criteria) or with an initial presentation of neurological dysfunction consistent with MS will be studied longitudinally by MRI. Disease activity on MRI will be assessed using several MRI measures of disease activity including the number of contrast enhancing lesions, the overall burden of disease, brain atrophy and measures to assess axonal damage. Patients will be assessed clinically and correlations between immunological and genetic factors and disease activity as seen clinically or by MRI will be studied.\n\nA second cohort of patients starting the use of approved therapy will also be examined. Patients referred to NIH prior to beginning approved therapy will be assessed with a series of three monthly MRIs to determine the level of pretreatment disease activity. After beginning approved therapy under the direction of their private physician, patients will be followed similarly to the natural history cohort. Immunological and genetic findings will be accessed before and during therapy in order to help establish the mechanisms of action of the therapies and to identify mechanisms accounting for either a response or lack of response to therapy. Part of the collected samples willl be cryopreserved to provide respository for further studies focusing on detection of biomarkers indicative of disease state, disease stage or repsonse to therapies.\n\nAdditionally, a cohort of normal volunteers will be studied. The studies in the normal volunteers will be used to establish the most appropriate imaging sequences for studying normal white matter in MS patients using magnetization transfer (MT) imaging sequences for studying normal white matter in MS patients using magnetization transfer (MT) imaging and to provide normative immunological measures.\n\n...",
+    "url": "https://clinicaltrials.gov/study/NCT00001248"
+  },
+  {
     "nct_id": "NCT07370935",
     "title": "Core Endurance, Balance, and Walking in Multiple Sclerosis",
     "status": "COMPLETED",
@@ -325,6 +391,22 @@
     ],
     "summary": "The ability to walk is a primary goal of older adults both with and without neurologic disorders. Natural aging can hinder walking independence through slower speeds and increased falls risks. Deficits in walking ability are often accelerated and amplified in individuals with neurologic conditions such as stroke. A primary contributor to walking impairment is a reduction in ankle push-off forces, arising from muscle weakness, tendon stiffness, and reduced neural drive, that contribute to forward propulsion. To address reduced ankle push off, ankle exoskeletons (EXOs) offer the ability to provide forces in parallel with ankle muscle-tendon units and can enhance push off during walking. Deficits in push off are crucial for accelerating and maintaining walking speed, whereas deficits in foot clearance can lead to trips, increasing the risk of falls. Along with assisting calf muscles, ankle EXOs can also supplement muscles responsible for dorsiflexion and thus prevent foot-drop and reduce the overall risk of a trip.\n\nWhile the literature on ankle EXOs continues to grow, the vast majority of studies investigate straight-line, level ground walking either overground or on treadmills. These laboratory environments are necessary to evaluate device efficacy, and elucidate biomechanical mechanisms, yet this 'mode' of walking is only one of many tasks necessary to ambulate in the real world. For independent mobility in ecologically valid environments, people must be able to ascend and descend stairs and ramps, perform wide and tight turns, start and stop, sit-to-stand and stand-to-sit, etc. There are several EXO studies investigating stair ascent/descent and sloped walking and some of the other real-world tasks, yet how people utilize ankle assistance during turning remains critically understudied. With the long-term goal of improving mobility in the real-world, the investigators propose to investigate how ankle assistance from an EXO impacts natural walking by incorporating figure-8 turning.",
     "url": "https://clinicaltrials.gov/study/NCT07982507"
+  },
+  {
+    "nct_id": "NCT07982169",
+    "title": "Susceptibility Based MRI Biomarkers for Multiple Sclerosis",
+    "status": "NOT_YET_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2027-01-01",
+    "last_update": "2026-12-09",
+    "interventions": [
+      "MRI Contrast"
+    ],
+    "summary": "Multiple sclerosis (MS) diagnostic delay and incorrect diagnosis are common and can have life-long consequences on health and health-care expenditure. Even when the diagnosis of MS is accurately made, people with MS and their clinicians, have limited tools to accurately predict the evolution of the disease over time. The current study seeks to investigate new magnetic resonance imaging (MRI) tools: the central vein sign (small vein in the center of MS lesions) and the paramagnetic rim (iron in the periphery of MS lesions) to make the diagnosis of MS more accurate and allow better prediction of the MS disease course.",
+    "url": "https://clinicaltrials.gov/study/NCT07982169"
   },
   {
     "nct_id": "NCT07776743",
@@ -1440,23 +1522,6 @@
     ],
     "summary": "The clinical trial is intended to assess for clinical evidence of Clemastine Fumarate as a myelin repair therapy in patients with acute inflammatory injury-causing demyelination as measured by multi-parametric MRI assessments.\n\nNo reparative therapies exist for the treatment of acute demyelinating lesions. Clemastine fumarate was identified along with a series of other antimuscarinic medications as a potential remyelinating agent using the micropillar screen (BIMA) developed at the University of California, San Francisco (UCSF). Following in vivo validation, an FDA IND exemption was granted to investigate clemastine for the treatment of multiple sclerosis in the context of chronic optic neuropathy. That pilot study was recently completed and is the first randomized control trial documenting efficacy for a putative remyelinating agent for the treatment of MS. The preselected primary efficacy endpoint (visual evoked potential) was met and a strong trend to benefit was seen for the principal secondary endpoint assessing function (low contrast visual acuity). That trial number was 13-11577.\n\nThis study seeks to follow up on that study and examine clemastine fumarate's protective and reparative effects in the context of acute demyelinating brain lesions as imaged by multi-parametric MRI assessments. The investigators will be assessing the effects of clemastine fumarate as a remyelinating therapy and assessing its effect on MRI metrics of lesions found in patients with a confirmed diagnosis of acute inflammatory injury-causing demyelination.\n\nIn addition to using conventional multi-parametric MRI assessments, this study will also evaluate a new MRI technique called Ultrashort Echo Time (UTE) MRI to assess the effects of clemastine fumarate as a remyelinating therapy of acute lesions found in patients with a confirmed diagnosis of acute inflammatory injury-causing demyelination and compare it to the other assessments.",
     "url": "https://clinicaltrials.gov/study/NCT06065670"
-  },
-  {
-    "nct_id": "NCT07299019",
-    "title": "A Study of Orelabrutinib in Patients With Secondary Progressive Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-03-23",
-    "last_update": "2026-11-25",
-    "interventions": [
-      "Orelabrutinib",
-      "Placebo"
-    ],
-    "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with non-active Secondary Progress MS. Patients will be treated for approximately 24 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 990 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
-    "url": "https://clinicaltrials.gov/study/NCT07299019"
   },
   {
     "nct_id": "NCT07631923",
@@ -3529,18 +3594,6 @@
     ],
     "summary": "The study aims at identifying the type of B and CD4 T cell subsets with pathogenic properties in the different clinical forms of multiple sclerosis. This research might open new therapeutic approaches for the treatment of multiple sclerosis particularly progressive MS.",
     "url": "https://clinicaltrials.gov/study/NCT04798651"
-  },
-  {
-    "nct_id": "NCT00001248",
-    "title": "Magnetic Resonance Imaging (MRI) to Evaluate Activity of Multiple Sclerosis (MS)",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "1992-07-23",
-    "last_update": "2026-10-26",
-    "interventions": [],
-    "summary": "Studies performed under 89-N-0045 are designed to examine the natural history of multiple sclerosis (MS) using MRI and immunological measures. In addition to studying the natural history of untreated patients, the natural history of patients receiving approved disease-modifying therapies of MS will be examined. In both cohorts of patients levels of disease activity on MRI will be compared with immunological characteristics in order to help identify disease mechanism. Patients with either definite MS (based either on clinical or combined clinical and MRI criteria) or with an initial presentation of neurological dysfunction consistent with MS will be studied longitudinally by MRI. Disease activity on MRI will be assessed using several MRI measures of disease activity including the number of contrast enhancing lesions, the overall burden of disease, brain atrophy and measures to assess axonal damage. Patients will be assessed clinically and correlations between immunological and genetic factors and disease activity as seen clinically or by MRI will be studied.\n\nA second cohort of patients starting the use of approved therapy will also be examined. Patients referred to NIH prior to beginning approved therapy will be assessed with a series of three monthly MRIs to determine the level of pretreatment disease activity. After beginning approved therapy under the direction of their private physician, patients will be followed similarly to the natural history cohort. Immunological and genetic findings will be accessed before and during therapy in order to help establish the mechanisms of action of the therapies and to identify mechanisms accounting for either a response or lack of response to therapy. Part of the collected samples willl be cryopreserved to provide respository for further studies focusing on detection of biomarkers indicative of disease state, disease stage or repsonse to therapies.\n\nAdditionally, a cohort of normal volunteers will be studied. The studies in the normal volunteers will be used to establish the most appropriate imaging sequences for studying normal white matter in MS patients using magnetization transfer (MT) imaging sequences for studying normal white matter in MS patients using magnetization transfer (MT) imaging and to provide normative immunological measures.",
-    "url": "https://clinicaltrials.gov/study/NCT00001248"
   },
   {
     "nct_id": "NCT07891520",
@@ -7962,25 +8015,6 @@
     "interventions": [],
     "summary": "The aim of the study is to understand the impact of COVID-19 on People with Multiple Sclerosis in the United Kingdom.",
     "url": "https://clinicaltrials.gov/study/NCT04354519"
-  },
-  {
-    "nct_id": "NCT06053749",
-    "title": "An Observational Study to Learn About the Interferon-beta Exposure of Pregnant Women During the Second and Third Trimester in Finland and Sweden",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2024-03-20",
-    "last_update": "2026-07-06",
-    "interventions": [
-      "Avonex (IFNβ-1-a, Biogen Netherlands B.V)",
-      "Rebif (IFNβ-1-a, Merck Europe B.V.)",
-      "Extavia (IFNβ-1-b, Novartis Europharm Limited)",
-      "Betaseron (IFN-β-1-b, BAY86-5046, Bayer AG)",
-      "Plegridy (Peg IFNβ-1-a, Biogen Netherlands B.V)",
-      "MS disease modifying drugs (MSDMDs)"
-    ],
-    "summary": "Observational data have suggested no increased risk of adverse pregnancy outcomes associated with exposure to interferon-beta (IFNB) before or during pregnancy. After the emergence of these data, the European Medicines Agency approved a label change for IFNB in September 2019, stating that use of IFNB during pregnancy may be considered, if clinically needed. However, limited data on pregnancies exposed in the 2nd and 3rd trimesters were observed.\n\nINFORM is a secondary use of data drug utilisation study (DUS) to determine late pregnancy exposure (i.e. during the 2nd and 3rd trimester) to IFNB in Finland and Sweden, which will inform whether the number of exposed pregnancies is adequate to conduct a cohort study on adverse pregnancy outcomes, with a focus on late pregnancy exposure.\n\nThe number of pregnancies will be initially reported three years after the revised label implementation (September 2019) and will include data on pregnancies from 1996 in Finland and from 2005 in Sweden up through 31 December 2022. If the number of pregnancies is deemed adequate for conducting the cohort study on adverse pregnancy outcomes, this DUS will be finalised with the drug utilisation data accrued up through 31 December 2022. If the number of pregnancies until 31 December 2022 is deemed inadequate, this study may be continued and the primary and secondary objectives may be examined five years after the revised label implementation, including pregnancies until 31 December 2024.",
-    "url": "https://clinicaltrials.gov/study/NCT06053749"
   },
   {
     "nct_id": "NCT06641271",

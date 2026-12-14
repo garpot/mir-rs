@@ -502,6 +502,21 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43107008/"
   },
   {
+    "pmid": "43181937",
+    "title": "Caregiver mental health in chronic neurological disorders: A comparative study of depression, anxiety, and OCD in Parkinson's and multiple sclerosis caregivers.",
+    "date": "2026 Sep 9",
+    "journal": "BMC psychology",
+    "authors": [
+      "Hojjatipour F",
+      "Soleimani S",
+      "Salari M",
+      "Etemadifar M"
+    ],
+    "abstract": "Caregivers of individuals with chronic neurological disorders like Parkinson's Disease (PD) and Multiple Sclerosis (MS) are at an increased risk for mental health problems. While the burden on these caregivers is recognized, direct comparisons between the two groups are scarce. In this observational cross-sectional study, 240 family caregivers (120 for PD, 120 for MS) were recruited from neurology clinics in Iran. Participants underwent interviews of the Beck Anxiety Inventory (BAI), Hamilton Depression Rating Scale (HDRS), and Obsessive-Compulsive Inventory-Revised (OCI-R). Data on demographics and clinical characteristics were collected. High rates of mental health issues were found in both caregiver groups. MS caregivers showed higher raw prevalence rates (Anxiety: 56%; Depression: 50%; OC symptoms: 32.9%) compared to PD caregivers (Anxiety: 50%; Depression: 36%; OC symptoms: 24.3%). However, after adjusting for confounders, multivariable logistic regression revealed that the type of disease (MS vs. PD) was not an independent predictor of anxiety, depression, or OC symptoms. Caregivers of both PD and MS patients in Iran experience a significant and comparable psychological burden, with rates of depression, anxiety, and clinically significant OC symptoms substantially exceeding population norms. While the type of neurological disorder did not independently predict mental health outcomes in this study, the findings underscore the critical need for healthcare systems to provide routine screening and targeted psychological support for all family caregivers, irrespective of the patient's specific diagnosis. Future research should incorporate disease severity and caregiving intensity to further elucidate these relationships.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181937/"
+  },
+  {
     "pmid": "43104523",
     "title": "Effectiveness of a social cognitive theory-based oral health education programme among people with multiple sclerosis: study protocol for a three-arm randomised controlled trial.",
     "date": "2026 Sep 7",
@@ -895,6 +910,36 @@
     "abstract": "Neurological and psychiatric disorders (NPDs) impose a substantial global burden. Many genetic associations have been reported for a range of NPDs, but the specific genes and proteins underlying susceptibility and their tissue- and cell type-specific manifestations remain poorly understood, hindering the development of targeted therapies. We integrated large-scale genome-wide association study (GWAS) summary statistics for 11 common NPDs with tissue- and cell type-specific multi-omics data from blood and brain using a Bayesian-based multi-omics Mendelian randomisation (MR) framework. We further performed pathway enrichment analyses to delineate functional pathways underlying these candidate signatures and used Connectivity Map (CMap) and ExPheWAS to prioritise therapeutic compounds mapping to NPD‑specific gene-protein signatures while systematically screening for potential off‑target side effects. We identified 26 and 60 significant gene-protein associations (posterior probability ≥ 0.7) across nine NPDs in blood and brain, respectively. Among these, 11 associations were resolved to specific brain-based cell types. Notably, we identified three previously unreported brain-specific gene-protein signatures, which to the best of our knowledge, with no prior evidence from GWAS, gene-based association studies or MR findings for the respective disorders: TRMT61B (associated with major depressive disorder [MDD] and Parkinson's disease [PD] in bulk brain), EEFSEC (associated with schizophrenia [SCZ] in bulk brain and excitatory neurons), and SLC25A24 (associated with SCZ in bulk brain and at single-cell resolution across astrocytes, excitatory neurons, oligodendrocytes and oligodendrocyte progenitor cells). The association with TRMT61B implicates mitoribosome remodelling and mitochondrial translation in susceptibility to MDD and PD, whereas findings for EEFSEC and SLC25A24 suggest roles for serotonergic signalling dysregulation and disrupted mitochondrial homeostasis/calcium-sensitive signalling, respectively, in the pathophysiology of SCZ. We additionally delineated novel cell type-specific signals for established NPD-related signatures, including TRAF3 (associated with Alzheimer's disease and multiple sclerosis in excitatory neurons) and SCFD1 (associated with amyotrophic lateral sclerosis in excitatory and inhibitory neurons). Our analyses also identified bortezomib as a potential candidate for drug re-purposing in SCZ. By resolving gene-protein associations at tissue and cell‑type resolution, our study provides new insights into the biological basis of risk for multiple NPDs. These insights provide a framework for advancing mechanistic understanding and therapeutic development, including opportunities for drug re-purposing for NPDs.",
     "category": "Безопасность лечения",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43114285/"
+  },
+  {
+    "pmid": "43181552",
+    "title": "Compartmentalized cytotoxic CD4(+) T cell responses in anti-Yo paraneoplastic cerebellar degeneration.",
+    "date": "2026 Sep 1",
+    "journal": "Communications medicine",
+    "authors": [
+      "Petitpré C",
+      "Tran A",
+      "Wucher V",
+      "Pinto AL",
+      "Riou C",
+      "Hamimed C",
+      "Marcy G",
+      "Endmayr V",
+      "Wajda P",
+      "Chemin G",
+      "Benaiteau M",
+      "Le Saux O",
+      "Chopin N",
+      "Peter E",
+      "Höftberger R",
+      "Dubois B",
+      "Desestret V",
+      "Honnorat J",
+      "Joubert B"
+    ],
+    "abstract": "Paraneoplastic cerebellar degeneration associated with anti-Yo antibodies (Yo-PCD) is a rare neurological syndrome affecting patients with breast and gynecological cancers. Although T cell-mediated immune responses against Purkinje cell antigens are thought to drive neuronal injury, the cellular mechanisms underlying disease remain poorly understood. We aimed to define the immune landscape associated with this disorder across the blood and central nervous system. We performed single-cell RNA sequencing with paired T-cell receptor sequencing on immune cells isolated from blood and cerebrospinal fluid from six patients with Yo-PCD. Samples from individuals with multiple sclerosis, idiopathic intracranial hypertension and patients with ovarian cancer without neurological disease served as additional controls. Immune cell states, clonal expansion, and compartment-specific transcriptional programs were analyzed. Patients with Yo-PCD exhibit impaired immune tolerance programs in myeloid cells and regulatory T cells, including reduced expression of the transforming growth factor-β pathway. Myeloid cells display distinct compartment-specific activation states, with major histocompatibility complex class I programs in blood and class II in cerebrospinal fluid. Moreover, cytotoxic CD4-positive T cells, are selectively clonally expanded in cerebrospinal fluid, span progressive differentiation states, and share T-cell receptor clonotypes with CD4 T cells, consistent with local functional reprogramming. These findings identify compartmentalized immune responses as a defining feature of Yo-PCD and establish cytotoxic CD4-positive T cells as candidate mediators of disease. This work provides a baseline for developing biomarkers and immune-targeted therapeutic strategies in this devastating neurological disorder.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181552/"
   },
   {
     "pmid": "42953805",
@@ -12566,6 +12611,53 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43180505/"
   },
   {
+    "pmid": "43184022",
+    "title": "Vitreoretinal lymphoma masked by ocrelizumab simulating non-neoplastic autoimmune retinopathy.",
+    "date": "2026 Dec 14",
+    "journal": "Retinal cases & brief reports",
+    "authors": [
+      "Card KR",
+      "Caranfa JT",
+      "Desai SJ"
+    ],
+    "abstract": "To describe a case of a 66-year-old female with vitreoretinal lymphoma (VRL) initially diagnosed as autoimmune retinopathy on concurrent ocrelizumab therapy. Retrospective case report. A 66-year-old White female with a history of multiple sclerosis managed with Ocrelizumab presented with one week of painless vision loss in the right eye (OD). Visual acuity OD was 20/400, down from a baseline of 20/30, and counting fingers left eye, unchanged from baseline. Anterior and posterior examination was unremarkable. Optical coherence tomography showed attenuation/loss of the ellipsoid zone (EZ) and a thickened, granular, hyperreflective retinal pigmented epithelium (RPE). Electroretinogram showed global suppression OD. Infectious and neoplastic workups were negative. Serum immune assay demonstrated strongly positive staining for anti-enolase antibodies, commonly associated with AIR. However, the patient did not respond to systemic corticosteroids. Due to concern that this was an atypical presentation of VRL, intravitreal methotrexate was initiated, resulting in reconstitution of her EZ and RPE with a return of visual acuity to baseline. Several months later, the patient presented with vitritis in her fellow eye. This was biopsy-positive for myd88, confirming the presumed diagnosis of VRL. VRL is commonly associated with CNS lymphoma and typically demonstrates vitreous cell and subretinal lesions, but can present in a variety of ways. AIR is a rare entity characterized by decreased visual acuity in the absence of evident anterior/posterior segment inflammation or retinal lesions. This case demonstrates that understanding the specificity of testing is critical to determine if positive results correlate with clinical findings.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184022/"
+  },
+  {
+    "pmid": "43182723",
+    "title": "Early Retirement in Multiple Sclerosis: An Exploratory Study of Socio-demographic, Clinical and Psychological Determinants.",
+    "date": "2026 Dec 14",
+    "journal": "La Medicina del lavoro",
+    "authors": [
+      "Fiabane E",
+      "Pistarini C",
+      "Pirolli M",
+      "Vassallo C",
+      "Nocentini U",
+      "Manera MR",
+      "Argento O"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a chronic autoimmune disease associated with progressive neurological disability and an increased risk of early retirement from work. Employment loss is a major source of economic and psychosocial burden. Although previous studies have examined predictors of unemployment in MS, less is known about the combined role of clinical, cognitive, psychological, and personality factors, as well as work-related perceptions. This exploratory study aimed to compare socio-demographic, clinical, cognitive, psychological, and personality characteristics between employed and early-retired individuals with MS and to describe work-related perceptions among those currently employed. Seventy-three individuals with MS (mean age 52.41 ± 10.59 years; 68.5% female) were enrolled in a cross-sectional multicenter study. Clinical disability was assessed with the Expanded Disability Status Scale (EDSS), cognitive functioning with the MACFIMS battery, and psychological variables with validated self-report measures (BDI-II, STAI-Y, FSS, MSQOL-54). Personality traits were evaluated with the NEO-FFI. Work-related perceptions were assessed with the WPAI, the Areas of Worklife Scale (AWS), and a job satisfaction measure. Group comparisons were conducted between employed (n = 43) and early-retired (n = 30) participants. Early-retired participants were older, had lower levels of education, had greater disability, and were more likely to present with progressive MS phenotypes than employed participants. They also showed greater cognitive impairment, higher fatigue, and lower physical and mental quality of life. The non-working group showed higher levels of neuroticism. Among employed participants, the perceived impact of MS on work productivity was low to moderate, and overall job satisfaction was relatively high, although some reported workplace adjustments. Employment status in MS reflects a multifactorial interplay of demographic, clinical, cognitive, psychological, and personality-related factors. Targeting modifiable domains such as fatigue, mood, and cognitive functioning, along with promoting workplace accommodations, may support sustained employment and improve quality of life for individuals with MS.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182723/"
+  },
+  {
+    "pmid": "43182040",
+    "title": "The protective role of psychological flexibility in fostering positive psychosocial outcomes in multiple sclerosis: a latent profile analysis.",
+    "date": "2026 Dec 13",
+    "journal": "Psychology, health & medicine",
+    "authors": [
+      "Pakenham KI",
+      "Landi G",
+      "Grandi S",
+      "Tossani E"
+    ],
+    "abstract": "Psychological flexibility (PF) is associated with positive psychosocial outcomes such as resilience and quality of life (QoL) and lower distress in people with chronic illnesses. However, of the few studies that have examined the protective role of PF in people with multiple sclerosis (PwMS), none have investigated patterns of PF engagement using a person- (rather than variable) oriented methodology. Hence, this cross-sectional study used a person-centered approach to identify variations of engagement in PF in PwMS. A total of 56 PwMS recruited from a medication-linked patient-support programme, prior to exposure to a pilot psychological intervention, completed an online survey that assessed the six PF processes, resilience, mental and physical QoL, distress, socio-demographics, and illness-related variables. Fifty-one participants (91.1%) self-reported relapsing-remitting MS, five (8.9%) reported a chronic progressive course, and 40 (71.4%) were classified as having mild disease. Latent profile analyses identified a parsimonious three-profile representation which reflected a gradient of low (",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182040/"
+  },
+  {
     "pmid": "43177889",
     "title": "Susceptibility-based MRI biomarkers in Susac syndrome frequency, morphology, and MS differential diagnosis.",
     "date": "2026 Dec 12",
@@ -13582,6 +13674,167 @@
     "abstract": "Multiple sclerosis (MS) is the most common non-traumatic disabling disease affecting young adults. The underlying causal pathway leading to the development of MS remains opaque, yet complex gene-environment interactions play a role. This is a narrative review on pathology, prodromal signs, clinical presentation and treatment of MS. The epidemiology of MS indicates that genetic propensity, low vitamin D, smoking, solvent exposure, air pollution and childhood obesity are likely to contribute to disease development, although the exact mechanisms remains unknown. Epstein-Barr virus, which causes infectious mononucleosis, is also necessary but not sufficient to develop MS. Recent updates to diagnostic criteria, which do not necessarily require dissemination in time, facilitate an earlier diagnosis of MS, including in the pre-symptomatic phases of the disease. Alongside this, treatments for MS have increased in number and efficacy. This progress has improved our understanding of the phenotypes in relation to both inflammatory disease activity and underlying progression independent of relapses. As a result, we now face a situation where we have the potential to treat pre-symptomatic and smouldering MS and potentially investigate preventive strategies. Although significant progress has been made in understanding and treating MS, the field continues to evolve. The primary objective of current disease-modifying treatment should be no evident inflammatory disease activity and limiting end-organ damage. In parallel, holistic management of MS should include optimising brain, metabolic and social health. Further research should focus on advancing strategies for managing progressive forms of MS and exploring remyelination therapies.",
     "category": "Ремиелинизация и восстановление",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43170479/"
+  },
+  {
+    "pmid": "43184085",
+    "title": "Abstract Supplement: Biomarkers.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Lee H",
+      "Mackenzie IR",
+      "Beg MF",
+      "Popuri K",
+      "Finger E",
+      "Ducharme S",
+      "Tartaglia MC",
+      "Laforce R",
+      "Masellis M",
+      "Hsiung GR"
+    ],
+    "abstract": "While structural MRI-based volumetry is a standard imaging marker for gray matter (GM) atrophy in frontotemporal dementia (FTD), it lacks sensitivity to subtle microstructural alterations. The ratio of T1-weighted to T2-weighted images on MRI (T1w/T2w) has been proposed as a proxy for brain microstructure, possibly reflecting pathological demyelination, inflammation, and iron accumulation. Findings from Alzheimer's disease and multiple sclerosis show a tendency toward increased ratios in subcortical nuclei. Yet, its application in characterizing microstructural changes in FTD remains underexplored. We hypothesized that FTD patients would exhibit altered T1w/T2w in subcortical and cortical GM compared to healthy controls. Participants were recruited through the Canadian Consortium on Neurodegeneration in Aging (CCNA) COMPASS-ND Study. We included 38 FTD (mean age: 67, ∼55% F) and 118 control participants (mean age: 65, ∼60% F). Specific FTD types included behavioral variant FTD (n = 16), Agrammatic Nonfluent Primary Progressive Aphasia (PPA) (n = 10), Semantic PPA (n = 3), Logopenic variant PPA (n = 3), Corticobasal syndrome (CBS) nonfluent PPA (n = 1), Unspecified PPA (n = 1), and Progressive Supranuclear Palsy (PSP) (n = 4). T1w and T2w MRI scans were acquired using 3T scanners according to the COMPASS-ND Protocol. T1w and T2w images were spatially coregistered, followed by intensity standardization. Average T1w/T2w ratios were calculated within GM regions of interest defined by the Harvard-Oxford Atlases. This was a cross-sectional analysis using baseline images. General linear models were used to conduct group comparisons. The models were adjusted for age, sex, symptomatic status, and volumes of GM, white matter (WM), and WM hyperintensities. The T1w/T2w ratio was significantly higher in FTD compared to controls in the following subcortical structures: thalamus, putamen, and pallidum. Group differences in the caudate and hippocampus were nonsignificant. Additionally, T1w/T2w was higher in cortical GM in FTD compared to controls. Microstructural integrity within GM may be altered in FTD compared to controls. In the context of FTD, a feasible explanation is iron accumulation and neuroinflammatory activity, processes that shorten T2 relaxation and elevate the T1w/T2w ratio. Future studies involving in vivo iron imaging (e.g., T2*-weighted MRI or quantitative susceptibility mapping) are warranted to better understand the nature of GM alterations in FTD.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184085/"
+  },
+  {
+    "pmid": "43183933",
+    "title": "Abstract Supplement: Biomarkers.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Srirambhatla R",
+      "Campion JP",
+      "Desmidt T",
+      "Pan Y",
+      "Andreescu C",
+      "Ferreira PCL",
+      "Povala G",
+      "Bellaver B",
+      "Souza JPF",
+      "Leffa DT",
+      "Lussier F",
+      "Medeiros MS",
+      "Felix C",
+      "Ruppert E",
+      "Rohden F",
+      "Hong CH",
+      "Roh HW",
+      "Park B",
+      "Choi JW",
+      "Seo SW",
+      "Choi SH",
+      "Moon SY",
+      "Kim EJ",
+      "Kim BC",
+      "An YS",
+      "Cho YH",
+      "Hong S",
+      "Karikari T",
+      "Pascoal TA",
+      "Son SJ",
+      "Karim H"
+    ],
+    "abstract": "White matter hyperintensities (WMH) are prevalent in both Alzheimer's disease (AD) and vascular dementia (VD), yet conventional volumetric magnetic resonance imaging (MRI) measures fail to capture the distinct underlying microstructural pathology of these conditions. The T1-weighted to T2-weighted (T1w/T2w) ratio is a measure associated with myelin damage as evidenced in multiple sclerosis. We hypothesized that a residualized WMH T1w/T2w ratio-isolating lesion-specific deviations from normal-appearing white matter-would reveal microstructural heterogeneity distinguishing AD from VD and correlate with specific molecular biomarkers of neurodegeneration. We analyzed data from 576 participants in the multi-site BICWALZS cohort, including individuals with Subjective Cognitive Impairment (SCI; n=71), amnestic and non-amnestic mild cognitive impairment (MCI; n=74 and n=196, respectively), AD (n = 125), and VD (n = 88). We calculated a residualized WMH T1w/T2w ratio to quantify microstructural deviation. Linear regression and mediation analyses examined associations between this ratio and clinical diagnosis, age, sex, APOE genotype, amyloid PET, and simoa plasma biomarkers (Aβ42, Aβ40, p-tau217, GFAP, and NfL). Greater age was significantly associated with higher residualized T1w/T2w ratios (B=0.004, p < 0.001), reflecting age-related vascular inflammation. Compared to SCI, both AD (B=0.346, p = 0.02) and VD (B=0.363, p = 0.02) exhibited elevated T1w/T2w ratios. Greater plasma Aβ40 and Aβ42 were significantly associated with higher T1w/T2w ratios (B=0.0005, p = 0.02; B=0.01, p = 0.009, respectively). Mediation analysis suggested plasma Aβ42 partially mediated the relationship between AD diagnosis and T1w/T2w ratio (indirect effect B=0.008, p = 0.068). While AD diagnosis generally drove ratios higher (consistent with inflammation), the associated amyloid burden (lower plasma Aβ42) exerted a suppressive effect on the ratio, consistent with amyloid-driven demyelination. This contrasts with VD, where ratios were consistently elevated, reflecting predominant ischemic-inflammatory injury. The residualized WMH T1w/T2w ratio captures lesion-specific microstructural damage and mechanistically differentiates dementia subtypes. While VD is characterized by elevated ratios indicative of vascular injury, AD presents a heterogeneous profile where amyloid pathology drives ratios downward due to potential damage to myelin, counteracting inflammatory elevations. This widely accessible MRI metric offers a potential non-invasive endophenotype to distinguish vascular and proteinopathic contributions to white matter injury in mixed- dementia.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43183933/"
+  },
+  {
+    "pmid": "43183897",
+    "title": "Abstract Supplement: Biomarkers.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Katonova A",
+      "Veverova K",
+      "Jurasova V",
+      "Vyhnalek M",
+      "Hort J"
+    ],
+    "abstract": "α-Klotho is a longevity-associated protein implicated in neurological disorders, including Alzheimer's disease (AD), multiple sclerosis, and Parkinson's disease. Its role in frontotemporal lobar degeneration (FTLD), however, remains poorly understood. Prior research has shown reduced KLOTHO (KL) gene expression in peripheral mononuclear blood cells of FTLD patients, but no studies have assessed α-Klotho protein levels in biofluids. Moreover, the influence of the KL-VS genotype on α-Klotho levels, established in AD, has not been examined in FTLD. We addressed these gaps by evaluating cerebrospinal fluid (CSF) and serum α-Klotho protein concentrations, their associations with neurodegeneration-related biomarkers, and the influence of the KL-VS genotype on α-Klotho levels in FTLD. We included 241 biomarker-defined individuals from the Czech Brain Aging Study: 51 FTLD, 149 AD, and 41 cognitively unimpaired (CU). All participants underwent clinical and neuropsychological assessments. KL-VS genotype was available in a subset of participants. We measured soluble α-Klotho concentrations in CSF and serum using a commercial ELISA kit. We used ANCOVA for group differences, t-tests for genotype effects, and Spearman correlations for biomarker associations. CSF and serum α-Klotho concentrations did not differ significantly across FTLD, AD, and CU after adjusting for age and sex (p = .673 and p = .367, respectively). FTLD showed no KL-VS heterozygosity-related increase in CSF α-Klotho (p = .767), unlike AD, where KL-VS heterozygosity was associated with higher CSF α-Klotho levels (p < .001). CSF α-Klotho declined with age (r = -0.34, p = .02), while serum α-Klotho showed no age association in FTLD (r = -0.13, p = .37). Higher CSF α-Klotho was associated with lower serum GFAP (r = -0.37, p = .03). Other associations between CSF α-Klotho and neurodegenerative biomarkers in FTLD, including neurofilament light chain and neurogranin, were small and inconsistent. We characterized α-Klotho protein levels in FTLD. Although α-Klotho levels did not differ across diagnostic groups, the absence of a KL-VS heterozygosity-related increase of α-Klotho in CSF distinguishes FTLD from AD and suggests its disease-specific regulation. The association between higher α-Klotho and lower GFAP suggests a potential role of α-Klotho in modulating astrogliosis and inflammation in FTLD.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43183897/"
+  },
+  {
+    "pmid": "43183850",
+    "title": "Abstract Supplement: Biomarkers.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "McKechnie C",
+      "Scalfari A",
+      "Whittington A",
+      "van den Berg F"
+    ],
+    "abstract": "Progressive multiple sclerosis (proMS) is characterised by widespread grey matter neurodegeneration in its progressive phase (Möck et al., 2021). Aspects of this chronic neuropathology appear similar to AD and other neurodegenerative diseases. Synaptic loss is a central feature of neurodegenerative disease and correlates closely with cognitive impairment in Alzheimer's disease (AD) (Terry et al., 1991, Mecca et al., 2020). We have previously shown that PET imaging of the pre-synaptic terminal marker SV2A with [11C]UCB-J demonstrates widespread reduction in AD (Finnema et al., 2016). Here we have evaluated whether PET with [ Sixteen people with proMS (mean age 54 +/- 8 years; 6 female) underwent 60 minute dynamic [11C]UCB-J PET/MRI with arterial input; 13 contributed complete longitudinal datasets at a mean follow up of ∼16 months. 14 healthy volunteers were recruited. Synaptic density was estimated using VT derived from a one tissue compartment model and DVR-1 using centrum semiovale as a pseudo reference. Analyses were restricted to grey matter. Cross sectional comparisons versus healthy volunteers used t-tests with Benjamini-Hochberg FDR correction. Exploratory associations used Kendall's tau for EDSS and Pearson's r for MSFC. ProMS participants showed lower SV2A binding across grey-matter regions, with the largest effects observed in deep grey matter; mean thalamic VT was ∼17% lower in proMS than controls (Hedges g ∼-1.1), although no ROI survived FDR correction. Longitudinally, whole brain grey matter DVR-1 declined ∼3% over follow up. These analyses were underpowered. Exploratory analyses suggested associations between lower SV2A binding and greater disability (EDSS Kendall's tau ∼-0.30) and poorer function (MSFC Pearson's r ∼0.45.) CONCLUSION: In vivo [11C]UCB-J SV2A PET is feasible in proMS and supports post mortem pathology showing neurodegenerative synaptic loss in MS (Möck et al., 2021; Cifelli et al., 2002; Luoma et al., 2025). Our results suggest sensitivity to changes over time. Refinements of methodology will be needed to assess total synaptic loss accounting for volume and density changes. Further work is needed to determine whether measures reflect total synaptic density changes or only a proportion (Wong et al., 2025).",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43183850/"
+  },
+  {
+    "pmid": "43183566",
+    "title": "Abstract Supplement: Biomarkers.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Minczakiewicz D",
+      "Dauwe M",
+      "de Geyter K",
+      "der Cruyssen NV",
+      "Jagiello P",
+      "Theuns J",
+      "Bastard NL",
+      "Vandijck M",
+      "Mersch G",
+      "Vandenbroucke I"
+    ],
+    "abstract": "Neurofilament light chain (NfL) is a neuron-specific intermediate filament protein released into the extracellular space following axonal degradation. Its concentration in body fluids reflects neuroaxonal damage, regardless of the underlying cause. Elevated NfL levels are associated with a wide range of neurological conditions, including multiple sclerosis, amyotrophic lateral sclerosis, frontotemporal dementia, and Alzheimer's disease, as well as acute events such as traumatic brain injury. Consequently, NfL is a promising biomarker to evaluate disease activity, progression, prognosis, and therapy monitoring. Its detectability in both cerebrospinal fluid (CSF) and blood supports its potential for routine clinical application. In this study, we report the analytical verification of the Lumipulse® G NfL Blood assay performed as part of the CE-IVDR regulatory submission. Analytical parameters included, amongst others, analytical sensitivity, precision, matrix comparison (K2-EDTA plasma versus serum), proportional linearity, and a method comparison involving two commercially available RUO assays. The assay demonstrated a limit of quantification (LoQ) of 0.96 pg/mL and a total within-laboratory imprecision of ≤6.4% CV. Matrix comparison showed excellent agreement between plasma and serum (slope 1.01; r = 0.996). Proportional linearity exhibited a maximum deviation of 9.8% across a range from 0.89 to 2909.02 pg/mL. A method comparison with commercially available kits confirmed strong correlations, supporting the reliability of the Lumipulse G NfL Blood assay. The Lumipulse G NfL Blood assay offers high sensitivity, low variability, and consistent performance compared to existing RUO methods. These findings support its suitability for measuring NfL in blood and provide a foundation for further clinical validation across diverse neurological conditions. At the time of abstract submission, the Lumipulse G NfL Blood assay was under review for CE-IVDR certification.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43183566/"
+  },
+  {
+    "pmid": "43183500",
+    "title": "Abstract Supplement: Biomarkers.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Rousset R",
+      "Honey M",
+      "den Braber A",
+      "Vijverberg J",
+      "Holstege H",
+      "Lorenz L",
+      "Wessels M",
+      "Killestein J",
+      "Huisman M",
+      "Kok A",
+      "Beekman M",
+      "Slagboom E",
+      "Ligthart L",
+      "de Geus E",
+      "Verberk I",
+      "Vermunt L",
+      "Teunissen C"
+    ],
+    "abstract": "Plasma neurofilament light (NfL) and glial fibrillary acidic protein (GFAP) have utility for the diagnosis and prognosis of many neurological disorders. In addition, NfL and GFAP plasma concentrations are known to be influenced by non-neurological factors, including age, sex, body mass index (BMI), and kidney function. We aimed to develop reference intervals for NfL and GFAP, accounting for common physiological modifiers of these biomarkers. We included 7958 cognitively normal participants from multiple Dutch cohorts spanning age 30 to 90 (Table 1). Generalized additive models for location, scale, and shape (gamlss) were fit to model NfL and GFAP concentrations over age. Additional gamlss were fit with sex, BMI, or kidney function (assessed by estimated Glomerular Filtration Rate (eGFR)) and compared using likelihood ratio tests to assess the association of these factors with NfL and GFAP concentrations. Participants with subjective cognitive decline (n = 104) or mild cognitive impairment (n = 243) due to Alzheimer's disease (AD), AD-dementia (n = 569), frontotemporal dementia (FTD, n=179), dementia with Lewy bodies (n = 147), vascular dementia (VaD, n=60), or multiple sclerosis (n = 82) were included as comparison to the normal reference intervals. In the reference population, NfL and GFAP concentrations increased with age, lower BMI and worse kidney function. Median concentrations were 6.58 pg/mL (NfL) and 23.4 pg/mL (GFAP) higher in participants with moderate compared to no kidney damage. Median concentrations were 1.72 pg/mL (NfL) and 12.6 pg/mL (GFAP) lower in participants with obesity compared to participants of normal weight. Additionally, median GFAP concentrations were on average 6.17 pg/mL higher in females (Figure 1). NfL concentrations were most elevated in FTD (92.2% above median) and VaD (91.7% above median). GFAP concentrations were most elevated in AD-dementia (82.7% above median). A user-friendly interface (NfL and GFAP interface for physicians) was developed to visualise the reference intervals in the context of an individual's profile (Figure 2). The established reference intervals can be used to identify normal or abnormal biomarker concentrations for a cognitively normal individual in the context of their individual profile. This will aid the use of plasma NfL and GFAP in clinical routine for neurological diseases.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43183500/"
+  },
+  {
+    "pmid": "43183396",
+    "title": "Abstract Supplement: Biomarkers.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Robbins J",
+      "Pyke W",
+      "Barrett E",
+      "Liljeroth M",
+      "Dobrazanski J",
+      "Shergill S",
+      "Rodda J"
+    ],
+    "abstract": "Structural neuroimaging is a cornerstone of dementia assessment, yet timely access remains a major global challenge, often constrained by hospital-based pathways and long waiting times. Ultra-low-field (ULF) MRI is an emerging imaging technology that combines low magnetic field strength with advanced image reconstruction and processing methods to generate clinically interpretable brain images. ULF-MRI scanners are small, portable, less enclosed, operate from a standard power socket, and do not require specialist cooling or shielding systems. These features create new opportunities to deploy neuroimaging in more accessible settings. We present findings from a scoping review synthesising current evidence on the use of ULF-MRI in contexts relevant to dementia assessment. The review followed the PRISMA Extension for Scoping Reviews (PRISMA-ScR) and was registered on the Open Science Framework. Five electronic databases were searched using predefined terms relating to ULF-MRI. Eligible studies focused on non-acute adult neuroimaging and included comparisons between ULF-MRI and high-field MRI. Studies addressing acute presentations, including traumatic brain injury or cerebrovascular events, were excluded. Study characteristics and outcomes were extracted using a standardised framework. Study selection and data extraction were undertaken independently by two reviewers. 2,015 unduplicated records were identified, from which 24 full-text articles were retrieved and 14 studies met inclusion criteria. Included studies involved healthy participants and individuals with neurological conditions, including Alzheimer's disease, multiple sclerosis, and epilepsy. All studies used the Hyperfine Swoop 0.064T scanner and examined brain morphometry and/or white matter hyperintensities. Two studies relied exclusively on visual assessment, while the remainder used quantitative approaches, most commonly super-resolution reconstruction followed by automated tissue segmentation. Quantitative analyses demonstrated strong correlations between ultra-low-field MRI and conventional MRI for both global and regional brain volume measures, including white matter metrics, although performance varied by brain region and analysis pipeline. Evidence from this review suggests that ultra-low-field MRI can support both expert visual assessment and quantitative measurement of structural brain changes relevant to dementia, including global and regional brain volume and white matter pathology. ULF-MRI shows promise as an accessible neuroimaging approach with potential to reduce diagnostic delays and inequalities in dementia assessment pathways.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43183396/"
   },
   {
     "pmid": "42983836",
@@ -16634,5 +16887,17 @@
     "abstract": "Nanotechnology-based approaches using quantum dots (QDs) are attracting growing attention for neurodegenerative diseases. These include carbon- and graphene-based nanostructures, ZnO QDs, and emerging black phosphorus nanomaterials, all of which serve as multifunctional theranostic platforms. QDs possess unique properties derived from their crystalline inorganic lattice structures, strong ionic/covalent bonding, optical features, and tunable surfaces. These attributes enhance their applicability in drug delivery, molecular imaging, and biosensors. Furthermore, the ability of QDs to cross the blood-brain barrier (BBB) via receptor-mediated, adsorptive, or carrier-assisted pathways has driven the development of advanced surface functionalization strategies to improve targeting specificity and biocompatibility. This review focuses on the application of targeted QDs in major neurodegenerative disorders, including Alzheimer's disease (AD), Parkinson's disease (PD), and multiple sclerosis (MS), highlighting recent preclinical advances, diagnostic and therapeutic mechanisms, and BBB transport strategies. Despite these advances, challenges such as long-term toxicity, biological stability, regulatory approval, and scalable synthesis must be addressed to realize the clinical potential of QD-based nanomedicine in neuroscience fully.",
     "category": "Безопасность лечения",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43178709/"
+  },
+  {
+    "pmid": "43182320",
+    "title": "Evaluation of Pharmacological Therapy in Completed Phase IV Multiple Sclerosis Trials: Insights into Women's Health from ClinicalTrials.gov.",
+    "date": "2026",
+    "journal": "International journal of women's health",
+    "authors": [
+      "Alqurashi RS"
+    ],
+    "abstract": "Multiple sclerosis (MS) disproportionately affects women during their reproductive years, yet the frequency of reproductive-health questions in completed Phase IV MS trials is unclear. To describe completed Phase IV MS trials and quantify female enrollment, women-only eligibility, registered reproductive content, and explicitly registered sex-stratified efficacy or safety analyses. We conducted a cross-sectional analysis of ClinicalTrials.gov records retrieved by an MS condition search on 4 July 2026. Completed interventional Phase IV studies were screened. Characteristics and outcomes were assessed from exported registry fields. A sensitivity analysis excluded six records with nonexclusive MS populations. Female enrollment was extracted from posted baseline results. Of 143 retrieved records, four were not MS-related, leaving 139 trials; 121 (87%) involved therapeutic drugs or biological agents. Interferon beta was the most frequent class (n = 27). Median enrollment was 82 (range 3-6998); 88 (63%) had an industry-classified lead sponsor and 79 (57%) had posted results. Three trials (2.2%) restricted eligibility to women. In 76 mixed-sex trials with posted results, women comprised 70.3% of 22,381 participants (median per trial 70.2%). Four (2.9%) contained reproductive content: three directly addressed reproductive questions and one mentioned pregnancy as a safety event. No sex-stratified efficacy or safety analysis was explicitly described in the registry fields reviewed. Excluding six trials with nonexclusive MS populations did not change the main findings. In this registry-defined Phase IV MS cohort, few trials explicitly addressed reproductive questions, and no sex-stratified efficacy or safety analysis was identified in the fields examined. Women were well represented where enrollment was reported; the gap lies in the questions asked. The wider postmarketing evidence base was not assessed. Dedicated reproductive-health research, sex-disaggregated reporting, and complete results posting could strengthen the evidence available to inform MS care.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182320/"
   }
 ]
