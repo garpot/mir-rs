@@ -281,6 +281,28 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43153587/"
   },
   {
+    "pmid": "43191921",
+    "title": "Presymptomatic cDC1 Transcriptional Downregulation and Proinflammatory Serum Activation in Radiologically Isolated Syndrome.",
+    "date": "2027 Jan",
+    "journal": "Neurology(R) neuroimmunology & neuroinflammation",
+    "authors": [
+      "Keller CW",
+      "Fissolo N",
+      "Triviño JC",
+      "Álvarez-Bravo G",
+      "Villar LM",
+      "Bittner S",
+      "Martinez-Rodriguez JE",
+      "Wiendl H",
+      "Montalban X",
+      "Lünemann JD",
+      "Comabella M"
+    ],
+    "abstract": "Radiologically isolated syndrome (RIS) represents the earliest detectable stage of multiple sclerosis (MS) pathology, yet the peripheral immune mechanisms that determine the development of clinical symptoms remain poorly understood. To generate a multilayer peripheral immune profile of patients with RIS at the time of diagnosis-integrating peripheral blood mononuclear cell (PBMC) transcriptomics, serum proteomics, and circulating dendritic cell immunophenotyping-and to identify molecular signatures associated with subsequent risk of developing MS symptoms. Nineteen patients with RIS were stratified by clinical outcome during follow-up (development of MS symptoms: n = 9; no development of MS symptoms: n = 10). PBMC RNA sequencing with pathway enrichment analysis, targeted real-time PCR validation of 10 candidate genes, Olink Target 48 Cytokine serum profiling (n = 20), and multiparameter flow cytometric immunophenotyping of circulating BDCA-3 Pathway enrichment analysis identified \"chemokine receptors bind chemokines\" as the most differentially enriched pathway ( Patients with RIS who subsequently develop MS symptoms show peripheral immune alterations at the time of diagnosis, characterized by transcriptional downregulation of cDC1-associated genes and a trend toward a broader proinflammatory serum cytokine profile, identifying the presymptomatic phase of MS as a candidate window for immune-based risk stratification warranting validation in independent cohorts.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191921/"
+  },
+  {
     "pmid": "43014980",
     "title": "Central Nervous System Inflammatory and Infectious Disease.",
     "date": "2027 Feb",
@@ -450,6 +472,24 @@
     "abstract": "Human T-cell leukaemia virus type 1 (HTLV-1) causes HAM/TSP, a chronic neuroinflammatory disease. The viral genes, HTLV-1 Teriflunomide had no significant effect on HTLV-1 Teriflunomide did not significantly alter HTLV-1 genes expression or PVL. These findings suggest that its therapeutic effects may be primarily mediated by modulation of lymphocyte proliferation rather than by direct effects on viral transcription. Future studies should evaluate combination strategies targeting both host cell dynamics and HTLV-1 gene expression.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43169262/"
+  },
+  {
+    "pmid": "43190501",
+    "title": "Single-Cell Transcriptomics Analyses Revealed Specialized Microglial Populations With Oligodendrocyte-Like Signatures.",
+    "date": "2027 Feb",
+    "journal": "Glia",
+    "authors": [
+      "Luo Y",
+      "Huang X",
+      "Nie Y",
+      "Wang H",
+      "Sun Z",
+      "Yang J",
+      "He Y"
+    ],
+    "abstract": "Microglial heterogeneity is a fundamental feature of brain homeostasis and pathology. Traditional immune-lineage boundaries and standard bioinformatics pipelines may classify microglial cells co-expressing cross-lineage markers as technical doublets or phagocytosis-related events, potentially obscuring biologically relevant cross-lineage transcriptional states. To expand the current landscape of microglial heterogeneity, we present transcriptomic, spatial, and morphological evidence for a specialized oligodendrocyte-like microglial subset termed dual-phenotypic microglia (DPM). DPMs comprise two transcriptionally distinct subpopulations: myelin-associated DPM (mDPM) and neuron-associated DPM (nDPM). Spatial and 3D morphological reconstructions reveal that mDPMs are sparsely distributed across the brain with a hyper-ramified architecture. Transcriptomic and regulon analyses identified distinct molecular programs associated with the two subpopulations, including Sox10-associated regulatory activity in mDPM and Glis2-associated regulatory activity in nDPM, together with gene programs related to myelin-associated processes and synaptic processes, respectively. RNA splicing-status analysis further detected unspliced St18 RNA and multiple myelin-associated genes, supporting active transcription of this mDPM-enriched gene rather than exclusively reflecting the acquisition of mature exogenous RNA. Furthermore, computational mapping to public human datasets suggested altered representation of DPM-like transcriptional states in Alzheimer's disease and multiple sclerosis, while the nDPM molecular signature showed overlap with genes associated with major depressive disorder and schizophrenia. Together, these findings characterize DPM as microglial populations with distinct cross-lineage transcriptional, spatial, and morphological features and provide a framework for investigating their potential biological and disease relevance.",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190501/"
   },
   {
     "pmid": "42965793",
@@ -4041,6 +4081,21 @@
     "abstract": "Bilateral internuclear ophthalmoplegia (INO) is rare, with vascular disease and multiple sclerosis being the most common causes. We report an unusual case of isolated bilateral INO following minor brain injury. A 61-year-old Asian woman developed binocular diplopia after a minor motorbike accident. Neurological examination revealed bilateral INO with impaired adduction in both eyes and abducting nystagmus in the contralateral eye. Initial brain computed tomography was unremarkable, but brain magnetic resonance imaging (MRI) 2 days later revealed a subtle paramedian pontomesencephalic hyperintensity on T2-weighted imaging, which became more pronounced with contrast enhancement, suggesting the axonal injury secondary to trauma. Minor head trauma can cause bilateral INO due to subtle brainstem injury, even without other deficits. Shear forces may lead to vascular and axonal damage in the medial longitudinal fasciculus. MRI with contrast is essential for detection. Although rare, isolated bilateral INO should be considered posthead trauma.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42954442/"
+  },
+  {
+    "pmid": "43191309",
+    "title": "Severe exacerbation of orbitopathy after total thyroidectomy in alemtuzumab-induced Graves' disease.",
+    "date": "2026 Oct 1",
+    "journal": "Endocrinology, diabetes & metabolism case reports",
+    "authors": [
+      "Monsanto A",
+      "Lavrador M",
+      "Ventura M",
+      "Gomes L"
+    ],
+    "abstract": "Alemtuzumab is an effective treatment for relapsing-remitting multiple sclerosis (RRMS) but frequently causes secondary autoimmune thyroid disease. Graves' orbitopathy (GO) associated with alemtuzumab-induced Graves' disease (GD-ALZ) is uncommon and may be aggressive. We report a 41-year-old woman with RRMS who developed GD in May 2022, approximately 50 months after her first alemtuzumab cycle and 2 months after her third. Hyperthyroidism remained difficult to control despite prolonged high-dose thiamazole, with marked biochemical fluctuations and persistently high thyrotropin receptor antibody (TRAb) concentrations. Ocular symptoms appeared approximately 16 months after GD onset and progressed to moderate-to-severe GO. Because of difficult hyperthyroidism control and the need to avoid radioactive iodine in established moderate-to-severe GO, total thyroidectomy was performed on 14 October 2024, while she was euthyroid. Shortly after surgery, an RRMS flare required high-dose glucocorticoids, followed by rapid GO reactivation (CAS 4) with worsening diplopia, pain, ophthalmoparesis, and extraocular muscle enlargement. Intravenous glucocorticoids produced only partial improvement, and tocilizumab was subsequently used for refractory GO. At July 2026 endocrinology follow-up, exophthalmos and pretibial myxoedema had improved; she reported no significant ocular pain or diplopia, and TRAb had fallen to 5.5 U/L. This case shows that thyroidectomy may not prevent GO reactivation in GD-ALZ and that postoperative worsening may reflect interacting immune and treatment-related factors rather than surgery alone.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191309/"
   },
   {
     "pmid": "42922892",
@@ -10661,6 +10716,27 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43163862/"
   },
   {
+    "pmid": "43190179",
+    "title": "Comorbidity and Health Status in People With Multiple Sclerosis.",
+    "date": "2026 Nov",
+    "journal": "International journal of MS care",
+    "authors": [
+      "Adnan R",
+      "Richter C",
+      "Samadzadeh S",
+      "Möller S",
+      "Busk H",
+      "Frølich A",
+      "Weinshenker BG",
+      "Skou S",
+      "Dalgas U",
+      "Asgari N"
+    ],
+    "abstract": "Comorbidities are common among people with multiple sclerosis (MS) and may influence disability burden. We explored the association of comorbidities and health status in people with MS. In a cross-sectional study, all eligible people with MS were assessed according to a standardized algorithm: clinical examination, assessment of comorbidities, determination of walking capacity via the 6-Minute Walk Test (6MWT), evaluation of cardiorespiratory fitness via the Ekblom-Bak test estimating maximal oxygen uptake (VO Of 73 people with MS, 45 (62%) had at least 1 comorbidity and 33 (45%) had multiple comorbidities. Cardiovascular disorders and related risk factors were the most common comorbidities, present in 36 (49%). People with MS with a single or multiple comorbidities had higher mean Expanded Disability Status Scale (EDSS) scores ([mean ± SD] 3.1 ± 1.4 and 4.6 ± 1.7) when compared with those without a comorbidity (2.5 ± 1.4; Approximately half of 73 people with MS in a hospital-based specialty clinic had multiple comorbidities associated with lower levels of functional capacity, disability, and impaired sleep quality and overall health status.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190179/"
+  },
+  {
     "pmid": "42953809",
     "title": "The Emerging Role of Optogenetics in Multiple Sclerosis Research.",
     "date": "2026 May",
@@ -11335,6 +11411,21 @@
     "abstract": "The effects of integrated psychosocial and physical interventions have not been investigated in people with multiple sclerosis (PwMS) with moderate-to-severe disability. This study describes the co-design and pilot testing of e-ESPRIMO, an online adaptation of the original biopsychosocial ESPRIMO programme (Explore, Support, and Promote Resilience In young adults with Multiple sclerOsis) tailored to the needs of PwMS with moderate-to-severe disability. A pilot mixed-methods study was conducted in two phases. First, the intervention was co-designed involving PwMS, healthcare professionals, and e-Health experts using surveys and focus groups. Second, e-ESPRIMO was piloted in PwMS with moderate-to-severe disability. e-ESPRIMO consisted of an 8-week synchronous online group-based programme integrating adapted physical activity and psychosocial sessions. Thirty participants were enrolled, 22 completed e-ESPRIMO, and 18 completed pre- and post-intervention assessments. Co-design findings highlighted psychological wellbeing, safe and personalized physical activity, and social connectedness as key priorities, with accessibility emerging as a cross-cutting need. e-ESPRIMO had high ratings for usefulness, feasibility, and technological usability. Significant improvements were observed in perceived overall health (p = .001) and the Goal Setting dimension of self-efficacy (p = .028). Although no improvement in motor outcomes emerged, no significant deterioration in motor outcomes was observed. Qualitative findings highlighted the value of peer support, shared experiences, personal growth, and integrated mind-body strategies. e-ESPRIMO appears to be a feasible and acceptable integrated e-Health intervention and showed promising preliminary effects on perceived health and self-efficacy. Larger controlled studies are needed to confirm these preliminary findings and further investigate the mechanisms underlying intervention-related change.",
     "category": "Симптомы и прогрессирование",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43179875/"
+  },
+  {
+    "pmid": "43186580",
+    "title": "Smart socks for plantar pressure and related biomechanical and physiological monitoring in podiatry: a systematic review.",
+    "date": "2026 Dec 9",
+    "journal": "Clinical biomechanics (Bristol, Avon)",
+    "authors": [
+      "Cantarero-Lerate Y",
+      "Regife-Fernández L",
+      "Castro-Méndez A",
+      "Córdoba-Fernández A"
+    ],
+    "abstract": "Smart socks are textile-based wearable devices that integrate pressure, temperature and motion sensors into the fabric, designed to allow continuous monitoring of plantar biomechanics during gait. This review analyzed the evidence on their measurement performance, validity and applicability for monitoring biomechanical and physiological parameters, compared with traditional plantar pressure assessment methods. PubMed, Scopus, CINAHL and Web of Science were searched for articles published between 2016 and 2026. Systematic reviews and diagnostic test accuracy, analytical cross-sectional, case-control, case series and quasi-experimental studies were included. Methodological quality was assessed with Joanna Briggs Institute tools and the level of evidence with the 2009 Oxford Centre for Evidence-Based Medicine classification. Thirty-four records were included: 30 primary studies (2178 participants) and four systematic reviews. Pressure-sensing socks appeared to reproduce temporal patterns of force platforms and in-shoe insoles, but showed limited absolute spatial accuracy (center-of-pressure errors up to 34 mm; 16% of recordings with Lin's concordance correlation coefficient ≥ 0.90). Temperature-sensing socks detected inter-foot differences before ulceration, with high adherence, and inertial-pressure socks discriminated disability levels in multiple sclerosis. Most studies were small and observational (26 at level 4); five had moderate risk of bias. Smart socks show potential for gait, functional and diabetic foot monitoring, but demonstrated accuracy and clinical effectiveness remain limited by small, heterogeneous studies concentrated in few device families, scarce reliability data and no longitudinal or free-living validation of pressure outputs. They should complement, not replace, conventional plantar pressure assessment.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186580/"
   },
   {
     "pmid": "42987244",
@@ -12611,6 +12702,78 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43180505/"
   },
   {
+    "pmid": "43190927",
+    "title": "Short-Interval Transition from Natalizumab to Cladribine in Relapsing-Remitting Multiple Sclerosis: A Real-World Single-Center Cohort Study.",
+    "date": "2026 Dec 15",
+    "journal": "Neurology and therapy",
+    "authors": [
+      "Dionisi C",
+      "Nicoletti CG",
+      "Bartolomeo S",
+      "Mataluni G",
+      "Napoli F",
+      "Centonze D",
+      "Landi D",
+      "Marfia GA"
+    ],
+    "abstract": "Natalizumab discontinuation carries a high risk of disease reactivation. Although anti-CD20 therapies have the strongest evidence as exit strategies, alternative sequencing options are needed for selected patients. We assessed the effectiveness and safety of a short-interval transition to cladribine in patients with relapsing-remitting multiple sclerosis. We retrospectively included patients switching from natalizumab to cladribine after a ≤ 40-day washout. The primary outcome was clinical relapse within 6 months after natalizumab discontinuation. Secondary outcomes included magnetic resonance imaging (MRI) activity, longer-term relapses, disability, and safety. Twenty-three patients, clinically and radiologically stable in the preceding year, were included. Median natalizumab exposure was 5.1 years [interquartile range (IQR) 3.6-8.4], washout 28.0 days (IQR 25.5-32.0), and follow-up 36.9 months (IQR 22.6-47.7). No early relapses occurred [0/23, 0.0%; 95% confidence interval (CI) 0.0-14.8%]. At first post-switch MRI, 4/21 patients (19.0%) showed activity, predominantly isolated asymptomatic T2 lesions. During follow-up, four patients relapsed, two developed confirmed disability worsening, and four improved. No grade 4 lymphopenia, progressive multifocal leukoencephalopathy, malignancy, or infection requiring hospitalization occurred. In patients with stable disease on natalizumab, a short-interval transition to cladribine was associated with no clinical relapses within 6 months and limited, predominantly subclinical MRI activity. These findings support cladribine as a potential exit strategy for selected patients in whom prolonged B cell depletion is not considered appropriate.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190927/"
+  },
+  {
+    "pmid": "43190770",
+    "title": "Choroid plexus pathology in early and advanced multiple sclerosis: a combined in vivo MRI and post-mortem study.",
+    "date": "2026 Dec 15",
+    "journal": "Journal of neurology",
+    "authors": [
+      "Vercellino M",
+      "Marasciulo S",
+      "Rolando A",
+      "Bosa C",
+      "Gallina V",
+      "Vassallo LM",
+      "Gnecco A",
+      "Morana G",
+      "Calvo A",
+      "Cavalla P"
+    ],
+    "abstract": "Increased choroid plexus (CP) volume (CPV) has been proposed as a biomarker in MS. However, the role of CP in progressive MS (pMS) remains underexplored, and the pathological basis of CP enlargement in MS is unclear. (1) To investigate post-mortem the anatomopathological substrates of CP enlargement in MS. (2) To investigate the associations between CPV and disease phenotype, disease activity, brain atrophy and progression in patients at the opposites of MS disease course (pMS vs early relapsing-remitting MS (RRMS)). Post-mortem, inflammation and structural changes of the CP were assessed in 8 MS and 10 control cases. MRI and clinical data were analyzed in 140 MS patients (105 pMS, 35 early RRMS), with 5 years follow-up. Normalized CPV (nCPV), brain volume (nBV), ventricular cerebrospinal fluid volume (nCSFV) and T2 lesion volume (nT2LV) were calculated. Post-mortem, increased CP branching and increase of CP stromal macrophages and epiplexus cells was observed in MS compared to controls. No differences in CP fibrosis was observed between MS and controls. MRI nCPV (corrected for age, use of high-efficacy treatments and nCSFV) was higher in pMS than in early RRMS (5.72 cm These findings provide information on the histopathological substrates of CP enlargement in pMS, highlight increased CPV as a distinctive feature of pMS and imply changing pathogenic mechanisms over disease course.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190770/"
+  },
+  {
+    "pmid": "43190316",
+    "title": "Confluent MRI lesions in multiple sclerosis: Definitional challenges and future directions.",
+    "date": "2026 Dec 15",
+    "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+    "authors": [
+      "Wynen M",
+      "Vanden Bulcke C",
+      "Bach Cuadra M",
+      "Maggi P"
+    ],
+    "abstract": "In multiple sclerosis (MS), confluent lesions are frequently encountered on magnetic resonance imaging (MRI), yet no consensus definition exists. This lack of consensus currently affects the assessment of baseline lesion count, interval progression, treatment response, and overall disease severity and has become especially consequential since the recent introduction of lesion-level biomarkers into the 2024 McDonald diagnostic criteria, namely the central vein sign (CVS) and the paramagnetic rim lesions (PRL). In this topical review, we summarize how confluent lesions have been described across the literature and examine the implications of this definitional heterogeneity for lesion-level analysis, such as CVS and PRL assessment, longitudinal monitoring, and broader diagnostic and prognostic workflows. We then outline the questions future standardization efforts should address, including definitional scope, morphological criteria, adjacency rules, and reporting standards. A coordinated effort from the MS community, combining human expertise and computational methods, is needed for reliable lesion-level biomarker research.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190316/"
+  },
+  {
+    "pmid": "43186776",
+    "title": "Infertility and subsequent negative health outcomes in men: a systematic umbrella review with meta-analysis.",
+    "date": "2026 Dec 15",
+    "journal": "Human reproduction update",
+    "authors": [
+      "Marozzi J",
+      "Li W",
+      "Venetis C",
+      "Hanly M",
+      "O'Bryan MK",
+      "Chambers GM"
+    ],
+    "abstract": "Male infertility is common, and its prevalence is rising. Growing evidence links male infertility and related indicators to future negative health outcomes, raising concern about the long-term health of infertile men. Although several reviews have examined these associations, none have comprehensively synthesized all outcomes or assessed the quality and strength of the evidence, considering the causal structures that could explain these associations. Without this clarity, the implications for research, policy, and clinical action remain uncertain. We comprehensively summarize evidence linking male infertility to subsequent negative health outcomes, using a consistent analytical framework grounded in causal inference to assess the quality and strength of evidence while accounting for epidemiological biases such as residual confounding, detection bias and exposure misclassification. Our objective is to enable consistent comparison of evidence strength across outcomes and to identify where residual bias or uncertainty remains, informing priorities for clinicians, policymakers and researchers. We searched PubMed, Cochrane, Scopus, Embase, and Web of Science for systematic and narrative reviews published until 31 July 2026 meeting PECO criteria: Population (adult men), Exposure (male infertility), Comparator (absence of male infertility), and Outcomes (negative health outcomes). To identify any additional cohort studies that were published after the search window of the systematic reviews, a secondary search was performed for studies published between 1 December 2019 and 31 July 2026. Two reviewers independently conducted screening, data extraction and quality appraisal. For outcomes with ≥3 cohort studies, we conducted random-effects (restricted maximum likelihood) meta-analyses and assessed heterogeneity using Cochran's Q and I2. Associations were graded into five credibility classes using established umbrella review criteria based on significance, heterogeneity, prediction intervals, and bias indicators. Thirty-four reviews and 35 primary studies met the inclusion criteria, covering 96 outcomes. In meta-analysis, evidence associating male infertility with elevated risk of incident disease was convincing (Class I) for testicular cancer (pooled random-effects hazard ratio (pHR) = 2.02 (1.68-2.42)) and prostate cancer (pHR = 1.71 (1.49-1.96)); suggestive (Class III) for diabetes (pHR = 1.33 (1.15-1.54)), non-ischemic heart disease (pHR = 1.22 (1.11-1.36)), mortality (pHR = 1.35 (1.14-1.59)) and dyslipidemia & hyperlipidemia (pHR = 1.04 (1.02-1.06)), and weak (Class IV) for ischemic heart disease, all-site cancer, all heart disease and melanoma. When compared with control groups under similar levels of surveillance, male infertility was associated with a higher risk of hypertension (pooled risk ratio (pRR) = 1.13 (1.10-1.16)) and multiple sclerosis (pHR = 1.55 (1.05-2.29)), but associations for other conditions commonly detected through screening or clinical contact (e.g. melanoma and prostate cancer) were attenuated, suggesting detection bias. Narrative synthesis of the remaining outcomes consistently suggested infertile men had an increased risk of incident digestive organ cancer, non-Hodgkin's lymphoma, cardiovascular disease, disorders involving the immune mechanism, rheumatoid arthritis and other inflammatory polyarthropathies, psoriasis, clinically significant distress and hypogonadism. Evidence was mixed or non-significant for the other outcomes. Male infertility may be an early indicator of later disease, particularly certain cancers, cardiometabolic and autoimmune conditions, and early mortality. Infertility care therefore offers a point of contact for broader health assessment and prevention for men who otherwise have low health system engagement. Policymakers could reorient fertility care as a lever to support healthy babies and healthy aging. These estimates should not be interpreted as causal due to risks of confounding, detection bias for screening-sensitive conditions, and exposure misclassification. Male infertility comprises various etiologies which likely carry different long-term health risks. Without etiology-stratified data, our pooled estimates may obscure etiology-specific associations. Longitudinal datasets integrating etiological, genetic, lifestyle, and environmental factors are needed to better address risks of residual confounding, detection bias, exposure misclassification, and reverse causation. PROSPERO: CRD42023482536.",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186776/"
+  },
+  {
     "pmid": "43184022",
     "title": "Vitreoretinal lymphoma masked by ocrelizumab simulating non-neoplastic autoimmune retinopathy.",
     "date": "2026 Dec 14",
@@ -12641,6 +12804,219 @@
     "abstract": "Multiple sclerosis (MS) is a chronic autoimmune disease associated with progressive neurological disability and an increased risk of early retirement from work. Employment loss is a major source of economic and psychosocial burden. Although previous studies have examined predictors of unemployment in MS, less is known about the combined role of clinical, cognitive, psychological, and personality factors, as well as work-related perceptions. This exploratory study aimed to compare socio-demographic, clinical, cognitive, psychological, and personality characteristics between employed and early-retired individuals with MS and to describe work-related perceptions among those currently employed. Seventy-three individuals with MS (mean age 52.41 ± 10.59 years; 68.5% female) were enrolled in a cross-sectional multicenter study. Clinical disability was assessed with the Expanded Disability Status Scale (EDSS), cognitive functioning with the MACFIMS battery, and psychological variables with validated self-report measures (BDI-II, STAI-Y, FSS, MSQOL-54). Personality traits were evaluated with the NEO-FFI. Work-related perceptions were assessed with the WPAI, the Areas of Worklife Scale (AWS), and a job satisfaction measure. Group comparisons were conducted between employed (n = 43) and early-retired (n = 30) participants. Early-retired participants were older, had lower levels of education, had greater disability, and were more likely to present with progressive MS phenotypes than employed participants. They also showed greater cognitive impairment, higher fatigue, and lower physical and mental quality of life. The non-working group showed higher levels of neuroticism. Among employed participants, the perceived impact of MS on work productivity was low to moderate, and overall job satisfaction was relatively high, although some reported workplace adjustments. Employment status in MS reflects a multifactorial interplay of demographic, clinical, cognitive, psychological, and personality-related factors. Targeting modifiable domains such as fatigue, mood, and cognitive functioning, along with promoting workplace accommodations, may support sustained employment and improve quality of life for individuals with MS.",
     "category": "Симптомы и прогрессирование",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43182723/"
+  },
+  {
+    "pmid": "43188860",
+    "title": "From ultra-low-field to ultra-high-field MRI in multiple sclerosis: the right magnet for the right job.",
+    "date": "2026 Dec 14",
+    "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+    "authors": [
+      "Okar SV",
+      "Reich DS"
+    ],
+    "abstract": "",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43188860/"
+  },
+  {
+    "pmid": "43188852",
+    "title": "Quantitative comparison of lesional and volumetric measures between 7T and 3T magnetic resonance imaging in multiple sclerosis: A longitudinal study.",
+    "date": "2026 Dec 14",
+    "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+    "authors": [
+      "Nakamura K",
+      "Thoomukuntla B",
+      "Sakaie KE",
+      "Lowe MJ",
+      "Jones SE",
+      "Koenig KA",
+      "Ontaneda D"
+    ],
+    "abstract": "Magnetic resonance imaging plays a critical role in monitoring multiple sclerosis. Although ultra-high-field magnetic resonance imaging offers advantages over the conventional 1.5/3T magnetic resonance imaging, comparisons of longitudinal changes in 3T and 7T magnetic resonance images of multiple sclerosis patients have not been investigated. This pilot study compared longitudinal measures of multiple sclerosis lesions and tissue atrophy through a retrospective analysis of previously collected magnetic resonance imaging data. Sixteen patients with multiple sclerosis (mean [standard deviation] baseline age = 49.1 [8.2] years, 12 females) had both 7T and 3T images collected within a 1-year period.Images were analyzed by three methods (in-house, FSL, and FreeSurfer) to calculate cortical thickness as well as volumes of multiple sclerosis lesions, whole brain, total gray matter, white matter, thalamus, and lateral ventricles. We compared the baseline and longitudinal change measurements between 3T and 7T. After consensus reading, 7T and 3T identified new lesions in the same patients. Volumetric results showed significant cross-sectional correlations between 3T and 7T at baseline ( These results suggest that 7T magnetic resonance imaging can be used to longitudinally investigate lesion activity. However, the longitudinal volumetric correlations were low. Further hardware and postprocessing improvement at 7T are needed.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43188852/"
+  },
+  {
+    "pmid": "43188844",
+    "title": "Validation of automated brain atrophy and white matter lesion volume assessment using low-field MRI in multiple sclerosis.",
+    "date": "2026 Dec 14",
+    "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+    "authors": [
+      "Bacchi S",
+      "Sorby-Adams A",
+      "Mochetti M",
+      "Guo J",
+      "Farnan A",
+      "Demopoulos A",
+      "Ramirez JW",
+      "Zemlyanker D",
+      "de Havenon A",
+      "Sheth KN",
+      "Longbrake EE",
+      "Rosen MS",
+      "Iglesias JE",
+      "Mateen FJ",
+      "Kimberly WT"
+    ],
+    "abstract": "Brain atrophy has emerged as an important marker of disease progression in multiple sclerosis, closely linked to disability accumulation. Using portable, low-field magnetic resonance imaging combined with an artificial intelligence algorithm, we evaluated brain volumes in patients with multiple sclerosis and examined relationships with disability. Fifty individuals were included in this study, of whom Combining low-field magnetic resonance imaging with artificial intelligence algorithms enables accurate quantification of brain volumes and white matter lesion in patients with multiple sclerosis comparable to high-field magnetic resonance imaging. After multivariable adjustment, brain volumes were correlated with disability level. Further studies are needed to determine whether low-field magnetic resonance imaging with artificial intelligence imaging analysis could be used to prospectively monitor disease progression among multiple sclerosis patients.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43188844/"
+  },
+  {
+    "pmid": "43188389",
+    "title": "Occipital neuropathic pain in multiple sclerosis.",
+    "date": "2026 Dec 14",
+    "journal": "Headache",
+    "authors": [
+      "Albites Coen B",
+      "Kissoon NR",
+      "Karoam HA",
+      "Harmsen WS",
+      "Chowdhury P",
+      "Boes CJ",
+      "Kantarci OH",
+      "Keegan BM"
+    ],
+    "abstract": "To determine the prevalence of occipital neuropathic pain (ONP) in multiple sclerosis (MS) and assess its association with cervical (C)1-C3 demyelinating lesions. ONP is underrecognized in MS. We conducted a cross-sectional prevalence study with a nested case-control analysis of 655 consecutively accrued people with MS evaluated at Mayo Clinic from July 1, 2021, to June 30, 2022. ONP was defined as occipital neuralgia, occipital central neuropathic pain, or both based on the International Classification of Headache Disorders, 3rd edition related criteria. Diagnoses of trigeminal neuropathic pain were also included: trigeminal neuralgia, trigeminal central neuropathic pain, and both. People with MS and ONP were compared with those without ONP or headache disorders. Magnetic resonance imaging of the spinal cord was reviewed for C1-C3 demyelinating lesion presence and laterality relative to pain side. Prevalence, demographics, comorbidities, and lesion distribution were compared to the comparison cohort, and demyelinating lesion side was determined as ipsilateral or contralateral to the occipital pain. Among 655 people with MS, 33 out of 655 (5.0%, 95% CI = 3.5%-7.1%) had ONP, 17 out of 655 (2.6%) had occipital neuralgia, six out of 655 (0.9%) had occipital central neuropathic pain, and 10 out of 655 (1.5%) had both; 28 out of 655 (4.3%, 95% CI = 2.8%-6.1%) had trigeminal neuropathic pain, 18 out of 655 (2.7%) had trigeminal neuralgia, six out of 655 (0.9%) had trigeminal central neuropathic pain, and four out of 655 (0.6%) had both. C1-C3 lesions were present in 24 out of 33 (72.7%, 95% CI = 54.5%-86.7%) ONP cases versus 242 out of 460 (52.6%, 95% CI = 48.0%-57.2%) of comparisons (p = 0.025). Among ONP cases, 14 out of 33 (42.4%) lesions were ipsilateral only, and 10 out of 33 (30.3%) were ipsilateral and contralateral. Occipital neuropathic pain occurs in 5% of patients with multiple sclerosis and is associated with ipsilateral C1-C3 demyelinating lesions.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43188389/"
+  },
+  {
+    "pmid": "43187641",
+    "title": "Treatment of multiple sclerosis with CD19-targeting CAR-T cells.",
+    "date": "2026 Dec 14",
+    "journal": "Nature communications",
+    "authors": [
+      "Giede-Jeppe A",
+      "Roerden M",
+      "Stanger AM",
+      "Hensen L",
+      "Faul C",
+      "Bender B",
+      "Kimmich LM",
+      "Hummel J",
+      "Kowarik MC",
+      "Ziemann U",
+      "Bethge W",
+      "Lengerke C"
+    ],
+    "abstract": "Chimeric antigen receptor (CAR)-T cells directed against the B cell antigen CD19 represent a promising treatment for B cell-mediated autoimmune diseases. Here, we report a favourable safety profile for the CD19-targeting CAR-T cell product UKT-CART19.1 in the treatment of refractory Multiple Sclerosis (MS). Three patients with refractory MS have been receiving UKT-CART19.1 after standard lymphodepletion, with follow-up time of 9, 13 and 18 months, respectively. All are characterized with neuroinflammation on magnetic resonance imaging (MRI) and/or clinical deterioration prior to treatment. UKT-CART19.1 is well tolerated in all patients, stabilizes clinical impairment, and reduces intrathecal antibody levels and inflammatory lesions on MRI imaging. The B lymphocyte landscape following transient B cell depletion is predominated by naïve B cells. CAR-T cell therapy appears sufficient in all three patients, without need for further immunomodulatory treatment. Notably, this report provides evidence of neuroimaging responses to CAR-T cell therapy in MS, warranting further exploration in clinical trials.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187641/"
+  },
+  {
+    "pmid": "43187214",
+    "title": "Optimal Clinical Trials Platform for Progressive Multiple Sclerosis (OCTOPUS): protocol for an international, multiarm, multistage, platform, randomised controlled, double-blind, phase III clinical trial.",
+    "date": "2026 Dec 14",
+    "journal": "BMJ open",
+    "authors": [
+      "Apap Mangion S",
+      "Wade CLF",
+      "Pugh C",
+      "Burnell M",
+      "Burton R",
+      "Rauchenberger M",
+      "Sweeney H",
+      "Nolan A",
+      "Lewis M",
+      "Brodnicki E",
+      "Hudson F",
+      "Hunter R",
+      "Bordea E",
+      "Abdel-Fahim R",
+      "Arun T",
+      "Broadley SA",
+      "De Angelis F",
+      "Doshi A",
+      "Foley P",
+      "Ford HL",
+      "Galea I",
+      "Guadagno J",
+      "Hillier C",
+      "Kalra S",
+      "Kerrigan S",
+      "Leach O",
+      "Lyle D",
+      "Magill F",
+      "Mattoscio M",
+      "McDonnell G",
+      "Pearson OR",
+      "Pluchino S",
+      "Rice C",
+      "Sharrack B",
+      "Silber E",
+      "Spilker C",
+      "Yoga B",
+      "Adler AI",
+      "Pavitt S",
+      "Fitzgerald DC",
+      "Williams A",
+      "Scott SC",
+      "Loveless S",
+      "Middleton RM",
+      "Braisher M",
+      "Ciccarelli O",
+      "Barkhof F",
+      "Chandran S",
+      "Thompson AJ",
+      "Gray EH",
+      "Carpenter JR",
+      "Tallantyre E",
+      "Nicholas J",
+      "Parmar M",
+      "Chataway J"
+    ],
+    "abstract": "Current treatments for multiple sclerosis (MS) do not address the pathological processes of neurodegeneration and chronic demyelination. This, coupled with the significant challenges of translating promising phase II results to phase III trial success, highlights the need for more efficient trial designs, such as platform multiarm multistage (MAMS) trial approaches. MAMS trials have demonstrated success in areas such as oncology and infectious diseases. They are typified by a statistically robust core trial design that allows the addition of further treatment arms and utilisation of interim outcome analyses at predefined timepoints, to determine whether to terminate a treatment arm early or proceed to the final outcome analysis.To address the challenges in progressive multiple sclerosis (PMS) treatment discovery, the Optimal Clinical Trials Platform for PMS (OCTOPUS) trial was developed. It currently uses a multivariate composite of MRI whole-brain atrophy, Expanded Disability Status Scale (EDSS), Timed 25-Foot Walk (T25FW) and 9-Hole Peg Test (9HPT) as its interim outcome measure and the clinically relevant composite EDSS-Plus as its final outcome measure. A rigorous and systematic drug selection process that assessed preclinical in vitro and animal model evidence, along with additional human data, led to the prioritisation of R/S-alpha-lipoic acid (R/S-ALA) and metformin for testing against placebo, targeting pathobiological mechanisms relevant to PMS. All participants will be eligible to receive the current standard of care, including disease-modifying treatments. OCTOPUS will be a multicentre, randomised, placebo-controlled, double-blind, phase III, MAMS trial of participants aged 25-70 years (inclusive) with PMS and an EDSS Score of 4.0-8.0 (inclusive). Steady progression must be the major cause of increasing disability rather than relapse in the preceding 2 years. In the trial's first candidate drug cycle, participants will be allocated to R/S-ALA, metformin or placebo in a 1:1:1 ratio.Cycle 1 active treatments will start as R/S-ALA 600 mg once daily, increased after 4 weeks to 600 mg two times per day, or metformin 1 g once daily, increased after 4 weeks to 1 g two times per day. The trial will be multinational, with participation from 28 hospitals across the UK and 10 hospitals in Australia.Clinician-reported measures will include: the EDSS-Plus and the individual components: EDSS, T25FW, 9HPT; Symbol Digit Modalities Test; Sloan Low Contrast Visual Acuity; and relapse assessment. Patient-reported outcomes include MS-specific walking, fatigue, pain and impact scales. We will include a health economic analysis.Analysis stage 1 will evaluate R/S-ALA or metformin compared with control on a rate of change on the multivariate composite measure. The analysis will take place when 384 participants have completed 78 weeks of follow-up. Analysis stage 1 will include approximately 200 participants per arm, of whom 125 participants per arm will have whole-brain atrophy measured from baseline to 78 weeks. Assuming that an active treatment causes a proportionate reduction of 10% in the rate of change for WBA and 30% in the rate of change in the clinician reported measures (EDSS, T25FW, 9HPT), then analysis stage 1 will have then the composite outcome will give the trial 90% power to detect a benefit for the comparison of each treatment to standard of SOC plus placebo, with one-sided alpha of 0.45.Any arms that show a positive effect will proceed to final analysis stage 2. Analysis stage 2 will require 600 participants per arm. Participants included in stage 1 will also be included in stage 2. Analysis stage 2 will evaluate time to 6-month confirmed disability progression in the EDSS-Plus, in order to detect a 25% HR reduction with 90% power and an alpha of 0.05. Assuming one treatment arm proceeds to analysis stage 2, the trial will recruit approximately 1200 participants and last about 6 years. This is approximately two-thirds the size and half the duration of separately conducted two-arm phase II and III trials. The protocol was approved by the London Hampstead REC (22/LO/0622). This manuscript is based on protocol version 9.0, 25 February 2026. The findings of this trial will be disseminated through peer-reviewed publications and conference presentations. There will be a close communication strategy developed with the UK MS Society and full patient and public involvement and engagement. ISRCTN14048364; EudraCT number: 2021-003034-37; CTA 20363/0445; IRAS number: 1003943; Secondary identifying numbers: ND001, CPMS 54274.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187214/"
+  },
+  {
+    "pmid": "43186072",
+    "title": "Exploring dietary practices and nutrition-related experiences among people living with multiple sclerosis: a qualitative study.",
+    "date": "2026 Dec 14",
+    "journal": "Disability and rehabilitation",
+    "authors": [
+      "Zagzoog AM",
+      "Bogari LZ"
+    ],
+    "abstract": "People living with multiple sclerosis (plwMS) frequently seek dietary strategies to manage symptoms; however, access to evidence-based, MS-specific nutrition guidance remains limited. This study explored the dietary practices and nutrition-related experiences of plwMS following diagnosis and their perceived influence on symptom variability and care. A qualitative design was employed using five virtual focus group discussions with 32 adults diagnosed with MS, conducted between April and May 2025. Discussions were audio-recorded, transcribed verbatim, and analyzed using Braun and Clarke's reflexive thematic analysis framework. Most participants were aged 35-44 years (37.5%), 46.9% were female, and 56% had lived with MS for more than five years. Three main themes emerged (searching for answers in an information gap, food as a personal experiment, and wanting nutrition to be part of MS care), comprising seven subthemes: limited access to MS-specific nutrition information; repeated dietary intervention attempts; exposure to conflicting advice; personal beliefs and dietary habits; self-directed efforts to evaluate nutrients and supplements; holistic approaches to managing MS complications; and difficulties accessing evidence-based guidance. People living with MS navigate complex nutritional decisions with minimal professional support. Findings underscore the need to integrate clinical dietitians into multidisciplinary MS care, develop accessible evidence-based nutrition platforms, encourage patient engagement in research, and raise community awareness of nutrition's role in MS self-management.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186072/"
+  },
+  {
+    "pmid": "43184971",
+    "title": "Menstrual cycle phase and timing of clinical relapses in women with multiple sclerosis: a cross-sectional study.",
+    "date": "2026 Dec 14",
+    "journal": "Acta neurologica Belgica",
+    "authors": [
+      "Poursadeghfard M",
+      "Asadi F",
+      "Safavi S",
+      "Farham F",
+      "Radfar A",
+      "Bayat M"
+    ],
+    "abstract": "Multiple sclerosis (MS) predominantly affects women of reproductive age, and sex hormones have been implicated in the modulation of immune-mediated disease activity. Although hormonal fluctuations across the menstrual cycle may contribute to MS symptom variability, the temporal distribution of clinically confirmed relapses across menstrual cycle phases remains insufficiently characterized. This study aimed to describe the distribution of MS relapse onset across menstrual cycle phases and examine associated demographic and clinical characteristics. This cross-sectional observational study included 160 women with MS who experienced clinically confirmed relapses between January 2024 and December 2025 at a tertiary MS clinic in Shiraz, Iran. Clinical information was obtained through medical records and structured interviews, while menstrual dates were collected retrospectively through patient recall. Relapse onset was classified into four calendar-defined menstrual cycle phases. Multivariable multinomial logistic regression was performed to examine associations between demographic and clinical characteristics, including disease-modifying therapy (DMT) status, and menstrual cycle phase at relapse onset. Relapse onset occurred during the luteal (60, 37.5%), follicular (50, 31.3%), menstrual (28, 17.5%), and ovulatory (22, 13.8%) phases. Relapse-phase distribution differed significantly between women with 28-30-day cycles and those with other cycle lengths (P = 0.009). However, an exploratory duration-adjusted analysis found no statistically significant difference between observed and expected relapse counts based on estimated phase durations (P = 0.581). Multivariable analysis identified no statistically significant associations between the evaluated demographic or clinical characteristics, including DMT status, and relapse-onset phase. Among women with MS who experienced a relapse, onset was observed across all calendar-defined menstrual phases, with the largest proportion occurring during the luteal phase. However, the findings cannot establish phase-specific relapse risk or predictive value. Prospective longitudinal studies incorporating objective hormonal assessments and phase-specific person-time at risk are warranted.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184971/"
+  },
+  {
+    "pmid": "43184904",
+    "title": "Clinical Burden, Healthcare Resource Utilization, Costs, And Treatment Patterns Among Treated and Untreated People With Relapsing-Remitting Multiple Sclerosis in the United States: A Retrospective Real-World Claims Database Study.",
+    "date": "2026 Dec 14",
+    "journal": "Advances in therapy",
+    "authors": [
+      "Greene N",
+      "Das AK",
+      "Araujo L",
+      "Sangbana J",
+      "Tarbox MH",
+      "Rossi ML",
+      "Broder MS"
+    ],
+    "abstract": "Relapsing-remitting multiple sclerosis (RRMS) imposes significant clinical and economic burden. In real-world practice, a substantial proportion of people with RRMS (pwRRMS) remain untreated despite the availability of disease-modifying therapies (DMTs). This study aimed to compare clinical burden, healthcare resource utilization (HCRU), healthcare costs (HCCs), and treatment patterns between treated and untreated pwRRMS in the United States and to identify predictors of DMT non-treatment. This retrospective study used the Merative™ MarketScan Among 14,236 pwRRMS, 61.6% were treated and 38.4% were untreated. At baseline, untreated pwRRMS were older (53.5 vs. 48.9 years) with greater comorbidity burden versus treated pwRRMS (Charlson Comorbidity Index: 0.96 vs. 0.47) (all P < 0.001). During follow-up, untreated pwRRMS had higher disability (proxi Kurtzke Functional Systems Score: 1.9 vs. 1.3), infection rates (54.3% vs. 50.6%), hospitalizations (9.7% vs. 4.3%), and emergency department visits than treated pwRRMS (24.1% vs. 16.2%) (all P < 0.001). Total HCCs were higher among treated pwRRMS ($82,985 vs. $19,238; P < 0.001), driven by DMTs cost, as untreated pwRRMS incurred greater HCRU and infection-related costs, while treated pwRRMS exhibited high treatment adherence (92.1%; proportion of days covered ≥0.80) and low switching (6.5%). Older age, female sex, higher comorbidity burden, stroke, and fibromyalgia/myalgia/myositis were associated with increased odds of non-treatment. Untreated pwRRMS had a higher clinical burden and HCRU than treated pwRRMS, with greater reliance on acute care services, suggesting differences in healthcare utilization patterns and patient characteristics among individuals who were untreated during the study period.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184904/"
   },
   {
     "pmid": "43182040",
@@ -13041,6 +13417,18 @@
     "abstract": "Common symptoms of multiple sclerosis (MS) like depression, pain, and fatigue, fluctuate over time, causing significant distress. The interplay of these symptoms, rather than their individual severity, predicts important physical and mental health outcomes. The role of negative mood states on pain and fatigue within-day is less understood. This study uses ecological momentary assessment to examine how negative mood states relate to momentary changes in pain and fatigue in MS. In this observational study, people with MS ( When negative mood was declining/low, people with MS experienced reduced momentary fatigue ( Negative mood state is a significant predictor of momentary fatigue controlling for other factors. This underscores the importance of negative mood as a mechanism affecting momentary fatigue in people with MS. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
     "category": "Симптомы и прогрессирование",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43165314/"
+  },
+  {
+    "pmid": "43189922",
+    "title": "Novel Piperidinyl-triazinyl-phenols for the Treatment of Inflammatory Diseases including Alzheimer's and Parkinson's Diseases.",
+    "date": "2026 Dec 10",
+    "journal": "ACS medicinal chemistry letters",
+    "authors": [
+      "Rosse G"
+    ],
+    "abstract": "A series of 3-piperidyl-amino-l,2,4-triazin-6-yl-phenol analogs is described as inhibitors of NLRP3. NLR proteins are involved in the immune system. The activated NLRP3 protein assembles with other proteins into inflammasomes leading to downstream proteolytic events including the formation of proinflammatory cytokines such as IL-1B and IL 18. Inhibition of NLRP3 represents a potential treatment for multiple inflammatory diseases including Alzheimer's disease, Parkinson's disease nonalcoholic fatty liver disease (NAFLD), nonalcoholic steatohepatitis (NASH), metabolic dysfunction-associated Steatohepatitis (MASH), and multiple sclerosis.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189922/"
   },
   {
     "pmid": "43113024",
@@ -13835,6 +14223,154 @@
     "abstract": "Structural neuroimaging is a cornerstone of dementia assessment, yet timely access remains a major global challenge, often constrained by hospital-based pathways and long waiting times. Ultra-low-field (ULF) MRI is an emerging imaging technology that combines low magnetic field strength with advanced image reconstruction and processing methods to generate clinically interpretable brain images. ULF-MRI scanners are small, portable, less enclosed, operate from a standard power socket, and do not require specialist cooling or shielding systems. These features create new opportunities to deploy neuroimaging in more accessible settings. We present findings from a scoping review synthesising current evidence on the use of ULF-MRI in contexts relevant to dementia assessment. The review followed the PRISMA Extension for Scoping Reviews (PRISMA-ScR) and was registered on the Open Science Framework. Five electronic databases were searched using predefined terms relating to ULF-MRI. Eligible studies focused on non-acute adult neuroimaging and included comparisons between ULF-MRI and high-field MRI. Studies addressing acute presentations, including traumatic brain injury or cerebrovascular events, were excluded. Study characteristics and outcomes were extracted using a standardised framework. Study selection and data extraction were undertaken independently by two reviewers. 2,015 unduplicated records were identified, from which 24 full-text articles were retrieved and 14 studies met inclusion criteria. Included studies involved healthy participants and individuals with neurological conditions, including Alzheimer's disease, multiple sclerosis, and epilepsy. All studies used the Hyperfine Swoop 0.064T scanner and examined brain morphometry and/or white matter hyperintensities. Two studies relied exclusively on visual assessment, while the remainder used quantitative approaches, most commonly super-resolution reconstruction followed by automated tissue segmentation. Quantitative analyses demonstrated strong correlations between ultra-low-field MRI and conventional MRI for both global and regional brain volume measures, including white matter metrics, although performance varied by brain region and analysis pipeline. Evidence from this review suggests that ultra-low-field MRI can support both expert visual assessment and quantitative measurement of structural brain changes relevant to dementia, including global and regional brain volume and white matter pathology. ULF-MRI shows promise as an accessible neuroimaging approach with potential to reduce diagnostic delays and inequalities in dementia assessment pathways.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43183396/"
+  },
+  {
+    "pmid": "43190404",
+    "title": "Prnp Deficiency Attenuates Cuprizone-Induced CNS Demyelination and Is Associated With Reduced Microglial TREM2-TYROBP Expression.",
+    "date": "2026 Dec",
+    "journal": "CNS neuroscience & therapeutics",
+    "authors": [
+      "Li Q",
+      "Huang P",
+      "Zhan J",
+      "Yi H",
+      "Chen T",
+      "Zhang Z",
+      "Shen P",
+      "Yang Y",
+      "Wang Y",
+      "Hong D",
+      "Ma J",
+      "Wu X",
+      "Zou WQ"
+    ],
+    "abstract": "The cellular prion protein (PrP To determine how PrP Wild-type (WT), Prnp-KO, and Prnp-OPR PrP Complete Prnp deletion and selective OPR deletion attenuate cuprizone-induced CNS demyelination and are accompanied by attenuated microglial TREM2-TYROBP-associated expression. The HMC3 data support functional coupling between PrP",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43190404/"
+  },
+  {
+    "pmid": "43187424",
+    "title": "Psychiatric Comorbidity in Patients With Multiple Sclerosis: Insights From MRI Abnormalities in a Hellenic Cohort.",
+    "date": "2026 Dec",
+    "journal": "Brain and behavior",
+    "authors": [
+      "Markoglou N",
+      "Efthymiou E",
+      "Toulas P",
+      "Tzavellas E",
+      "Velonakis G",
+      "Dikeos D",
+      "Stefanis L",
+      "Anagnostouli M"
+    ],
+    "abstract": "Psychiatric comorbidity in Multiple Sclerosis (MS) is a common, though overlooked manifestation. The structural abnormalities that predispose to the aforementioned comorbidity, have recently been the focus of interest by scientific groups and we present our results from a big sample of Hellenic patients. We recruited a cohort of patients with MS (pwMS) and comorbid depressive disorder and a control group of pwMS without psychiatric symptoms, following confirmation of the absence of psychiatric symptoms through administration of special questionnaires. Smaller subgroups included pwMS and bipolar disorder (BD) and pwMS and schizophrenia (SCZ). In total 50 patients with psychiatric comorbidity and the same number of those with MS without comorbidity were included. Patients of both groups were matched in age and gender, with an increased EDSS score of pwMS and psychiatric comorbidity. We analyzed the brain MRI of these patients and compared the localization of their demyelinating lesions and the correlation to their clinical manifestations. In the group of pwMS and depression, dorsolateral frontal region, temporal lobe and amygdala were mostly affected, while cortical atrophy was also noticed in the early stages of the disease. PwMS and BD had mostly frontal lobe lesions and increased cortical atrophy. The smaller group of pwMS and SCZ had greater volume of lesions in the temporal lobe and especially the right amygdala. In pwMS without psychiatric comorbidity, demyelinating lesions did not show a predilection for any specific brain region and cortical atrophy was less pronounced compared with other group. The manifestation of persistent psychiatric symptoms in young patients should always alert the treating physicians and deeper investigation should be performed. Increased number of lesions in certain brain areas have been found in our patients. Psychiatric comorbidities in patients with Multiple Sclerosis are common and significantly affect both quality of life and therapeutic management. The occurrence of lesions in specific brain regions that may predispose to this coexistence, as well as their early identification, is important for elucidating potential pathophysiological mechanisms. In our article, we present a substantial cohort of patients with Multiple Sclerosis and psychiatric comorbidity, along with their neuroimaging findings and analyze their topographical correlation with the respective psychiatric manifestations.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187424/"
+  },
+  {
+    "pmid": "43185742",
+    "title": "Abstract Supplement: Biomarkers.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "van Laere K",
+      "Lodeweyckx T",
+      "Celen S",
+      "Koole M",
+      "Porters K",
+      "Cohilis M",
+      "Serdons K",
+      "Chen M",
+      "Chen J",
+      "Bansal S",
+      "Simmons T",
+      "Wang Y",
+      "Xue Y",
+      "Krakovich A",
+      "Schwartz J",
+      "Lentz K",
+      "Du S",
+      "Dines K",
+      "Hargreaves R",
+      "Thomas M",
+      "Gleichmann M",
+      "de Hoon J",
+      "Smith RA"
+    ],
+    "abstract": "BMS-986368 is a novel, orally administered, CNS-penetrant, dual covalent inhibitor of fatty acid amide hydrolase (FAAH) and monoacylglycerol lipase (MAGL)-key enzymes responsible for the degradation of the endocannabinoids anandamide (AEA) and 2-arachidonoylglycerol (2-AG), respectively. By elevating central and peripheral levels of these endocannabinoids, BMS-986368 may offer therapeutic benefits for disorders associated with neuronal hyperexcitability, such as spasticity in multiple sclerosis (MS), agitation in Alzheimer's disease, and epilepsy. In nonhuman primates (NHP) and humans, central occupancy of FAAH and MAGL were quantitatively assessed using PET imaging with [ Consistent with in vitro data, BMS-986368 potency was higher in the CNS for FAAH versus MAGL in both NHP and humans. Maximal central FAAH occupancy (95-100%) was achieved within 1-2 hours after a single low dose (<0.04 mg/kg), declining to approximately 50% at 24-48 hours. MAGL occupancy was dose-dependent, with single doses reaching >90% occupancy in NHPs at 0.5 mg/kg and 77% in humans at 22 mg. MAGL occupancy increased with repeat dose administration and remained elevated at 19% (7 days) in NHP and 51% (5 days) in humans. Peripheral enzyme inhibition mirrored central occupancy, with 65-80% inhibition in PBMCs and reversible elevations of AEA (up to 11-fold) and 2-AG (up to 1.5-fold). BMS-986368 was well tolerated, with no serious adverse events reported. These translational PET imaging studies in both NHPs and humans confirm effective CNS occupancy and peripheral inhibition of FAAH and MAGL by BMS-986368, resulting in significantly increased peripheral endocannabinoid levels. The findings highlight the therapeutic rationale of BMS-986368 for diseases associated with neuronal hyperexcitability and support clinical studies in patients.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185742/"
+  },
+  {
+    "pmid": "43185601",
+    "title": "Abstract Supplement: Biomarkers.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Bachhuber F",
+      "Soylu Ö",
+      "Huyck E",
+      "Dobbels C",
+      "Jagiello P",
+      "Theuns J",
+      "Bastard NL",
+      "Vandijck M",
+      "Dauwe M",
+      "de Geyter K",
+      "der Cruyssen NV",
+      "Mersch G",
+      "Vandenbroucke I",
+      "Tumani H"
+    ],
+    "abstract": "Neurofilament light chain (NfL) is emerging as a key blood biomarker for neuro-axonal injury across a spectrum of neurological diseases. Accurate interpretation of NfL results in clinical practice requires robust, age-adjusted reference ranges, given the biomarker's sensitivity to age and comorbidities. This study aimed to establish serum reference ranges for the Lumipulse® G NfL Blood assay, supporting its clinical utility and regulatory validation (CE-IVDR submission under review at the time of abstract submission). Serum samples from a well-characterized hospital-based control cohort (n = 651, ages 18-86) were analyzed using the Lumipulse G NfL Blood assay on the LUMIPULSE G1200 platform. Strict inclusion criteria excluded individuals with neuro-axonal disease, renal insufficiency, extreme BMI, or other confounders. Quantile regression with natural cubic splines was applied to model NfL concentrations by age, with model selection guided by clinical plausibility and statistical fit. Additional samples from patients with Alzheimer's disease (AD), amyotrophic lateral sclerosis (ALS), frontotemporal dementia (FTD), and multiple sclerosis (MS) were included for illustrative comparison. NfL concentrations in controls showed a clear age-dependent increase, with the 50 This study provides comprehensive, age-adjusted reference ranges for serum NfL using the Lumipulse G NfL Blood assay (CE-IVDR submission under review at the time of abstract submission), enabling more precise interpretation of results in clinical and research settings. NfL is a sensitive marker for neuro-axonal injury, but its non-specificity and biological variability underscore the importance of contextual interpretation alongside clinical findings. These reference ranges support routine monitoring of disease activity and pave the way for future studies to refine diagnostic and prognostic thresholds, particularly in ALS and related disorders.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185601/"
+  },
+  {
+    "pmid": "43185110",
+    "title": "Abstract Supplement: Biomarkers.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Ramos VG",
+      "Carello-Collar G",
+      "Mensch AN",
+      "Dahlem MLF",
+      "Bensussan G",
+      "Vaz IL",
+      "Barcellos LF",
+      "Vanni IJJ",
+      "Siebert M",
+      "De Bastiani MA",
+      "Souza DO",
+      "Zimmer ER"
+    ],
+    "abstract": "Neurodegenerative diseases (NDDs), including Alzheimer's disease (AD), Huntington's disease (HD), Multiple Sclerosis (MS), and Parkinson's disease (PD), are primarily characterized by the accumulation of misfolded proteins and progressive neuronal loss. Despite these shared pathological features, common transcriptomic signatures among NDDs remain poorly defined. Therefore, we aimed to investigate differentially expressed genes (DEGs) shared across AD, HD, MS, and PD, and to evaluate the impact of single-nucleotide polymorphisms (SNPs) derived from these DEGs on AD pathophysiology - the most common NDD. We obtained RNA-sequencing and microarray datasets from vulnerable brain regions of AD, HD, MS, and PD individuals from the Gene Expression Omnibus. Differential expression analyses were performed to identify DEGs common to all four NDDs (adjusted p < 0.05). We assessed the effects of SNPs associated with these shared DEGs on amyloid-β (Aβ) and tau burden through ROI- and voxel-wise linear regressions. Models were corrected for age, sex, and APOEε4 status and adjusted for multiple comparisons. Genetic and imaging data were obtained from the Alzheimer's Disease Neuroimaging Initiative (ADNI) database. We identified 467 DEGs shared across vulnerable brain regions of AD, HD, MS, and PD (Figure 1). Among these, 15,574 SNPs were available in ADNI. A single SNP located in the IQGAP2 gene was significantly associated with AD pathophysiology. Specifically, linear regression analyses demonstrated that IQGAP2 rs79679327 carriers (n = 22) exhibited increased tau accumulation independently of Aβ burden (β = 1.00, adjusted p = 0.001; Figure 2) in comparison to non-carriers (n = 193). At the voxel level, this SNP was associated with higher tau accumulation predominantly in the cerebellum, inferior occipital gyrus, and right cuneus (t-values = 7.54, 7.10, and 5.62, respectively, p < 0.0005; Figure 3). Here, we demonstrate transcriptional similarities across four NDDs. In AD, individuals carrying the NDD-shared IQGAP2 rs79679327 variant exhibited greater tau accumulation regardless of amyloid, mainly in posterior brain regions. As IQGAP2 regulates blood-brain barrier immune dynamics, our findings suggest that immune-mediated mechanisms may contribute to a convergent genetic-molecular axis underlying neurodegeneration.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185110/"
+  },
+  {
+    "pmid": "43185026",
+    "title": "Abstract Supplement: Biomarkers.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Gonzalez-Ortiz F",
+      "Braun-Wohlfahrt LS",
+      "Bentivenga GM",
+      "Baiardi S",
+      "Mastrangelo A",
+      "Emersic A",
+      "Čučnik S",
+      "Gobom J",
+      "Rot U",
+      "Zetterberg H",
+      "Parchi P",
+      "Montoliu-Gaya L"
+    ],
+    "abstract": "In addition to Alzheimer's disease (AD), multiple neurodegenerative and acute conditions, such as Creutzfeldt-Jakob disease (CJD) and stroke, have shown elevated levels of phosphorylated and non-phosphorylated tau species in cerebrospinal fluid (CSF) and blood. However, the extent and pattern of these biomarker changes, and their direct comparison with AD, a predominantly slowly progressive neurodegenerative disorder, remain insufficiently characterized. This is largely due to reliance on different analytical assays across studies, limiting direct evaluation of disease-specific tau alterations. We applied a targeted mass spectrometry method to simultaneously quantify multiple phosphorylated tau species (p-tau181, p-tau199, p-tau202, p-tau205, p-tau217, and p-tau231) and non-phosphorylated tau peptides (tau195-209, tau212-221, including CNS- and PNS-specific peptides) in blood and CSF samples from two independent cohorts (total n=80) including the following disease groups: patients with CJD, stroke, AD, and cognitively unimpaired controls in blood, and CJD, AD, Amyotrophic lateral sclerosis (ALS), Multiple Sclerosis (MS) and controls in CSF. Non-phosphorylated tau forms showed large increases in CSF and blood in CJD patients, and in the blood of individuals with stroke, with the CNS-derived peptide in blood showing the most dramatic increase (p < 0.001). In AD, non-phosphorylated forms showed negligible increases compared with controls. In contrast, phosphorylated tau forms in CSF and plasma showed predominant increases in AD, with p-tau205, p-tau217, and p-tau231 showing the largest fold changes versus controls. However, phosphorylated tau markers also exhibited significant increases in CJD, with plasma p-tau217 and CSF p-tau231 being the most pronounced (p < 0.001). Additionally, multiple sclerosis and stroke showed significant increases in CSF and blood p-tau231, respectively. CSF tau biomarkers were unaffected in amyotrophic lateral sclerosis. Plasma peripheral tau peptides were not increased in any disease group. Using a unique Mass Spectrometry-based approach, we demonstrate that: (1) tau hyperphosphorylation at specific epitopes is not unique to AD; (2) extreme elevations of non-phosphorylated tau are characteristic of rapidly progressive neurodegenerative diseases such as CJD, likely reflecting secondary tau pathology due to intense cortical neurodegeneration; and (3) peripheral tau markers are not increased in rapid neurodegeneration, whereas CNS-specific tau species show substantially greater increases than those observed in AD.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185026/"
   },
   {
     "pmid": "42983836",
@@ -16899,5 +17435,47 @@
     "abstract": "Multiple sclerosis (MS) disproportionately affects women during their reproductive years, yet the frequency of reproductive-health questions in completed Phase IV MS trials is unclear. To describe completed Phase IV MS trials and quantify female enrollment, women-only eligibility, registered reproductive content, and explicitly registered sex-stratified efficacy or safety analyses. We conducted a cross-sectional analysis of ClinicalTrials.gov records retrieved by an MS condition search on 4 July 2026. Completed interventional Phase IV studies were screened. Characteristics and outcomes were assessed from exported registry fields. A sensitivity analysis excluded six records with nonexclusive MS populations. Female enrollment was extracted from posted baseline results. Of 143 retrieved records, four were not MS-related, leaving 139 trials; 121 (87%) involved therapeutic drugs or biological agents. Interferon beta was the most frequent class (n = 27). Median enrollment was 82 (range 3-6998); 88 (63%) had an industry-classified lead sponsor and 79 (57%) had posted results. Three trials (2.2%) restricted eligibility to women. In 76 mixed-sex trials with posted results, women comprised 70.3% of 22,381 participants (median per trial 70.2%). Four (2.9%) contained reproductive content: three directly addressed reproductive questions and one mentioned pregnancy as a safety event. No sex-stratified efficacy or safety analysis was explicitly described in the registry fields reviewed. Excluding six trials with nonexclusive MS populations did not change the main findings. In this registry-defined Phase IV MS cohort, few trials explicitly addressed reproductive questions, and no sex-stratified efficacy or safety analysis was identified in the fields examined. Women were well represented where enrollment was reported; the gap lies in the questions asked. The wider postmarketing evidence base was not assessed. Dedicated reproductive-health research, sex-disaggregated reporting, and complete results posting could strengthen the evidence available to inform MS care.",
     "category": "Безопасность лечения",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43182320/"
+  },
+  {
+    "pmid": "43189584",
+    "title": "Neuro-Otolaryngology: A Clinical Framework for Integrating Otolaryngology and Neurology to Guide Collaborative Evaluation and Management.",
+    "date": "2026",
+    "journal": "International journal of general medicine",
+    "authors": [
+      "Di Stadio A",
+      "Dipietro L",
+      "Weinstock-Guttman B",
+      "Kaski D",
+      "Bernitsas E",
+      "Frohman EM",
+      "Brenner MJ"
+    ],
+    "abstract": "Otolaryngological symptoms, such as hearing loss, olfactory dysfunction, and dysphonia, may arise from either peripheral disorders or central neurological network dysfunction. However, clinical care remains largely organized around individual specialties, potentially delaying diagnosis and limiting rehabilitation outcomes. In this context, we define neuro-otolaryngology as the interdisciplinary study, diagnosis, and management of disorders in which dysfunction of the central or peripheral nervous system affects hearing, balance, olfaction, taste, voice, swallowing, or facial movement. To translate this concept into clinical practice, this commentary proposes a pragmatic framework for collaboration between otolaryngology and neurology. The framework highlights clinical features warranting interdisciplinary assessment, including progressive or atypical symptoms, multisensory involvement, disproportionate functional impairment, associated cognitive or motor abnormalities, and poor response to appropriate treatment. It also emphasizes the bidirectional relationship between the specialties: otolaryngologic manifestations may provide early clues to neurological disease, while untreated sensory, vestibular, voice, and swallowing disorders may exacerbate disability in patients with established neurological conditions. The clinical relevance of this bidirectional approach is illustrated through examples from multiple sclerosis and Parkinson's disease. Future priorities include standardized referral criteria, interdisciplinary education, and evaluation of integrated care pathways. This interdisciplinary approach may improve diagnostic recognition, individualized management, and patient-centered care across the traditional boundaries of otolaryngology and neurology.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189584/"
+  },
+  {
+    "pmid": "43189189",
+    "title": "Neurological outcomes and immune reconstitution after autologous hematopoietic stem cell transplantation in multiple sclerosis.",
+    "date": "2026",
+    "journal": "Frontiers in immunology",
+    "authors": [
+      "Surcinelli A",
+      "Foschi M",
+      "Panzera I",
+      "Piscaglia MG",
+      "Zagnoli S",
+      "Rossetto E",
+      "Palombo K",
+      "Zannetti BA",
+      "Castagnari B",
+      "Massari E",
+      "Fabbri F",
+      "Lugaresi A",
+      "Lanza F"
+    ],
+    "abstract": "Autologous hematopoietic stem cell transplantation (aHSCT) is highly effective in selected patients with multiple sclerosis (MS), but the relationship between immune reconstitution and neurological recovery remains poorly defined. We evaluated clinical and transplant-related outcomes after aHSCT and explored whether CD4+/CD8+ T-cell profiles were associated with disability improvement. We conducted a retrospective single-center study of consecutive patients with MS undergoing aHSCT with BEAM/Anti-thymocyte globulin (ATG) conditioning in Ravenna, Italy, between 2018 and 2025. Neurological, transplant-related, safety, and longitudinal immunophenotyping outcomes were assessed. Exploratory analyses compared baseline lymphocyte profiles and longitudinal CD4+/CD8+ ratios according to confirmed disability improvement (CDI) within 12 months, using rank-sum tests and linear mixed-effects models. Twenty patients underwent aHSCT; 65% had progressive MS and median baseline Expanded Disability Status Scale (EDSS) score was 5.5. Among 19 patients with neurological follow-up, 6 (31.6%) achieved CDI, whereas 1 experienced a relapse and 1 developed progression independent of relapse activity (PIRA). Acute toxicity was frequent, but no transplant-related deaths occurred. Baseline immunophenotyping was available for 10 patients, with incomplete follow-up measurements. CD4+ T-cell recovery was slower than CD8+ recovery. Patients achieving CDI within 12 months (n=4) had a lower baseline CD4+/CD8+ ratio than those without CDI (n=6; median, 0.92 versus 1.87; nominal P = .019; Benjamini-Hochberg-adjusted P = .057). This comparison was unadjusted for confounding. No statistically significant differences in post-transplant ratio trajectories were detected, but the limited data preclude excluding such differences. Disability improvement occurred in a subset of this predominantly progressive MS cohort and one clinical relapse was observed. The exploratory baseline CD4+/CD8+ association may reflect confounding and requires independent validation. The available data do not establish whether post-transplant immune reconstitution differs according to disability improvement.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189189/"
   }
 ]

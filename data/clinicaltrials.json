@@ -1,5 +1,98 @@
 [
   {
+    "nct_id": "NCT00001532",
+    "title": "Role of Genetic Factors in the Development of Lung Disease",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "1996-09-13",
+    "last_update": "2026-12-15",
+    "interventions": [],
+    "summary": "This study is designed to evaluate the genetics involved in the development of lung disease by surveying genes involved in the process of breathing and examining the genes in lung cells of patients with lung disease.\n\nThe study will focus on defining the distribution of abnormal genes responsible for processes directly involved in different diseases affecting the lungs of patients and healthy volunteers.\n\nOptional CT Sub-study\n\nThe standard CT scan will be compared to the low dose radiation CT scan for the 150 subjects enrolled in the sub-study to assess the variation between the two techniques. Specifically, the quantitative computer aided detection of lung CT abnormalities from LAM can be compared to assess whether low radiation dose CT exams is an alternative to conventional CT to monitor disease\n\nstatus.\n\nThis optional sub-study will be offered to up to 100 adult subjects with lung disease and up to 50 children age 9 and older with CF. Children will not be enrolled in the optional CT sub-study unless they have had a standard CT scan for medical purposes to use in comparison. One additional low dose radiation CT scan of the chest may be done as part of this sub-study when these subjects have their next annual CT scan....",
+    "url": "https://clinicaltrials.gov/study/NCT00001532"
+  },
+  {
+    "nct_id": "NCT00001248",
+    "title": "Magnetic Resonance Imaging (MRI) to Evaluate Activity of Multiple Sclerosis (MS)",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "1992-07-23",
+    "last_update": "2026-12-15",
+    "interventions": [],
+    "summary": "Studies performed under 89-N-0045 are designed to examine the natural history of multiple sclerosis (MS) using MRI and immunological measures. In addition to studying the natural history of untreated patients, the natural history of patients receiving approved disease-modifying therapies of MS will be examined. In both cohorts of patients levels of disease activity on MRI will be compared with immunological characteristics in order to help identify disease mechanism. Patients with either definite MS (based either on clinical or combined clinical and MRI criteria) or with an initial presentation of neurological dysfunction consistent with MS will be studied longitudinally by MRI. Disease activity on MRI will be assessed using several MRI measures of disease activity including the number of contrast enhancing lesions, the overall burden of disease, brain atrophy and measures to assess axonal damage. Patients will be assessed clinically and correlations between immunological and genetic factors and disease activity as seen clinically or by MRI will be studied.\n\nA second cohort of patients starting the use of approved therapy will also be examined. Patients referred to NIH prior to beginning approved therapy will be assessed with a series of three monthly MRIs to determine the level of pretreatment disease activity. After beginning approved therapy under the direction of their private physician, patients will be followed similarly to the natural history cohort. Immunological and genetic findings will be accessed before and during therapy in order to help establish the mechanisms of action of the therapies and to identify mechanisms accounting for either a response or lack of response to therapy. Part of the collected samples willl be cryopreserved to provide respository for further studies focusing on detection of biomarkers indicative of disease state, disease stage or repsonse to therapies.\n\nAdditionally, a cohort of normal volunteers will be studied. The studies in the normal volunteers will be used to establish the most appropriate imaging sequences for studying normal white matter in MS patients using magnetization transfer (MT) imaging sequences for studying normal white matter in MS patients using magnetization transfer (MT) imaging and to provide normative immunological measures.",
+    "url": "https://clinicaltrials.gov/study/NCT00001248"
+  },
+  {
+    "nct_id": "NCT06869785",
+    "title": "Pharmacokinetics, Pharmacodynamics, Safety and Tolerability of a New Maintenance Dosing Regimen of Ofatumumab",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-03-13",
+    "last_update": "2026-12-15",
+    "interventions": [
+      "Ofatumumab approved dose",
+      "Ofatumumab new dose"
+    ],
+    "summary": "This study will evaluate the pharmacokinetics, pharmacodynamics, safety and tolerability of a new dosage of ofatumumab compared to the approved dosage of ofatumumab followed by extended treatment in participants with relapsing multiple sclerosis.",
+    "url": "https://clinicaltrials.gov/study/NCT06869785"
+  },
+  {
+    "nct_id": "NCT05327322",
+    "title": "Functional Outcomes From Diets in Multiple Sclerosis",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2023-03-20",
+    "last_update": "2026-12-15",
+    "interventions": [
+      "Glycemic load",
+      "Calorie restriction",
+      "Behavioral support"
+    ],
+    "summary": "The purpose of this study is to test the effects of two dietary interventions, glycemic load and calorie restriction, on physical function, cognition, pain, fatigue, mood, and anxiety in adults with multiple sclerosis (MS). The investigators will also explore the how the diet interventions impact inflammation, immunity, and metabolic biomarkers.",
+    "url": "https://clinicaltrials.gov/study/NCT05327322"
+  },
+  {
+    "nct_id": "NCT06392009",
+    "title": "Astroscape: A Study of Radiprodil on Safety, Tolerability, Pharmacokinetics, and Effect on Seizures and Behavioral Symptoms in Patients With TSC or FCD Type II",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2024-07-10",
+    "last_update": "2026-12-15",
+    "interventions": [
+      "Radiprodil"
+    ],
+    "summary": "Study RAD-GRIN-201 is a phase 1B/2A trial to assess safety, tolerability, pharmacokinetics (PK), and potential efficacy of radiprodil in participants with Tuberous Sclerosis Complex (TSC) or Focal Cortical Dysplasia (FCD) type II. The study is open-label, so all participants will be treated with radiprodil. Subjects' participation in the study is expected to last up to six months in Part A and one year in Part B/long-term treatment period. The treatment period in Part B may be extended based on a favorable benefit/risk profile.",
+    "url": "https://clinicaltrials.gov/study/NCT06392009"
+  },
+  {
+    "nct_id": "NCT07321093",
+    "title": "A Study of the Efficacy and Safety of BCD-281 in Patients With Relapsing-Remitting Multiple Sclerosis",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-11-01",
+    "last_update": "2026-12-15",
+    "interventions": [
+      "BCD-281",
+      "Ocrelizumab"
+    ],
+    "summary": "The aim of this study is to compare the efficacy, safety profile, pharmacokinetics, pharmacodynamics, and immunogenicity of BCD-281 and the reference drug in subjects with relapsing multiple sclerosis.",
+    "url": "https://clinicaltrials.gov/study/NCT07321093"
+  },
+  {
     "nct_id": "NCT06053749",
     "title": "An Observational Study to Learn About the Interferon-beta Exposure of Pregnant Women During the Second and Third Trimester in Finland and Sweden",
     "status": "COMPLETED",
@@ -35,6 +128,23 @@
     ],
     "summary": "The goal of this clinical trial is to investigate the effects of Dynamic Neuromuscular Stabilization (DNS) and Proprioceptive Neuromuscular Facilitation (PNF) exercises on neurofilament light chain (NfL) levels, trunk stability, and balance in people with multiple sclerosis (MS).\n\nThe main questions it aims to answer are:\n\n* Do DNS and PNF exercises affect blood NfL levels in people with multiple sclerosis?\n* Do DNS and PNF exercises improve core stability and balance? Researchers will compare the DNS exercise group and the PNF exercise group with the control group to evaluate the effects of these exercise approaches on NfL levels, core stability, and balance.\n\nParticipants will:\n\n* Be assigned to one of three groups: DNS, PNF, or control.\n* Participate in the assigned intervention three days per week for six weeks.\n* Complete all assessments before and after the intervention, including serum NfL measurements, core stability tests, dynamic and static balance assessments, the Katz Index of Independence in Activities of Daily Living, and the Multiple Sclerosis Quality of Life-54 (MSQoL-54).",
     "url": "https://clinicaltrials.gov/study/NCT07991490"
+  },
+  {
+    "nct_id": "NCT06178029",
+    "title": "Effectiveness of Acupuncture Treatment Applied in Addition to the Rehabilitation Program in Multiple Sclerosis Patients",
+    "status": "COMPLETED",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2023-01-18",
+    "last_update": "2026-12-14",
+    "interventions": [
+      "Conventional Rehabilitation",
+      "Acupuncture"
+    ],
+    "summary": "The purpose of this randomized controlled trial was to determine whether acupuncture added to conventional rehabilitation provides additional benefits in walking performance, fatigue, bladder symptoms, and quality of life in patients with multiple sclerosis.",
+    "url": "https://clinicaltrials.gov/study/NCT06178029"
   },
   {
     "nct_id": "NCT06591429",
@@ -175,18 +285,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07875309"
   },
   {
-    "nct_id": "NCT00001532",
-    "title": "Role of Genetic Factors in the Development of Lung Disease",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "1996-09-13",
-    "last_update": "2026-12-10",
-    "interventions": [],
-    "summary": "This study is designed to evaluate the genetics involved in the development of lung disease by surveying genes involved in the process of breathing and examining the genes in lung cells of patients with lung disease.\n\nThe study will focus on defining the distribution of abnormal genes responsible for processes directly involved in different diseases affecting the lungs of patients and healthy volunteers.\n\nOptional CT Sub-study\n\nThe standard CT scan will be compared to the low dose radiation CT scan for the 150 subjects enrolled in the sub-study to assess the variation between the two techniques. Specifically, the quantitative computer aided detection of lung CT abnormalities from LAM can be compared to assess whether low radiation dose CT exams is an alternative to conventional CT to monitor disease\n\nstatus.\n\nThis optional sub-study will be offered to up to 100 adult subjects with lung disease and up to 50 children age 9 and older with CF. Children will not be enrolled in the optional CT sub-study unless they have had a standard CT scan for medical purposes to use in comparison. One additional low dose radiation CT scan of the chest may be done as part of this sub-study when these subjects have their next annual CT scan.",
-    "url": "https://clinicaltrials.gov/study/NCT00001532"
-  },
-  {
     "nct_id": "NCT07749157",
     "title": "A Study of Subcutaneously Administered RO7845860 in Participants With Relapsing Multiple Sclerosis",
     "status": "RECRUITING",
@@ -250,18 +348,6 @@
     ],
     "summary": "Based on the fact that the fundamental pathogenic mechanism of the Multiple Sclerosis (MS) disease is neuroinflammation, related in turn to cellular oxidation and mitochondrial alterations, this project aims to assess the impact of a nutritional intervention on the evolution of MS patients in their different slopes. To this end, the administration of medium-chain triglycerides, whose metabolism produces the increase of ketone bodies in the blood, will be carried out; and another of the antioxidant polyphenol epigallocatechin gallate. This procedure will be applied over 4 months, based on a isocaloric Mediterranean diet, with a population for the study of 80 patients with different variants of the disease. The assessment of the intervention will be carried out every two months, at motor-functional, anthropometric, cognitive and emotional, inflammatory, and oxidation levels.",
     "url": "https://clinicaltrials.gov/study/NCT03740295"
-  },
-  {
-    "nct_id": "NCT00001248",
-    "title": "Magnetic Resonance Imaging (MRI) to Evaluate Activity of Multiple Sclerosis (MS)",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "1992-07-23",
-    "last_update": "2026-12-10",
-    "interventions": [],
-    "summary": "Studies performed under 89-N-0045 are designed to examine the natural history of multiple sclerosis (MS) using MRI and immunological measures. In addition to studying the natural history of untreated patients, the natural history of patients receiving approved disease-modifying therapies of MS will be examined. In both cohorts of patients levels of disease activity on MRI will be compared with immunological characteristics in order to help identify disease mechanism. Patients with either definite MS (based either on clinical or combined clinical and MRI criteria) or with an initial presentation of neurological dysfunction consistent with MS will be studied longitudinally by MRI. Disease activity on MRI will be assessed using several MRI measures of disease activity including the number of contrast enhancing lesions, the overall burden of disease, brain atrophy and measures to assess axonal damage. Patients will be assessed clinically and correlations between immunological and genetic factors and disease activity as seen clinically or by MRI will be studied.\n\nA second cohort of patients starting the use of approved therapy will also be examined. Patients referred to NIH prior to beginning approved therapy will be assessed with a series of three monthly MRIs to determine the level of pretreatment disease activity. After beginning approved therapy under the direction of their private physician, patients will be followed similarly to the natural history cohort. Immunological and genetic findings will be accessed before and during therapy in order to help establish the mechanisms of action of the therapies and to identify mechanisms accounting for either a response or lack of response to therapy. Part of the collected samples willl be cryopreserved to provide respository for further studies focusing on detection of biomarkers indicative of disease state, disease stage or repsonse to therapies.\n\nAdditionally, a cohort of normal volunteers will be studied. The studies in the normal volunteers will be used to establish the most appropriate imaging sequences for studying normal white matter in MS patients using magnetization transfer (MT) imaging sequences for studying normal white matter in MS patients using magnetization transfer (MT) imaging and to provide normative immunological measures.\n\n...",
-    "url": "https://clinicaltrials.gov/study/NCT00001248"
   },
   {
     "nct_id": "NCT07370935",
@@ -6918,23 +7004,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07287202"
   },
   {
-    "nct_id": "NCT06869785",
-    "title": "Pharmacokinetics, Pharmacodynamics, Safety and Tolerability of a New Maintenance Dosing Regimen of Ofatumumab",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-03-13",
-    "last_update": "2026-08-10",
-    "interventions": [
-      "Ofatumumab approved dose",
-      "Ofatumumab new dose"
-    ],
-    "summary": "This study will evaluate the pharmacokinetics, pharmacodynamics, safety and tolerability of a new dosage of ofatumumab compared to the approved dosage of ofatumumab followed by extended treatment in participants with relapsing multiple sclerosis.",
-    "url": "https://clinicaltrials.gov/study/NCT06869785"
-  },
-  {
     "nct_id": "NCT01892722",
     "title": "Safety and Efficacy of Fingolimod in Pediatric Patients With Multiple Sclerosis",
     "status": "ACTIVE_NOT_RECRUITING",
@@ -11345,24 +11414,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07252895"
   },
   {
-    "nct_id": "NCT05327322",
-    "title": "Functional Outcomes From Diets in Multiple Sclerosis",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2023-03-20",
-    "last_update": "2026-04-03",
-    "interventions": [
-      "Glycemic load",
-      "Calorie restriction",
-      "Behavioral support"
-    ],
-    "summary": "The purpose of this study is to test the effects of two dietary interventions, glycemic load and calorie restriction, on physical function, cognition, pain, fatigue, mood, and anxiety in adults with multiple sclerosis (MS). The investigators will also explore the how the diet interventions impact inflammation, immunity, and metabolic biomarkers.",
-    "url": "https://clinicaltrials.gov/study/NCT05327322"
-  },
-  {
     "nct_id": "NCT07509125",
     "title": "Ultra-High Resolution PET in Aging, Neurodegeneration and Psychotic Disorders",
     "status": "RECRUITING",
@@ -11426,23 +11477,6 @@
     "interventions": [],
     "summary": "Walking and motor control impairments are among the most common manifestations experienced by people with multiple sclerosis (pwMS) and may already be present in individuals with mild disability. Subtle changes in walking performance can reflect early disease progression, highlighting the need for sensitive clinical outcome measures that capture complex, real-world mobility. Commonly used assessments primarily quantify time or distance and may lack sensitivity to detect early or subtle functional changes in daily-life walking. Successful everyday mobility requires gait adaptability, defined as the ability to continuously adjust walking patterns in response to environmental or task-related challenges, including the processing of external perturbations and internal factors such as fatigue, balance confidence, and fear of falling. Despite its clinical relevance, gait adaptability is not specifically addressed by currently validated clinical tests in pwMS. The Walking Adaptability Ladder Test (WALT), which challenges the interaction between step length, cadence, and walking speed through continuous adjustments, and the Foot Tap Test (FTT), which assesses lower limb motor control and rhythmic coordination, have demonstrated promising measurement properties in other populations but have not yet been evaluated in pwMS. The primary aim of this study is to examine the test-retest reliability and construct validity of the WALT and FTT in pwMS with mild disability. Secondary aims include evaluating the measurement properties of the Balance Recovery Scale and the Gait-Specific Attention Scale in pwMS with mild disability, identifying inertial measurement unit-derived metrics that best discriminate pwMS with low disability from healthy controls, and exploring whether relationships between clinical motor test outcomes and self-reported measures provide complementary insights into subtle gait impairments.",
     "url": "https://clinicaltrials.gov/study/NCT07505355"
-  },
-  {
-    "nct_id": "NCT06392009",
-    "title": "Astroscape: A Study of Radiprodil on Safety, Tolerability, Pharmacokinetics, and Effect on Seizures and Behavioral Symptoms in Patients With TSC or FCD Type II",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "PHASE1",
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2024-07-10",
-    "last_update": "2026-04-01",
-    "interventions": [
-      "Radiprodil"
-    ],
-    "summary": "Study RAD-GRIN-201 is a phase 1B/2A trial to assess safety, tolerability, pharmacokinetics (PK), and potential efficacy of radiprodil in participants with Tuberous Sclerosis Complex (TSC) or Focal Cortical Dysplasia (FCD) type II. The study is open-label, so all participants will be treated with radiprodil. Subjects' participation in the study is expected to last up to six months in Part A and one year in Part B/long-term treatment period. The treatment period in Part B may be extended based on a favorable benefit/risk profile.",
-    "url": "https://clinicaltrials.gov/study/NCT06392009"
   },
   {
     "nct_id": "NCT06256731",
@@ -13956,23 +13990,6 @@
     ],
     "summary": "The aim of this study is to examine the effects of aerobic exercise training using an elliptical trainer compared to a treadmill on gait and walking abilities, expressed in dynamic stability, balance, and walking speed, in people with Multiple Sclerosis with moderate severity.",
     "url": "https://clinicaltrials.gov/study/NCT06583967"
-  },
-  {
-    "nct_id": "NCT07321093",
-    "title": "A Study of the Efficacy and Safety of BCD-281 in Patients With Relapsing-Remitting Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-11-01",
-    "last_update": "2026-01-06",
-    "interventions": [
-      "BCD-281",
-      "Ocrelizumab"
-    ],
-    "summary": "The aim of this study is to compare the efficacy, safety profile, pharmacokinetics, pharmacodynamics, and immunogenicity of BCD-281 and the reference drug in subjects with relapsing multiple sclerosis.",
-    "url": "https://clinicaltrials.gov/study/NCT07321093"
   },
   {
     "nct_id": "NCT03268239",
@@ -23264,23 +23281,6 @@
     "interventions": [],
     "summary": "This observational study wants to examine the disease progression independent of relapses in patients with Multiple Sclerosis (MS) that are treated with monoclonal antibodies. Participants will be clinically examined every 6 months and optionally receive a magnetic resonance imaging (MRI) every 12 months. The investigators will also take blood for blood biomarker tests with each clinical examination. Optionally, digital data can be continuously collected via smartphone and smartwatch.\n\nWith this information the study will compare the results from clinical, digital, radiological, and blood-based tests with the disease progression the participants report themselves. This study aims to investigate what percentage auf patients with MS under antibody treatment experience a slow progression of the disease.",
     "url": "https://clinicaltrials.gov/study/NCT06501950"
-  },
-  {
-    "nct_id": "NCT06178029",
-    "title": "Effectiveness of Acupuncture Treatment Applied in Addition to the Rehabilitation Program in Multiple Sclerosis Patients",
-    "status": "COMPLETED",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2023-06-18",
-    "last_update": "2024-07-12",
-    "interventions": [
-      "Acupuncture",
-      "Conventional Rehabilitation"
-    ],
-    "summary": "The purpose of the study is to assess the effect of acupuncture treatment combinated with conventional rehabilitation methods on gait, fatigue, quality of life and bladder functions in patients with multiple sclerosis",
-    "url": "https://clinicaltrials.gov/study/NCT06178029"
   },
   {
     "nct_id": "NCT05742152",
