@@ -12774,6 +12774,40 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43186776/"
   },
   {
+    "pmid": "43194441",
+    "title": "Inflammatory bowel disease and multiple sclerosis: converging immunobiology, divergent therapeutics, and unmet clinical needs.",
+    "date": "2026 Dec 15",
+    "journal": "Expert review of clinical immunology",
+    "authors": [
+      "Abbas AM",
+      "Ayad EM",
+      "Yousef M",
+      "Onwuzo C",
+      "Palanivel KK",
+      "Goren I"
+    ],
+    "abstract": "Inflammatory bowel disease (IBD) and multiple sclerosis (MS) are chronic immune-mediated diseases affecting anatomically distinct systems, yet epidemiologic evidence supports a bidirectional association, while their treatments may conflict. This narrative review used targeted PubMed searches through August 2026 to examine the epidemiology, shared immunopathogenesis, genetic architecture, and therapeutic implications of coexisting IBD and MS. Coexisting IBD and MS likely reflects shared immune susceptibility affecting two tissues rather than chance, although causality remains unresolved. Cross-trait genetic analyses suggest that MS may influence intestinal disease; however, the only method able to separate causality from pleiotropy does not reproduce this association. Thus, it remains uncertain whether one disease contributes to the other or whether both arise from a common upstream determinant. This distinction has implications for risk prediction and surveillance. Importantly, the strongest clinical signal may be divergence rather than overlap: therapies targeting the same cytokine pathways can have opposing effects on intestinal and central nervous system barriers. This suggests that shared mechanisms act upstream through lymphocyte priming and trafficking, whereas tissue-specific responses diverge downstream. Progress requires prospective cohorts with baseline neurologic characterization, qualified biomarkers, inclusive trial designs, and integrated neuro-gastroenterology care pathways. Currently, treatment selection remains expert-opinion-based.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194441/"
+  },
+  {
+    "pmid": "43193824",
+    "title": "Racial Disparities in Biological Brain Aging: A Comparative Multimodal Study of Neurodegeneration and Functional Decline in Multiple Sclerosis.",
+    "date": "2026 Dec 15",
+    "journal": "Journal of racial and ethnic health disparities",
+    "authors": [
+      "Memon AB",
+      "Bao F",
+      "Memon B",
+      "Liaquat Z",
+      "Santiago-Martinez C",
+      "Nourelden AZ"
+    ],
+    "abstract": "This cross-sectional study aims to examine the Brain Age Gap (BAG) as a multimodal biomarker by correlating it with structural, metabolic, and microstructural indicators of neurodegeneration. Additionally, we investigated racial disparities to determine whether African American (AA) race is associated with accelerated brain aging and clinical disability in Multiple Sclerosis (MS). 121 MS patients (59 AA, 62 White) underwent 3T MRI and clinical assessment. Brain Age (BA) was estimated via brainageR (v2.1) from lesion-filled T1-weighted images. Magnetic Resonance Spectroscopy quantified the total N-acetylaspartate/total Creatine (tNAA/tCr) ratio, and Diffusion Tensor Imaging calculated Fractional Anisotropy. Multivariable linear regression, adjusting for age, sex, BMI, disease duration, and therapy, identified independent predictors of BAG and expanded disability status scale (EDSS) scores, with an ordinal model as a sensitivity analysis for the EDSS. Across the cohort, BAG showed correlations with Gray Matter (GM) volume (rho=-0.351, p < 0.001), T2 lesion volume (rho = 0.686, p < 0.001), and Normal-Appearing White Matter (NAWM)-FA (rho=-0.527, p < 0.001). Higher BAG correlated with poorer Symbol Digit Modalities Test (SDMT) scores (p = 0.027) and higher EDSS (p = 0.001). Despite a shorter disease duration (5.5 vs. 8.0 years, p = 0.013), AA patients exhibited significantly greater neurodegenerative burden, including lower GM volume (605.2 vs. 641.7 ml, p < 0.001) and lower tNAA/tCr (1.9 vs. 2.1, p < 0.001). In unadjusted comparisons, brain-predicted age and BAG did not differ by race (p = 0.367 and p = 0.558). After multivariable adjustment, AA race was associated with a 4.83-year higher brain age gap (95% CI 0.75 to 8.91; p = 0.021). This estimate assumes that the brain-age model is not differentially biased by race. BAG may serve as a composite marker of structural and functional decline in MS. African American patients showed greater metabolic and microstructural changes despite shorter disease duration, supporting closer monitoring in this population.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193824/"
+  },
+  {
     "pmid": "43184022",
     "title": "Vitreoretinal lymphoma masked by ocrelizumab simulating non-neoplastic autoimmune retinopathy.",
     "date": "2026 Dec 14",
@@ -13032,6 +13066,58 @@
     "abstract": "Psychological flexibility (PF) is associated with positive psychosocial outcomes such as resilience and quality of life (QoL) and lower distress in people with chronic illnesses. However, of the few studies that have examined the protective role of PF in people with multiple sclerosis (PwMS), none have investigated patterns of PF engagement using a person- (rather than variable) oriented methodology. Hence, this cross-sectional study used a person-centered approach to identify variations of engagement in PF in PwMS. A total of 56 PwMS recruited from a medication-linked patient-support programme, prior to exposure to a pilot psychological intervention, completed an online survey that assessed the six PF processes, resilience, mental and physical QoL, distress, socio-demographics, and illness-related variables. Fifty-one participants (91.1%) self-reported relapsing-remitting MS, five (8.9%) reported a chronic progressive course, and 40 (71.4%) were classified as having mild disease. Latent profile analyses identified a parsimonious three-profile representation which reflected a gradient of low (",
     "category": "Другие исследования",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43182040/"
+  },
+  {
+    "pmid": "43192456",
+    "title": "T1-dark rim: a novel, highly specific and readily available marker of multiple sclerosis lesions.",
+    "date": "2026 Dec 13",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Clarke MA",
+      "Kabiri B",
+      "Garjani A",
+      "Chitty A",
+      "Allen CM",
+      "Pai HV",
+      "Alberich M",
+      "Morgan PS",
+      "Kreft KL",
+      "Schmierer K",
+      "Pareto D",
+      "Rovira À",
+      "Dineen RA",
+      "Evangelou N"
+    ],
+    "abstract": "Paramagnetic rim lesions (PRLs) and the central vein sign (CVS) are MRI markers for multiple sclerosis (MS) included in the 2024 McDonald criteria. Their detection requires susceptibility-weighted imaging (SWI), which has not been universally adopted clinically. We assessed whether T1-dark rim lesions, detected on commonly acquired 3T high-resolution T1-weighted sequences, could provide a complementary marker to PRLs and CVS. This multi-centre study included a prospective cohort (153 adults with suspected MS) and a real-world cohort of 367 patients: 275 with MS/radiologically isolated syndrome/clinically isolated syndrome and 92 with MRI mimics. Both cohorts were blindly evaluated for T1-dark rims. The prospective cohort also included SWI-based assessment of the CVS and PRLs and an expanded T1-dark rim definition (true and exploratory probable T1-dark rims). Diagnostic performance of all markers was assessed. In the prospective cohort, 127 participants were diagnosed with MS and 26 with non-MS conditions. True T1-dark rims demonstrated 53.5% sensitivity and 96.2% specificity (area under the curve [AUC]=0.748), compared with 42.5% and 96.2% for PRLs (AUC=0.693) and 86.6% and 80.8% for the CVS (AUC=0.837), respectively. Including probable T1-dark rims increased sensitivity (69.3%) while maintaining specificity (96.2%, AUC=0.827). This AUC did not differ from the CVS (p = 0.851). Inter-rater agreement was substantial (κ=0.779). No real-world cohort controls had T1-dark rims. T1-dark rims, detectable on conventional T1-weighted imaging, were highly specific for MS in this study and they may provide a complementary diagnostic marker in diverse clinical settings where SWI is currently unavailable. Future prospective validation is required.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192456/"
+  },
+  {
+    "pmid": "43192455",
+    "title": "Epstein-Barr virus and complement-mediated CNS injury in multiple sclerosis: a mechanistic hypothesis.",
+    "date": "2026 Dec 13",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Kennedy PGE",
+      "Bensaid L",
+      "Yu X"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a major cause of neurological disability among young adults. While it is generally accepted that both genetic and environmental factors play important roles, its underlying pathogenesis remains incompletely understood. Increasing evidence strongly implicates Epstein-Barr virus (EBV) infection in MS pathogenesis, although the mechanisms linking EBV infection to CNS injury remain unclear. Progression independent of relapse activity (PIRA) further highlights the need to understand the mechanisms underlying chronic CNS injury and neurodegeneration. Accumulating evidence also implicates persistent complement activation and dysregulation in MS pathogenesis, including demyelination, synaptic injury, and neurodegeneration. Here, we propose a novel mechanistic hypothesis in which EBV-associated immune responses promote complement dysregulation through both antibody-dependent and antibody-independent mechanisms. Specifically, EBV-reactive antibodies and potentially associated immune complexes may initiate classical complement pathway activation, while EBV-associated alterations in B-cell immune responses may favour antibody-independent alternative pathway amplification. Subsequent complement deposition on synapses and myelin may facilitate microglia-mediated tissue injury, contributing to progressive neurodegeneration in MS. We propose that complement represents a potential effector mechanism linking EBV-associated immunity to chronic CNS injury in MS. This hypothesis provides a framework for understanding disease progression and identifying novel therapeutic targets.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192455/"
+  },
+  {
+    "pmid": "43192453",
+    "title": "OLIG2-SOX10-MYRF regulation of oligodendrocyte differentiation and remyelination failure in progressive multiple sclerosis.",
+    "date": "2026 Dec 13",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Das R",
+      "Bhatt LK"
+    ],
+    "abstract": "Progressive multiple sclerosis (PMS) remains the most treatment-resistant phase of the disease, in part because of impaired endogenous remyelination despite the persistence of oligodendrocyte precursor cells (OPCs) in demyelinated lesions. Growing evidence indicates this failure reflects an arrest in OPC differentiation instead of a deficit in recruitment, although the underlying molecular basis remains incompletely defined. This review examines whether the molecular inhibitors to remyelination interfere with this coordinated transcriptional program and suggests that Oligodendrocyte transcription factor 2 (OLIG2)-SRY-box transcription factor 10 (SOX10)-myelin regulatory factor (MYRF) transcriptional axis is a central transcriptional framework through which several differentiation-related mechanisms can be interpreted. First, we map out an overview of the physiological sequence of OPC proliferation, migration, differentiation, and maturation, emphasizing the hierarchical control of myelin gene expression via OLIG2 mediated chromatin modelling, SOX10 driven lineage commitment, and MYRF dependent activation of structural myelin proteins. We then distinguish mechanisms with the demonstrated molecular links to OLIG2-SOX10-MYRF from those that act upstream, parallel, or merely permissively, that suppress transcriptional competence, to reinforce differentiation arrest and to prevent restoration of functional myelination. For a limited subset of barriers including direct regulatory links to the transcriptional axis that are Wnt/ β-catenin signalling which represses OLIG2 through TCF7L2 and ID2/4, through NOTCH/ HES5 to affect SOX10 transcriptional activity, PRRC2A and FTO controlling OLIG2 mRNA stability and PAD2 regulating chromatin accessibility at SOX10 and myelin gene loci. While for the majority of the regulatory signalling such as axonal glutamatergic inputs on OPCs AMPARs, iron rim lesions due to disruption in iron homeostasis, extracellular matrix and senescence associated inflammation, the relationship to the axis remains undetermined. This demonstrated heterogeneity, rather than a single convergent mechanism, explains the limited efficacy of single-target remyelinating agents. This regeneration process must be precisely stratified to the patient's biological markers for any functional recovery in PMS.",
+    "category": "Ремиелинизация и восстановление",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192453/"
   },
   {
     "pmid": "43177889",
@@ -14371,6 +14457,88 @@
     "abstract": "In addition to Alzheimer's disease (AD), multiple neurodegenerative and acute conditions, such as Creutzfeldt-Jakob disease (CJD) and stroke, have shown elevated levels of phosphorylated and non-phosphorylated tau species in cerebrospinal fluid (CSF) and blood. However, the extent and pattern of these biomarker changes, and their direct comparison with AD, a predominantly slowly progressive neurodegenerative disorder, remain insufficiently characterized. This is largely due to reliance on different analytical assays across studies, limiting direct evaluation of disease-specific tau alterations. We applied a targeted mass spectrometry method to simultaneously quantify multiple phosphorylated tau species (p-tau181, p-tau199, p-tau202, p-tau205, p-tau217, and p-tau231) and non-phosphorylated tau peptides (tau195-209, tau212-221, including CNS- and PNS-specific peptides) in blood and CSF samples from two independent cohorts (total n=80) including the following disease groups: patients with CJD, stroke, AD, and cognitively unimpaired controls in blood, and CJD, AD, Amyotrophic lateral sclerosis (ALS), Multiple Sclerosis (MS) and controls in CSF. Non-phosphorylated tau forms showed large increases in CSF and blood in CJD patients, and in the blood of individuals with stroke, with the CNS-derived peptide in blood showing the most dramatic increase (p < 0.001). In AD, non-phosphorylated forms showed negligible increases compared with controls. In contrast, phosphorylated tau forms in CSF and plasma showed predominant increases in AD, with p-tau205, p-tau217, and p-tau231 showing the largest fold changes versus controls. However, phosphorylated tau markers also exhibited significant increases in CJD, with plasma p-tau217 and CSF p-tau231 being the most pronounced (p < 0.001). Additionally, multiple sclerosis and stroke showed significant increases in CSF and blood p-tau231, respectively. CSF tau biomarkers were unaffected in amyotrophic lateral sclerosis. Plasma peripheral tau peptides were not increased in any disease group. Using a unique Mass Spectrometry-based approach, we demonstrate that: (1) tau hyperphosphorylation at specific epitopes is not unique to AD; (2) extreme elevations of non-phosphorylated tau are characteristic of rapidly progressive neurodegenerative diseases such as CJD, likely reflecting secondary tau pathology due to intense cortical neurodegeneration; and (3) peripheral tau markers are not increased in rapid neurodegeneration, whereas CNS-specific tau species show substantially greater increases than those observed in AD.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43185026/"
+  },
+  {
+    "pmid": "43194852",
+    "title": "The gut-brain axis in multiple sclerosis: a bidirectional pathway of neuroimmunological crosstalk with potential dietary interventions.",
+    "date": "2026 Dec",
+    "journal": "Postepy psychiatrii neurologii",
+    "authors": [
+      "Mazur-Partyka A",
+      "Mierniczek M",
+      "Semianiuk A",
+      "Zagórski K",
+      "Jurczenko L"
+    ],
+    "abstract": "The review aims to present the role of the microbiome and the gut-brain axis (GBA) in the development of multiple sclerosis (MS), and the additional management of the disease with dietary interventions and probiotics. The importance of enteric microbiota and their impact on GBA is widely discussed in both experimental and clinical studies. Communication between external environment and nervous system is believed to be bidirectional, and the pathways include microbiota, the autonomic nervous system and the immune system. Changes in microbiota composition and abundance, besides being linked to gastrointestinal problems, have been connected to the development of psychiatric and neurodegenerative diseases, as one of the factors relevant to the pathological process. A higher level of inflammation, partly due to environmental factors like dietary patterns, has been associated with an increased risk of onset, relapse and earlier disability in patients with MS. Dietary modifications and probiotic supplementation may positively influence the course of MS. Dietary interventions have been found to improve symptoms like fatigue, quality of life, and bowel and bladder control. When applied properly, the Mediterranean diet was found to help with the reduction of the volume of lesions detected in magnetic resonance imaging. The use of probiotics and synbiotics, combined with a properly administered diet, led to an improvement in MS symptoms like fatigue and mental health especially, in progressive forms of MS. GBA disruptions play a significant role in the development of MS and other neurological or psychiatric disorders. An additional approach combining an anti-inflammatory diet and with probiotics supplementation may be considered in the mana-gement of MS patients and can help ease symptoms or disability, resulting in a better quality of life.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194852/"
+  },
+  {
+    "pmid": "43194836",
+    "title": "Wilson's disease and multiple sclerosis: a case report and narrative review of literature.",
+    "date": "2026 Dec",
+    "journal": "Postepy psychiatrii neurologii",
+    "authors": [
+      "Vijiala S",
+      "Jimenez MC",
+      "Guido V",
+      "Fraga M",
+      "Tran C",
+      "Dunet V",
+      "Theaudin M"
+    ],
+    "abstract": "The co-occurrence of Wilson's disease (WD) and multiple sclerosis (MS) is rare, with recent cases added to the literature. Both diseases do not share a common pathophysiology, but the treatment of the latter may interfere with the management of the former, and this is a key aspect when deciding on modifications for the treatment of MS. We describe the first recorded adult case of a co-occurrence of MS and WD, presenting initially with the latter. A literature search on PubMed was performed for articles mentioning this co-occurrence. Four adult cases and one pediatric patient have previously been described. Since all the reported cases had a mild presentation of MS regarding both symptoms and magnetic resonance imaging burden, the description of further cases is of significant interest for a better understanding of the possible interaction between the two pathologies and the determination of whether a protective effect of WD actually exists.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194836/"
+  },
+  {
+    "pmid": "43194831",
+    "title": "Coffee and caffeine in people with multiple sclerosis: a narrative review of mechanisms, clinical relevance, and safety.",
+    "date": "2026 Dec",
+    "journal": "Postepy psychiatrii neurologii",
+    "authors": [
+      "Gondek AE",
+      "Galus W",
+      "Siuda J"
+    ],
+    "abstract": "This narrative review critically synthesizes evidence concerning mechanisms, epidemiology, intervention, and safety pertaining to the effects of coffee and caffeine in people with multiple sclerosis (MS). Relevant literature was identified through searches of PubMed/MEDLINE, Embase, Scopus, and Web of Science, conducted iteratively between January 2025 and January 2026 and updated in June 2026. Coffee is a complex beverage, whereas caffeine administered in a controlled dose represents a distinct pharmacological exposure. Preclinical studies indicate context-dependent effects involving adenosine receptors, oxidative stress, and inflammatory signaling, but these findings do not demonstrate clinical neuroprotection. Observational meta-analyses report inverse associations between coffee consumption and risk of developing MS, although the degree of heterogeneity here is very high and causal inference is limited by recall bias, residual confounding, selection bias, and overlapping primary studies. Clinical evidence regarding coffee or caffeine consumption following an MS diagnosis is sparse. Small observational and interventional studies suggest possible effects of caffeine on alertness, selected attention outcomes, perceived fatigue, balance, or quality of life, but results are inconsistent and generally at high or unclear risk of bias. One small, randomized trial in which 100 mg caffeine was administered daily for 12 weeks found improvements in levels of self-reported fatigue, but confirmation in larger and methodologically rigorous trials is required. Coffee, caffeine, and chlorogenic acid should not be recommended for MS prevention, disease modification, or clinical neuroprotection. In people who already consume and tolerate caffeine, individualized use for alertness or perceived fatigue may be reasonable, although evidence of clinically meaningful benefit remains limited. Sleep, anxiety, cardiovascular status, bladder symptoms, pregnancy, the concomitant use of other stimulants, and total caffeine intake should be considered.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194831/"
+  },
+  {
+    "pmid": "43194531",
+    "title": "Current Perspectives on Susac Syndrome: Integrating Clinical Features, Neuroimaging, Immunopathogenesis, Therapeutic Strategies, and Long-Term Outcomes.",
+    "date": "2026 Dec",
+    "journal": "Brain and behavior",
+    "authors": [
+      "Hassan M",
+      "Shaikh S",
+      "Rizwan A",
+      "Zeeshan F",
+      "Haider Malik MT",
+      "Zehra Rizvi SV",
+      "Sufiyan R",
+      "Hafsa F",
+      "Uzair M"
+    ],
+    "abstract": "Susac syndrome (SuS) is a rare autoimmune microangiopathy of the brain, retina, and inner ear, which is characterized by the classic triad of encephalopathy, branch retinal artery occlusion, and sensorineural hearing loss. In total, fewer than 500 cases have been published in the literature, and the whole triad has been described at presentation in just 13-20% of cases, prompting misdiagnosis as multiple sclerosis, ADEM, or CNS vasculitis and diagnostic delay of up to 4 years. In the absence of randomized controlled trials on this rare orphan disease, a SANRA methodology-based narrative review was performed that provides an overview of the clinical spectrum, diagnostic and neuroimaging modalities, immunopathogenesis, therapeutic strategies, and long-term outcomes in SuS. The 2016 European Susac Consortium (EuSaC) diagnostic criteria, which incorporate brain magnetic resonance imaging, fluorescein angiography, and audiometry, improve detection of incomplete and subclinical disease, but, yet, there is no validated serum biomarker available. The evolution of the mechanistic understanding of the pathophysiology of antibody-mediated rejection has moved from the suppression of anti-endothelial cell antibodies to a search for mechanisms suppressing anti-α4 integrin blockades, which appear to be an important mechanism of CD8+ cytotoxic T-cell-mediated endotheliopathy. Management is empiric and consists of high-dose corticosteroid induction with subsequent maintenance immunosuppression with IVIG, rituximab, mycophenolate mofetil, or cyclophosphamide, with relapse rates varying from 0 to 73 per 100 patient-years depending on the agent and dose. Long-term follow-up shows three distinct disease courses (monocyclic, polycyclic, and chronic continuous); the relapse burden in polycyclic cases may be underestimated because of the short time period of observation, while still, visual field defects, sensorineural hearing loss, and persistent cognitive impairment are seen. Major gaps in knowledge include an absence of validated prognostic and relapse-predictive tools, prospective patient registries, and randomized therapeutic trials. Continued multidisciplinary awareness, multimodal diagnostic vigilance, and early aggressive immunotherapy are essential in limiting irreversible neurologic, visual, and audiologic damage in this rare and likely underdiagnosed disease.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194531/"
+  },
+  {
+    "pmid": "43194442",
+    "title": "Tortoise, Fog and an Uninvited Guest: Experiential Meanings of Living With Multiple Sclerosis-A Moustakas-Informed Transcendental Phenomenological Study.",
+    "date": "2026 Dec",
+    "journal": "Scandinavian journal of caring sciences",
+    "authors": [
+      "Güleç Keskin S",
+      "Gülirmak Güler K",
+      "Terzi M"
+    ],
+    "abstract": "Living with multiple sclerosis (MS) involves ongoing bodily, emotional, relational and existential challenges. Metaphorical expressions may provide insight into how individuals make sense of illness experiences that are often difficult to articulate through conventional clinical language. Understanding such meanings may support person-centred and humanising nursing care. The aim of this study was to explore the illness experiences of individuals living with MS and the meanings they attribute to these experiences through participant-generated metaphorical expressions, guided by Moustakas' transcendental phenomenological approach. A qualitative phenomenological study informed by Moustakas' approach was conducted with 41 adults living with MS. Participants were recruited using purposive sampling. Face-to-face semi-structured interviews conducted between September and December 2021 began with the question: 'If MS were something, what would it be?' Data were analysed using Moustakas' phenomenological procedures, including epoché, horizonalization, clustering of meaning units, development of textural and structural descriptions and synthesis of the essence of experience. Reporting was guided by COREQ. Participants generated 28 distinct metaphorical expressions, including explicit similes, that revealed four interconnected dimensions of the illness lifeworld: Living in an Unreliable Body, Living Toward an Uncertain Future, Living with an Unchosen Illness and Living Alongside a Persistent Companion. Collectively, these themes illustrated how MS reshaped participants' experiences of embodiment, temporality, agency and relational existence. The essence of living with MS was characterised by the ongoing negotiation of everyday life amid changing bodily capacities, uncertain future possibilities, constrained choices and the persistent presence of illness. Participant-generated metaphorical expressions provided access to the lived meanings of multiple sclerosis and illuminated how individuals understood bodily change, uncertainty, adaptation and continuity in everyday life. Attending to patients' metaphorical expressions may enhance understanding of lived experience and support more person-centred, holistic and humanising approaches to nursing care. Metaphor-based inquiry may offer nurses a meaningful approach to exploring patients' lived experiences. Incorporating metaphor exploration into clinical encounters may strengthen therapeutic communication, support person-centred assessment, and help patients feel that their experiences are recognised, understood and validated. The sensitive exploration and sharing of patients' metaphorical expressions may therefore contribute to more empathetic, individualised and humanising nursing care.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194442/"
   },
   {
     "pmid": "42983836",
@@ -17477,5 +17645,20 @@
     "abstract": "Autologous hematopoietic stem cell transplantation (aHSCT) is highly effective in selected patients with multiple sclerosis (MS), but the relationship between immune reconstitution and neurological recovery remains poorly defined. We evaluated clinical and transplant-related outcomes after aHSCT and explored whether CD4+/CD8+ T-cell profiles were associated with disability improvement. We conducted a retrospective single-center study of consecutive patients with MS undergoing aHSCT with BEAM/Anti-thymocyte globulin (ATG) conditioning in Ravenna, Italy, between 2018 and 2025. Neurological, transplant-related, safety, and longitudinal immunophenotyping outcomes were assessed. Exploratory analyses compared baseline lymphocyte profiles and longitudinal CD4+/CD8+ ratios according to confirmed disability improvement (CDI) within 12 months, using rank-sum tests and linear mixed-effects models. Twenty patients underwent aHSCT; 65% had progressive MS and median baseline Expanded Disability Status Scale (EDSS) score was 5.5. Among 19 patients with neurological follow-up, 6 (31.6%) achieved CDI, whereas 1 experienced a relapse and 1 developed progression independent of relapse activity (PIRA). Acute toxicity was frequent, but no transplant-related deaths occurred. Baseline immunophenotyping was available for 10 patients, with incomplete follow-up measurements. CD4+ T-cell recovery was slower than CD8+ recovery. Patients achieving CDI within 12 months (n=4) had a lower baseline CD4+/CD8+ ratio than those without CDI (n=6; median, 0.92 versus 1.87; nominal P = .019; Benjamini-Hochberg-adjusted P = .057). This comparison was unadjusted for confounding. No statistically significant differences in post-transplant ratio trajectories were detected, but the limited data preclude excluding such differences. Disability improvement occurred in a subset of this predominantly progressive MS cohort and one clinical relapse was observed. The exploratory baseline CD4+/CD8+ association may reflect confounding and requires independent validation. The available data do not establish whether post-transplant immune reconstitution differs according to disability improvement.",
     "category": "Безопасность лечения",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43189189/"
+  },
+  {
+    "pmid": "43194811",
+    "title": "Clinical outcomes of frameless radiosurgery retreatment for recurrent trigeminal neuralgia.",
+    "date": "2026",
+    "journal": "Journal of radiosurgery and SBRT",
+    "authors": [
+      "Chen AY",
+      "Chen MB",
+      "Chou R",
+      "Pappas CTE"
+    ],
+    "abstract": "Stereotactic radiosurgery (SRS) retreatment for trigeminal neuralgia (TGN) patients who failed primary SRS is typically performed with frame-based immobilization. However, the optimal retreatment dose and technique remain unestablished. We report our experience using frameless image-guided radiosurgery (IGRS) retreatment for TGN. Between September 2010 and November 2019, 39 TGN patients, including 33 (85%) treated via frameless IGRS, underwent SRS retreatment using a linear accelerator (Linac)-based SRS system. SRS retreatment was delivered via a 6-arc technique to a new retreatment target non-identical to the primary SRS target, determined by the cumulative maximum dose ( The median interval between the primary and retreatment SRS was 47 months, with a median follow-up of 19 months. Mean doses for the primary SRS, retreatment SRS and cumulative Frameless SRS retreatment for TGN is feasible and associated with favorable clinical outcomes. Higher retreatment doses and a greater distance between the primary and retreatment targets on the trigeminal nerve were predictive of successful facial pain relief.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194811/"
   }
 ]
