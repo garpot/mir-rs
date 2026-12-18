@@ -17,6 +17,18 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42974622/"
   },
   {
+    "pmid": "43201831",
+    "title": "Post-traumatic myositis ossificans mimicking infection and malignancy: A multimodal imaging case.",
+    "date": "2027 Jan-Feb",
+    "journal": "Radiology case reports",
+    "authors": [
+      "Foster M"
+    ],
+    "abstract": "Myositis ossificans is a benign, self-limiting ossifying lesion of soft tissue. It is more common in males and predominantly affects the lower limbs. It can cause pain, weakness, and reduced range of motion. It can be difficult to diagnose as it often does not appear on initial imaging, and clinical findings initially overlap with those of hematoma, infection, inflammatory myositis, and soft tissue neoplasia. Management is often conservative with analgesia, anti-inflammatories, and physiotherapy. This case involves a 65-year-old male who presented with lower limb weakness on a background of worsening multiple sclerosis causing recurrent falls. He was admitted under neurology with a presumed \"pseudo-flare\" of multiple sclerosis despite an atypical pattern of weakness for multiple sclerosis and a rising alkaline phosphatase of unclear cause. His care was taken over by the rehabilitation team with further investigations leading to a unifying diagnosis of traumatic myositis ossificans. This case demonstrates the appearance of myositis ossificans on multiple imaging modalities and the importance of interval imaging due to the evolution of the disease.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201831/"
+  },
+  {
     "pmid": "43198009",
     "title": "Biologically Informed Prediction of Multiple Sclerosis Progression Using Blood and MRI Biomarkers.",
     "date": "2027 Jan 12",
@@ -13009,6 +13021,64 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43199663/"
   },
   {
+    "pmid": "43206210",
+    "title": "Effectiveness, Safety, and Tolerability of Actoferon® Compared With Betaferon® in Patients With Relapsing-remitting Multiple Sclerosis: A Randomized, Double-blind, Controlled Clinical Study.",
+    "date": "2026 Dec 17",
+    "journal": "Clinical therapeutics",
+    "authors": [
+      "Nabavi SM",
+      "Abolfazeli R",
+      "Gharagozli K",
+      "Etemadrezaei A",
+      "Heydari M",
+      "Hosseini H",
+      "Shekarchi B",
+      "Mehdipour B",
+      "Karimi S",
+      "Ghaheri A",
+      "Shahriari S",
+      "Moradi N",
+      "Eshgh LA",
+      "Vosough M"
+    ],
+    "abstract": "Confirmed cases of multiple sclerosis are elevating fairly fast in Iran, whereas the treatment is getting extremely costly and, therefore, unavailable to many. In this context, providing patients with effective and affordable biosimilar agents is of paramount necessity. With an aim to tackle the issue, a clinical trial was conducted recruiting participants with a confirmed clinical diagnosis of relapsing-remitting multiple sclerosis and expanded disability status scale (EDSS) score of 0 to 5.5. Randomization was done with individuals receiving 250 µg subcutaneous QOD either of Actoferon® or Betaferon® for 12 months. They were examined on days 28, 90, 180, 270, and 365 for relapse rate, EDSS, flu-like symptoms, injection site reactions, and tolerability. Laboratory assessments were conducted at months 6 and 12. The patients were randomly allocated into 2 equal groups of 70 individuals. Mean baseline EDSS in Actoferon and Betaferon arms was 2.54 (1.67) and 2.00 (1.47), respectively. Mean EDSS change from baseline to 12 months was 0.123 higher in Actoferon group compared with Betaferon group (CI, -0.088 to 0.334). As the lower CI bound (-0.088) falls above the noninferiority margin of -0.1, Actoferon can be considered noninferior to Betaferon, though the wide CI suggests cautious interpretation. The percentage of relapse in Actoferon group was 28.6%, whereas it was recorded 21.4% for Betaferon. In radiologic assessment, during 1 year, 48.5% of Betaferon and 65.4% of Actoferon patients developed new T2 lesions identified on magnetic resonance imaging, and 19.2% of Actoferon and 3% of Betaferon patients developed new gadolinium-enhancing lesions. Flu-like symptoms frequency was 42.4% for Actoferon and 39.1% for Betaferon group. There was no significant difference between the 2 groups in systemic adverse events except for fever, in which, in 12 months, 56.5% of patients in Betaferon group experienced fever versus 39.4% in Actoferon group. Laboratory test results and injection site reactions in both groups were similar. This study suggests that Actoferon can be used as an effective alternative to Betaferon for the treatment of relapsing-remitting multiple sclerosis. However, the radiological findings warrant further investigation, and studies with larger sample sizes and longer follow-up periods are needed to more definitively confirm the noninferiority of Actoferon compared with the reference drug.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206210/"
+  },
+  {
+    "pmid": "43206079",
+    "title": "Recurrent demyelination as a presentation of a paraneoplastic neurological syndrome.",
+    "date": "2026 Dec 17",
+    "journal": "BMJ case reports",
+    "authors": [
+      "Shah PD",
+      "Thakkar K"
+    ],
+    "abstract": "A patient presented with three demyelination episodes in 1 year: (1) left anterior optic neuritis and single tumefactive brain lesion leading to the diagnosis of clinically isolated syndrome, (2) short segment partial cervical transverse myelitis leading to the diagnosis of clinically definite multiple sclerosis and (3) demyelinating sensorimotor polyneuropathy prompting further diagnostic exploration. Metastatic disease was identified on abdominal CT after the third episode and confirmed to be seminoma on lymph node biopsy; testicular ultrasonography revealed the primary tumour. Paraneoplastic antibody testing was negative, but this patient met the 2024 Graus criteria for possible paraneoplastic neurological syndrome given the presence of encephalomyelitis with polyneuropathy in the context of metastatic seminoma. This case highlights the importance of interval cancer screening, including testicular ultrasonography when applicable, for patients with atypical neuroimmunological presentations.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206079/"
+  },
+  {
+    "pmid": "43205069",
+    "title": "Trends and 10-year projections of cumulative registry-based multiple sclerosis rates in Tehran Province, Iran (2006-2025).",
+    "date": "2026 Dec 17",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Amini P",
+      "Ayoubi S",
+      "Rezaei A",
+      "Tarjoman T",
+      "Heidari H",
+      "Almasi-Hashiani A",
+      "Sahraian MA",
+      "Shirkoohi A",
+      "Eskandarieh S"
+    ],
+    "abstract": "Prevalence of Multiple sclerosis (MS) has increased substantially worldwide over the past two decades. However, recent population-based data on the prevalence and future trends of MS in Tehran province remain limited. To examine trends in cumulative registry-based MS rates in Tehran Province through 2025, generate projections through 2035, and assess the sensitivity of these projections to the inclusion of recent observations. This registry‑based study utilized data from the Iranian MS Society (IMSS) and the National MS Registry System of Iran (NMSRI). Annual cumulative registry-based MS rates per 100,000 population were calculated for 2006-2025. Bayesian structural time-series models were used to generate projections for 2026-2035. Sensitivity analyses examined the influence of sequentially excluding up to five recent observation years. A total of 31,103 patients with MS were included, of whom 75.1% were female. The mean (SD) age at symptom onset was 29.8 (9.1) years. The cumulative registry-based rate reached 211.4 per 100,000 population in 2025. The model fitted to the full observation period projected an increase from 212.9 (95% PPI: 203.8-222.2) per 100,000 population in 2026 to 225.2 (95% PPI: 138.6-343.4) in 2035. However, sensitivity analyses excluding recent observation years resulted in substantially higher long-term projections. The cumulative registry-based MS rate increased substantially between 2006 and 2025. Although the observed trajectory decelerated in recent years, long-term projections were sensitive to the inclusion of recent observations. Potential registration delays and incomplete mortality and migration information limit conclusions regarding stabilisation of population prevalence. Continued surveillance and improved registry data completeness are needed to support reliable estimates of future MS burden.",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205069/"
+  },
+  {
     "pmid": "43200125",
     "title": "Genetic algorithms in neuroradiology: a systematic review.",
     "date": "2026 Dec 16",
@@ -13570,6 +13640,23 @@
     "abstract": "Progressive multiple sclerosis (PMS) remains the most treatment-resistant phase of the disease, in part because of impaired endogenous remyelination despite the persistence of oligodendrocyte precursor cells (OPCs) in demyelinated lesions. Growing evidence indicates this failure reflects an arrest in OPC differentiation instead of a deficit in recruitment, although the underlying molecular basis remains incompletely defined. This review examines whether the molecular inhibitors to remyelination interfere with this coordinated transcriptional program and suggests that Oligodendrocyte transcription factor 2 (OLIG2)-SRY-box transcription factor 10 (SOX10)-myelin regulatory factor (MYRF) transcriptional axis is a central transcriptional framework through which several differentiation-related mechanisms can be interpreted. First, we map out an overview of the physiological sequence of OPC proliferation, migration, differentiation, and maturation, emphasizing the hierarchical control of myelin gene expression via OLIG2 mediated chromatin modelling, SOX10 driven lineage commitment, and MYRF dependent activation of structural myelin proteins. We then distinguish mechanisms with the demonstrated molecular links to OLIG2-SOX10-MYRF from those that act upstream, parallel, or merely permissively, that suppress transcriptional competence, to reinforce differentiation arrest and to prevent restoration of functional myelination. For a limited subset of barriers including direct regulatory links to the transcriptional axis that are Wnt/ β-catenin signalling which represses OLIG2 through TCF7L2 and ID2/4, through NOTCH/ HES5 to affect SOX10 transcriptional activity, PRRC2A and FTO controlling OLIG2 mRNA stability and PAD2 regulating chromatin accessibility at SOX10 and myelin gene loci. While for the majority of the regulatory signalling such as axonal glutamatergic inputs on OPCs AMPARs, iron rim lesions due to disruption in iron homeostasis, extracellular matrix and senescence associated inflammation, the relationship to the axis remains undetermined. This demonstrated heterogeneity, rather than a single convergent mechanism, explains the limited efficacy of single-target remyelinating agents. This regeneration process must be precisely stratified to the patient's biological markers for any functional recovery in PMS.",
     "category": "Ремиелинизация и восстановление",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43192453/"
+  },
+  {
+    "pmid": "43205068",
+    "title": "Assessing the ability of Ocular Microtremor measurement to act as a digital biomarker in Multiple Sclerosis.",
+    "date": "2026 Dec 13",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Bredican H",
+      "Passos VL",
+      "Searle G",
+      "Xue F",
+      "Costelloe L",
+      "Argent R"
+    ],
+    "abstract": "Ocular microtremor (OMT) is a high-frequency, low-amplitude involuntary eye movement generated by brainstem activity and has potential as a biomarker for neurological disorders. Progress in OMT measurement has historically been limited by the difficulty of obtaining stable, high-quality recordings, with earlier methods often invasive or technically complex. Recent advances, including the development of the non-invasive iTremor ONE device, now enable reliable and accessible OMT measurement, renewing interest in its role as an indicator of brain function, including in multiple sclerosis (MS). This study assessed the measurement reliability of iTremor ONE and examined factors influencing OMT frequency, alongside an evaluation of its potential relevance in MS. OMT was recorded from both eyes of 132 participants (66 MS, 66 controls). Reliability was assessed using intraclass correlation coefficients (ICCs) and Bland-Altman analysis, and linear mixed-effects models characterised age-related trends and other covariates. OMT measured with iTremor ONE showed excellent reliability (ICC = 0.97) with narrow limits of agreement. Age demonstrated a strong nonlinear association with OMT frequency and was the dominant predictor of variability, while other covariates had minimal influence. A secondary MS-control comparison found no significant overall group difference, though interaction effects suggested lower OMT frequencies in younger MS participants. ROC analysis showed moderate discriminative ability (AUC=0.643), improving slightly in younger adults (AUC=0.657). These findings demonstrate that iTremor ONE provides robust OMT measurements and highlight age as a key determinant. OMT may have value within multimodal biomarker panels for early MS detection.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205068/"
   },
   {
     "pmid": "43177889",
@@ -14991,6 +15078,99 @@
     "abstract": "Living with multiple sclerosis (MS) involves ongoing bodily, emotional, relational and existential challenges. Metaphorical expressions may provide insight into how individuals make sense of illness experiences that are often difficult to articulate through conventional clinical language. Understanding such meanings may support person-centred and humanising nursing care. The aim of this study was to explore the illness experiences of individuals living with MS and the meanings they attribute to these experiences through participant-generated metaphorical expressions, guided by Moustakas' transcendental phenomenological approach. A qualitative phenomenological study informed by Moustakas' approach was conducted with 41 adults living with MS. Participants were recruited using purposive sampling. Face-to-face semi-structured interviews conducted between September and December 2021 began with the question: 'If MS were something, what would it be?' Data were analysed using Moustakas' phenomenological procedures, including epoché, horizonalization, clustering of meaning units, development of textural and structural descriptions and synthesis of the essence of experience. Reporting was guided by COREQ. Participants generated 28 distinct metaphorical expressions, including explicit similes, that revealed four interconnected dimensions of the illness lifeworld: Living in an Unreliable Body, Living Toward an Uncertain Future, Living with an Unchosen Illness and Living Alongside a Persistent Companion. Collectively, these themes illustrated how MS reshaped participants' experiences of embodiment, temporality, agency and relational existence. The essence of living with MS was characterised by the ongoing negotiation of everyday life amid changing bodily capacities, uncertain future possibilities, constrained choices and the persistent presence of illness. Participant-generated metaphorical expressions provided access to the lived meanings of multiple sclerosis and illuminated how individuals understood bodily change, uncertainty, adaptation and continuity in everyday life. Attending to patients' metaphorical expressions may enhance understanding of lived experience and support more person-centred, holistic and humanising approaches to nursing care. Metaphor-based inquiry may offer nurses a meaningful approach to exploring patients' lived experiences. Incorporating metaphor exploration into clinical encounters may strengthen therapeutic communication, support person-centred assessment, and help patients feel that their experiences are recognised, understood and validated. The sensitive exploration and sharing of patients' metaphorical expressions may therefore contribute to more empathetic, individualised and humanising nursing care.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43194442/"
+  },
+  {
+    "pmid": "43204320",
+    "title": "Abstract Supplement: Clinical Manifestations.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Butterbrod E",
+      "van Dam M",
+      "de Vries R",
+      "Jutten R",
+      "van der Putten-Toorenburg A",
+      "van der Flier W",
+      "Sikkes SA"
+    ],
+    "abstract": "High-frequency smartphone-based Ecological Momentary Assessment (EMA) generates granular data that may capture the earliest signs of problems in everyday functioning better than traditional questionnaires. Adaptation of validated instruments to EMA requires balance of scientific and clinical relevance of items. This study evaluated suitability of Instrumental Activities of Daily Living (IADL) items for EMA in individuals with Subjective Cognitive Decline (SCD). Two questionnaires provided potential items: the Amsterdam IADL (A-IADL-Q; 30 items), developed in a memory clinic sample, and the Multiple Sclerosis-IADL (MS-IADL-Q; 50 items), which is based on the A-IADL-Q, but contains additional (technology-based) items and developed for individuals with often subtle cognitive dysfunction. Given the required brevity of EMA measurements, a top eight of best items was established for each of the following criteria using the questionnaires' previous validation studies: 1) Psychometrics, evaluated based on reliability and discriminative ability, 2) Sensitivity to problems in individuals with unimpaired cognitive performance, 3) Suitable task frequency for daily measurement, 4) Clinical relevance (separately for patients, proxies and experts), and 5) Face validity. See Figure 1 for an overview. The most suitable items for EMA use were based on their ranking across criteria, with priority for sensitivity and clinical relevance. No item was in the top eight for all five criteria. Four items reached the top eight for four criteria: \"Using a computer\", \"Managing the household budget\", \"Cooking\" and \"Doing the shopping\" (all criteria except task frequency or face validity), see Figure 2. Two items reached the top eight for three criteria (\"Working\" and \"Carrying out household duties\"; all criteria except face validity and either task frequency or sensitivity). Notably, \"Making appointments\" was in the top 8 for all clinical relevance sources. The extent and variation these items' relevance reflected priority for selection. Thirty items reached the top 8 for two (n = 10) or one (n = 20) criterion. Items reflecting complex tasks recruiting higher-order cognitive functions across a variety of domains of everyday functioning (technological, domestic, organizational, professional) appeared particularly relevant for EMA in SCD. Content evaluation by patients and proxies is important to enhance interpretability of EMA findings and assess alignment with daily experiences.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204320/"
+  },
+  {
+    "pmid": "43204073",
+    "title": "Abstract Supplement: Clinical Manifestations.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Sosa SM",
+      "Rafid M"
+    ],
+    "abstract": "C9orf72 hexanucleotide repeat expansions are a leading genetic cause of frontotemporal dementia and amyotrophic lateral sclerosis, but posterior cortical atrophy (PCA) is a rare and atypical presentation. Diagnostic interpretation is particularly challenging when PCA-like syndromes arise in patients with coexisting neurologic conditions capable of producing cognitive, gait, or imaging abnormalities. We report an unusual case of early-onset PCA due to C9orf72 expansion in a patient with clinically stable relapsing-remitting multiple sclerosis (RRMS) and a concomitant cerebrospinal fluid (CSF) dynamics disorder. Case report. A 44-year-old woman with JC virus seropositivity and RRMS, radiographically and clinically stable on ocrelizumab, developed progressive visuospatial dysfunction, Balint syndrome, cognitive decline (STMS 16/38), and gait apraxia. Examination demonstrated cortical visual perceptual deficits, spasticity with hyperreflexia, and an apractic, wide-based gait. Brain MRI revealed progressive parieto-occipital atrophy, chronic confluent bilateral parietal white matter T2 hyperintensities without active demyelination, and disproportionately enlarged subarachnoid space hydrocephalus (DESH). High-volume lumbar puncture resulted in transient gait improvement. CSF studies showed borderline lymphocytic pleocytosis, mildly elevated protein, abnormal Alzheimer's disease biomarkers (low Aβ42, elevated total tau), and negative infectious (including JC virus PCR), prion (RT-QuIC), and next-generation sequencing studies. FDG-PET, MRI, and CT perfusion supported posterior cortical hypometabolism and CSF dynamics disorder. MR cervical spine identified moderate spinal stenosis at C5-6. Despite cervical decompression for spondylotic myelopathy and ventriculoperitoneal shunt placement for NPH, the patient experienced progressive cognitive, visual, and gait decline. Right parietal lobe biopsy demonstrated diffuse microglial activation with perivascular aggregates, chronic leptomeningeal inflammation, reactive gliosis, and scattered diffuse beta-amyloid plaques without tau pathology, demyelination, neoplasm, or infection. Given continued decline despite management of potentially reversible contributors, whole genome sequencing was pursued and revealed a pathogenic (>100 repeat) C9orf72 hexanucleotide expansion in both the patient and her mother. This case broadens the phenotypic spectrum of C9orf72-associated neurodegeneration to include posterior cortical atrophy and highlights the diagnostic pitfalls posed by coexisting inflammatory and CSF dynamics disorders. Early genetic evaluation should be considered in atypical, progressive PCA presentations, particularly when clinical progression persists despite targeted interventions.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204073/"
+  },
+  {
+    "pmid": "43203980",
+    "title": "Abstract Supplement: Clinical Manifestations.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Alencar Maia Carneiro A",
+      "Freitas MGS",
+      "Botelho CV",
+      "Cavalcante CGU",
+      "Regadas CM",
+      "Iepsen BD",
+      "Frota NAF",
+      "Pitombeira MS"
+    ],
+    "abstract": "The modifiable risk factors for dementia are already well documented, as are those for brain health in Alzheimer's disease, but we still don't know the impact of these factors on cognition in other diseases, such as Multiple Sclerosis (MS). The prevalence of cognitive impairment in MS is 30-45% in the relapsing-remitting (RRMS) form4 and the cognitive domains most commonly affected are processing speed, episodic memory and executive function. This study consisted of a prospective cohort in which patients who met the inclusion criteria were consecutively recruited from September to December 2025 in the neurology department. These patients had a confirmed diagnosis of RRMS, aged between 18 and 50 years and a disease duration of less than or equal to 6 years. Patients with a prior diagnosis of dementia, stroke and decompensated psychiatric disorders were excluded, as well as those who experienced a disease relapse within the last three months. Patient data were collected based on the items of the Brain Care Score A total of 39 patients were included in the study, of whom 26 were female. The mean age was 31.3 years and the mean years of education was 14.1. Cognitive decline was observed in 35.8% of patients, which is consistent with the prevalence reported in the literature. Seven of the fourteen potentially modifiable risk factors for dementia The most frequent risk factors for cognitive decline in our study were overweight/obesity and stress. Further studies with larger populations are needed to clarify which potentially modifiable factors are more associated with a higher risk of cognitive impairment in patients with RRMS.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203980/"
+  },
+  {
+    "pmid": "43203889",
+    "title": "Abstract Supplement: Clinical Manifestations.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Campanholo KR",
+      "Freitas E Silva MS",
+      "Mantovani D",
+      "Duran FL",
+      "Pitombeira MS",
+      "de Souza DG",
+      "Zimmer E",
+      "Coutinho A",
+      "Busatto GF",
+      "Buchpiguel CA",
+      "de Paula Faria D"
+    ],
+    "abstract": "Neurodegenerative disorders involve a progressive decline in cognition, functional abilities, and brain integrity. Cognitive Reserve (CR) is a concept that proposes to mitigate these deficits by supporting compensatory neural mechanisms. This study aims to investigate cognitive performance and residual volumetric connections across brain regions, examining how these are modulated by CR scores across different neurodegenerative disorders. A sample of 211 participants was included in the study (65 Healthy Controls - HC; 42 Mild Cognitive Impairment - MCI; 35 Alzheimer's Disease - AD; 20 long-COVID; 18 Progressive Multiple Sclerosis - PMS; and 31 Relapsing-Remitting Multiple Sclerosis - RRMS). All participants underwent cognitive assessment and Magnetic Resonance Imaging. A cognition score was calculated as the mean z-score of neuropsychological tasks. Brain volume (FreeSurfer/neuroComBat) was normalized to total intracranial volume. CR score was quantified using education and occupational complexity. Statistical analysis employed Robust Generalized Linear Models. Structural covariance networks were estimated using Spearman correlations with volumetric residuals, a robust linear model controlling for age, sex, total intracranial volume, and CR as a modulating variable was used. CR predicted cognitive performance across the cohort (p = 0.002); however, the CR moderating effect across groups showed significance only for PMS (p < 0.001). Whole-brain volume did not show a CR moderation effect (p = 0.213); nevertheless, CR may explain part of inter-regional structural covariance (AD = 22; MCI = 32; Controls = 42; long-COVID = 3; RRMS = 22; and PMS = 41 connections). For controls, higher CR was associated with less widespread connections. In MCI and AD, CR-related covariance is reduced and spatially constrained, indicating limited compensatory capacity as neurodegeneration advances. In multiple sclerosis, distinct covariance patterns between relapsing-remitting and progressive forms suggest that CR differentially modulates network disruption depending on disease course. The intermediate pattern observed in long-COVID supports a heterogeneous CR-mediated reorganization rather than a uniform network breakdown. CR is a critical modulator of cognitive performance and brain network integrity. While higher CR supports large-scale integration in healthy aging, this compensatory capacity diminishes as neurodegenerative conditions progress, particularly in disease such as AD and PMS. Structural covariance networks can be sensitive to brain resilience, revealing how CR maintains neural connectivity despite loss of brain structural integrity.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203889/"
+  },
+  {
+    "pmid": "43203561",
+    "title": "Abstract Supplement: Clinical Manifestations.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Coronel SI",
+      "Rizer S",
+      "Facchetti T",
+      "Marder K",
+      "Joyce J",
+      "Fernandez E",
+      "Mach A",
+      "Jahyeri K",
+      "Rosser M",
+      "Cosentino S"
+    ],
+    "abstract": "Postmenopausal women account for over 60% of individuals with Alzheimer's disease and related dementias(ADRD), a disparity only partly explained by longer lifespan. Estrogen is thought to be neuroprotective. Its decline after menopause may increase cognitive risk. Hormone replacement therapy(HRT) is used to treat menopausal symptoms, but its cognitive effects remain unclear. Some observational studies support a \"critical window\", suggesting cognitive benefits when HRT is initiated during perimenopause or early postmenopause. This study examined association between timing of HRT initiation in relation to menopause and digital cognitive performance in postmenopausal women. The analytic sample included 58 postmenopausal women from the Integrated Women's Health Center and Nurse Practitioner's Group at Columbia University Medical Center(mean age = 62.5±9.4 years; mean education = 17.1±9.4 years; 72% White). Participants completed the Core Cognitive Evaluation(CCE), which yields a total score(range 0-5) derived from three-word recall and clock-drawing tasks. A continuous 100-point clock score assessing multidomain cognitive functioning was also analyzed. Age at menopause and HRT initiation were collected through a Women's Health Survey. HRT timing was defined as the interval between menopause and HRT initiation, with lower values indicating earlier initiation. Linear regression models examined associations between timing of HRT initiation and cognitive outcomes, adjusting for age, education, menopause age, and HRT duration. Cognitive status of the cohort was assessed by total CCE score, where 1.7% were impaired (score 0-1), 22.4% were borderline (score 2-3) and 75.8% were normal (score 4-5). The overall regression model predicting the 100-point clock score was significant (F = 2.3, p = .048). However, HRT initiation timing was not independently associated with either the 100-point clock score (p = .207) or total CCE score (p = .150). Separate stratified analyses including only current HRT users (n = 42) or excluding participants with history of stroke or multiple sclerosis (n = 5) did not alter results. In this cohort, timing of HRT initiation was not associated with cognitive screening performance. These null findings may reflect the cross-sectional design of the study, variability in age at time of testing and years since menopause, and limited sample size. Larger longitudinal studies and attention to specific type of HRT are needed to clarify the impact of HRT timing on cognitive outcomes in postmenopausal women.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203561/"
   },
   {
     "pmid": "42983836",
@@ -18191,5 +18371,34 @@
     "abstract": "Multiple sclerosis (MS) is an autoimmune disease characterized by demyelination and neurodegeneration in the central nervous system (CNS). Experimental autoimmune encephalomyelitis (EAE), a widely used animal model of MS, provides an important platform for investigating the mechanisms underlying neuroinflammation. The interleukin-33 (IL-33)/ST2 signaling pathway exerts context-dependent effects in MS and EAE, contributing to both immunoregulation and inflammatory responses. Upon release from damaged CNS-resident cells, IL-33 engages membrane-bound ST2 (ST2L) and modulates innate and adaptive immunity. Its protective effects include regulatory T-cell expansion, type 2 immune polarization, and modulation of microglial and astrocytic functions, whereas under certain conditions, it may amplify inflammation. These divergent effects may reflect the interplay among tissue dynamics, IL-33 exposure, receptor regulation, and the local immune microenvironment. This review integrates current evidence on the dual functions of IL-33/ST2 signaling and proposes a spatiotemporal-exposure-microenvironment model to explain its context-dependent effects. This framework provides a mechanistic perspective for understanding the heterogeneity of IL-33/ST2 signaling and may inform future investigations into its therapeutic potential in MS.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43195582/"
+  },
+  {
+    "pmid": "43203042",
+    "title": "Cross-cultural adaptation, validity, and reliability of the Multiple Sclerosis Quality of Life Questionnaire-27 (MS-QLQ27) in the Turkish population: a cross-sectional study.",
+    "date": "2026",
+    "journal": "Sao Paulo medical journal = Revista paulista de medicina",
+    "authors": [
+      "Odabas FO",
+      "Özgüncü C"
+    ],
+    "abstract": "Multiple sclerosis (MS) significantly impacts patients' quality of life. Contemporary MS burdens, including specific treatment side effects and occupational challenges, require comprehensive and sensitive assessment tools. To evaluate the cross-cultural adaptation, structural validity, and reliability of the Multiple Sclerosis Quality of Life Questionnaire-27 (MS-QLQ27) in the Turkish-speaking population. A bicentric, cross-sectional, observational study conducted at the neurology outpatient clinics of Konya City Hospital and Selçuk University Faculty of Medicine, Konya, Türkiye. The MS-QLQ27 was translated and culturally adapted (MS-QLQ27-TR). A convenience sample of 155 patients with MS was analyzed. Construct validity was assessed utilizing Exploratory and Confirmatory Factor Analyses. Internal consistency and test-retest reliability (n = 113) were evaluated. Convergent validity was tested against the EDSS and SF-36 components. Factor analysis revealed a 27-item, 3-factor structure (Motor, Cognitive/Somatic, Psychosocial) explaining 57.39% of the total variance, with good model fit. Internal consistency was excellent (Total Cronbach's α = 0.962). Test-retest reliability demonstrated high temporal stability (ICC = 0.987). The scale exhibited strong convergent validity with EDSS (r = 0.598) and SF-36. Notably, known-groups analysis captured the psychological \"response shift\" phenomenon in advanced disability stages. The MS-QLQ27-TR is a highly reliable, valid, and multidimensional self-report instrument. It demonstrates exceptional clinical sensitivity to both the physical and psychosocial burdens of Turkish patients with MS across varying disability levels.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203042/"
+  },
+  {
+    "pmid": "43201710",
+    "title": "Implementing digital twin-enabled neuroinformatics for multiple sclerosis within a translational learning health system.",
+    "date": "2026",
+    "journal": "Journal of clinical and translational science",
+    "authors": [
+      "Bailey C",
+      "Lienemann L",
+      "Hartman E",
+      "Arcot Jayagopal L",
+      "Rizzo M"
+    ],
+    "abstract": "This Special Communication outlines a pragmatic, governance-aware schema for implementing digital twins (DTs) within a Learning Health System (LHS) and a companion Learning Research System (LRS), using multiple sclerosis (MS) as a translational model. Within the LHS, routine clinical data are transformed into actionable insights, while the LRS extends this process to discovery and iterative improvement. The NEurOinformatics Network (NEON) initiative initiated a DT framework for MS as a foundation for AI-enabled precision neurology. The DT integrates multimodal longitudinal data, including electronic health records, MRI, biomarkers, digital behavioral metrics, and registry datasets to model disease trajectories and guide individualized care. Synthetic data augment underrepresented cohorts, improving representativeness while safeguarding privacy. NEON's multi-phase roadmap spans ideation through early clinical translation. Integrated within the Great Plains Institutional Development Award (GP IDeA) Clinical and Translational Research Network, the project advances data infrastructure, workforce development, and AI-driven translational science across IDeA states. Emerging insights highlight the importance of team science and institution-wide collaboration, while addressing barriers related to interoperability, digital biomarker validation, and limited AI workforce capacity. Collectively, this work positions DTs as scalable and generalizable assets for precision neurology within LHS and LRS environments.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201710/"
   }
 ]

@@ -1,5 +1,142 @@
 [
   {
+    "nct_id": "NCT07211633",
+    "title": "A Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety, Radiological and Clinical Effects of Subcutaneous Ublituximab in Participants With Relapsing Multiple Sclerosis (RMS)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-07-09",
+    "last_update": "2026-12-17",
+    "interventions": [
+      "Ublituximab",
+      "Ublituximab"
+    ],
+    "summary": "The purpose of this study is to assess the pharmacokinetics of ublituximab when administered subcutaneously (SC) compared to intravenous (IV) administration in participants with RMS.",
+    "url": "https://clinicaltrials.gov/study/NCT07211633"
+  },
+  {
+    "nct_id": "NCT07220252",
+    "title": "Study to Assess Effects of Ublituximab in Pediatric Participants With Relapsing Forms of Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE2",
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-07-01",
+    "last_update": "2026-12-17",
+    "interventions": [
+      "Ublituximab",
+      "Placebo",
+      "Placebo",
+      "Fingolimod"
+    ],
+    "summary": "The primary purpose of this study is to evaluate the pharmacokinetics (PK) and pharmacodynamics (PD) of ublituximab in participants ages 10 to less than (\\<)18 years and body weight greater than or equal to (≥)25 kilograms (kg) to less than or equal to (≤)40 kg with RMS (Part A) and to evaluate the non-inferiority of ublituximab compared with fingolimod in pediatric RMS participants with body weight ≥ 25 kg (Part B). The study will further evaluate long-term safety and efficacy of ublituximab in RMS in pediatric participants during its extension period (Part C).",
+    "url": "https://clinicaltrials.gov/study/NCT07220252"
+  },
+  {
+    "nct_id": "NCT07503873",
+    "title": "A Study to Evaluate Pharmacokinetics (PK) and Safety of Subcutaneous (SC) Ublituximab Administered at Various Injection Sites and Relative Bioavailability Via Autoinjector (AI) Versus Syringe Subcutaneously in Participants With Multiple Sclerosis (MS)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-04-01",
+    "last_update": "2026-12-17",
+    "interventions": [
+      "Ublituximab",
+      "Ublituximab",
+      "Prefilled pen"
+    ],
+    "summary": "The purpose of this study is to evaluate the PK and safety of ublituximab SC at different sites of administration and relative bioavailability of ublituximab SC administered with a prefilled pen versus syringe.",
+    "url": "https://clinicaltrials.gov/study/NCT07503873"
+  },
+  {
+    "nct_id": "NCT05877963",
+    "title": "Study to Evaluate Safety, Efficacy and Pharmacokinetics (PK) of a Modified Regimen of Ublituximab",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2023-06-13",
+    "last_update": "2026-12-17",
+    "interventions": [
+      "Ublituximab",
+      "Placebo"
+    ],
+    "summary": "The primary purpose of this phase 3b study is to assess the efficacy of a modified regimen of ublituximab in participants with relapsing multiple sclerosis (RMS) as measured by T1 Gadolinium (Gd)-enhancing lesions in Part A; PK in Part B along with efficacy of ublituximab as measured by T1 Gd-enhancing lesions in participants who had a suboptimal experience on prior anti-CD20 therapy in Part C. The study consists of 3 parts: Part A is single-armed and open-label, Part B is randomized, double-blind, placebo-controlled, and Part C is single-armed and open-label.",
+    "url": "https://clinicaltrials.gov/study/NCT05877963"
+  },
+  {
+    "nct_id": "NCT06433765",
+    "title": "A Study Evaluating the Effect of BRIUMVI® (Ublituximab) on Pregnancy and Infant Outcomes in Participants With Multiple Sclerosis (MS)",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2024-06-01",
+    "last_update": "2026-12-17",
+    "interventions": [
+      "No intervention"
+    ],
+    "summary": "The primary objective of the study is to compare the prevalence rate of major congenital malformations (MCM) between 2 cohorts of pregnant participants with MS who are exposed to BRIUMVI® and who are unexposed to BRIUMVI®.",
+    "url": "https://clinicaltrials.gov/study/NCT06433765"
+  },
+  {
+    "nct_id": "NCT06210581",
+    "title": "The Effects of Internet-Based and Supervised Exercise Programs in People With Multiple Sclerosis",
+    "status": "COMPLETED",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2023-01-29",
+    "last_update": "2026-12-17",
+    "interventions": [
+      "Supervised Exercise Program Group",
+      "Internet Based Exercise Program Group"
+    ],
+    "summary": "The main aim of this study is resarch and compare the effects of supervised exercise programs and internet-based exercise programs, which have started to benefit from their effects in recent years, known for not requiring conditions such as transportation distance, cost and time, on motor disorders and quality of life in people with multiple sclerosis (MS). This study conducting for develop a new perspective on conventional physiotherapy and rehabilitation practices. Our study will be performed in people with MS with a high EDSS score, is seen as an important contribution for the literature.",
+    "url": "https://clinicaltrials.gov/study/NCT06210581"
+  },
+  {
+    "nct_id": "NCT04458051",
+    "title": "Primary Progressive Multiple Sclerosis (PPMS) Study of Bruton's Tyrosine Kinase (BTK) Inhibitor Tolebrutinib (SAR442168) (PERSEUS)",
+    "status": "COMPLETED",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2020-08-13",
+    "last_update": "2026-12-17",
+    "interventions": [
+      "Tolebrutinib",
+      "Placebo"
+    ],
+    "summary": "The primary objective of the study was to determine the efficacy of SAR442168 compared to placebo in delaying disability progression in primary progressive multiple sclerosis (PPMS).\n\nThe secondary objectives of the study were to evaluate the efficacy of SAR442168 compared to placebo on clinical endpoints, magnetic resonance imaging (MRI) lesions, cognitive performance, physical function, and quality of life, to evaluate safety and tolerability of SAR442168, to evaluate population pharmacokinetics (PK) of SAR442168 in PPMS and its relationship to efficacy and safety and to evaluate pharmacodynamics of SAR442168.",
+    "url": "https://clinicaltrials.gov/study/NCT04458051"
+  },
+  {
+    "nct_id": "NCT06986278",
+    "title": "tdCS Combined With Treadmill Training in Patients With Multiple Sclerosis",
+    "status": "COMPLETED",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-05-26",
+    "last_update": "2026-12-17",
+    "interventions": [
+      "tDCS",
+      "shamtDCS"
+    ],
+    "summary": "This clinical trial aims to evaluate the therapeutic effectiveness of transcranial direct current stimulation (tDCS), a non-invasive technique that modulates cortical excitability, in combination with gait training in patients with multiple sclerosis (MS). The study focuses on improving balance and walking ability, which are commonly impaired in this population. A randomized, triple-blind, controlled design will be used, comparing an active tDCS group with a sham stimulation group, both receiving the same gait training protocol. Outcomes will include functional and clinical measures related to mobility, balance, and fatigue. The project builds on previous meta-analytical evidence suggesting positive effects of tDCS in MS and aims to confirm these findings using an optimized stimulation protocol.",
+    "url": "https://clinicaltrials.gov/study/NCT06986278"
+  },
+  {
     "nct_id": "NCT04586010",
     "title": "A Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared With Teriflunomide in Relapsing Multiple Sclerosis (RMS)",
     "status": "ACTIVE_NOT_RECRUITING",
@@ -153,6 +290,41 @@
     "url": "https://clinicaltrials.gov/study/NCT03586986"
   },
   {
+    "nct_id": "NCT05920018",
+    "title": "Effects of a Combined Supplementation of Conjugated Linoleic Acid (CLA) and Probiotics (Vivomixx®) as add-on to a First-line Immunotherapy in Relapsing-remitting Multiple Sclerosis",
+    "status": "COMPLETED",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2023-10-02",
+    "last_update": "2026-12-16",
+    "interventions": [
+      "Vivomixx®",
+      "Conjugated linoleic acid (CLA/Tonalin® FFA 80)",
+      "Maltose placebo",
+      "Sunflower oil placebo"
+    ],
+    "summary": "The goal of this randomized, double-blind, placebo-controlled multicenter study is to investigate whether the combination of food supplementation with Tonalin® and specific probiotics is a safe and effective add-on to first-line disease modifying treatment (DMT, interferon-beta derivatives as well as glatirameracetate and other glatirameroids) in relapsing remitting MS (RRMS).\n\n100 patients will be randomly assigned in a 1:1 ratio to receive either both food supplements for 48 weeks or to receive placebo in addition to their established first-line disease modifying treatment (DMT). The two randomized groups will be compared concerning the change in volume of T2-weighted hyperintense lesions from baseline to 48 weeks.",
+    "url": "https://clinicaltrials.gov/study/NCT05920018"
+  },
+  {
+    "nct_id": "NCT07998042",
+    "title": "Whole-Body Vibration as Adjunct Therapy in Multiple Sclerosis",
+    "status": "COMPLETED",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-12-03",
+    "last_update": "2026-12-16",
+    "interventions": [
+      "Whole-Body Vibration (WBV)"
+    ],
+    "summary": "This study examined whether adding whole-body vibration to usual care improved walking endurance, leg strength, balance and fatigue in adults with multiple sclerosis. Participants were randomly assigned to continue usual care alone or to receive supervised vibration sessions alongside usual care twice a week for four weeks. Assessments took place before treatment and at the end of week 4.",
+    "url": "https://clinicaltrials.gov/study/NCT07998042"
+  },
+  {
     "nct_id": "NCT00001532",
     "title": "Role of Genetic Factors in the Development of Lung Disease",
     "status": "RECRUITING",
@@ -277,6 +449,41 @@
     ],
     "summary": "This is an early phase safety evaluation of the use of oral extended release (OER) glibenclamide, which is otherwise known as glyburide, for use as a treatment for neurologic pain in people with multiple sclerosis. Patients will receive medication to assess safety and tolerability.",
     "url": "https://clinicaltrials.gov/study/NCT07221799"
+  },
+  {
+    "nct_id": "NCT07968558",
+    "title": "The Effect of m-LSVT BIG and Pilates Training on Cognitive Status, Physical Performance, and Proprioception in Individuals With Multiple Sclerosis",
+    "status": "COMPLETED",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-03-31",
+    "last_update": "2026-12-15",
+    "interventions": [
+      "Exercise- LSVT-BIG",
+      "Exercise- Pilates"
+    ],
+    "summary": "Multiple sclerosis (MS) is a chronic, demyelinating, and neurodegenerative disease of the central nervous system that profoundly affects the physical, cognitive, and social lives of individuals. Early onset, progressive course, and long survival time lead to significant limitations in daily living activities. While drug treatments play a significant role in symptom control, the complementary effect of physiotherapy and rehabilitation-based exercise programs is becoming increasingly important in MS management. Exercise-based approaches improve quality of life by demonstrating positive effects on muscle strength, balance, mobility, aerobic capacity, and cognitive functions. In this context, methods such as Pilates and Lee Silverman Voice Treatment-BIG (LSVT-BIG) are noteworthy. Pilates is an exercise method that strengthens trunk stabilization, increases flexibility and endurance, improves postural control, and can be safely applied in neurological diseases. LSVT-BIG, on the other hand, focuses on high-amplitude, intense, and repetitive movements, providing beneficial effects on motor performance and gait. Developed due to the challenges of the standard protocol, the modified LSVT-BIG (m-LSVT-BIG) program offers a more practical intervention option by combining clinical and home applications.\n\nThis project aims to comparatively examine the effects of modified LSVT-BIG and Pilates training on cognitive status, physical performance, and proprioception in individuals with MS.",
+    "url": "https://clinicaltrials.gov/study/NCT07968558"
+  },
+  {
+    "nct_id": "NCT06408259",
+    "title": "Study to Evaluate the Effectiveness and Safety of Ozanimod Compared to Fingolimod in Children and Adolescents With Relapsing Remitting Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-04-08",
+    "last_update": "2026-12-15",
+    "interventions": [
+      "Ozanimod",
+      "Fingolimod",
+      "Placebo"
+    ],
+    "summary": "The purpose of this study is to evaluate the effectiveness, safety, tolerability, drug levels and drug effects of ozanimod compared to fingolimod in children and adolescents with relapsing remitting multiple sclerosis (RRMS).",
+    "url": "https://clinicaltrials.gov/study/NCT06408259"
   },
   {
     "nct_id": "NCT06053749",
@@ -1331,40 +1538,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06083753"
   },
   {
-    "nct_id": "NCT07211633",
-    "title": "A Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety, Radiological and Clinical Effects of Subcutaneous Ublituximab in Participants With Relapsing Multiple Sclerosis (RMS)",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-07-09",
-    "last_update": "2026-12-02",
-    "interventions": [
-      "Ublituximab",
-      "Ublituximab"
-    ],
-    "summary": "The purpose of this study is to assess the pharmacokinetics of ublituximab when administered subcutaneously (SC) compared to intravenous (IV) administration in participants with RMS.",
-    "url": "https://clinicaltrials.gov/study/NCT07211633"
-  },
-  {
-    "nct_id": "NCT07968558",
-    "title": "The Effect of m-LSVT BIG and Pilates Training on Cognitive Status, Physical Performance, and Proprioception in Individuals With Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-03-31",
-    "last_update": "2026-12-02",
-    "interventions": [
-      "Exercise- LSVT-BIG",
-      "Exercise- Pilates"
-    ],
-    "summary": "Multiple sclerosis (MS) is a chronic, demyelinating, and neurodegenerative disease of the central nervous system that profoundly affects the physical, cognitive, and social lives of individuals. Early onset, progressive course, and long survival time lead to significant limitations in daily living activities. While drug treatments play a significant role in symptom control, the complementary effect of physiotherapy and rehabilitation-based exercise programs is becoming increasingly important in MS management. Exercise-based approaches improve quality of life by demonstrating positive effects on muscle strength, balance, mobility, aerobic capacity, and cognitive functions. In this context, methods such as Pilates and Lee Silverman Voice Treatment-BIG (LSVT-BIG) are noteworthy. Pilates is an exercise method that strengthens trunk stabilization, increases flexibility and endurance, improves postural control, and can be safely applied in neurological diseases. LSVT-BIG, on the other hand, focuses on high-amplitude, intense, and repetitive movements, providing beneficial effects on motor performance and gait. Developed due to the challenges of the standard protocol, the modified LSVT-BIG (m-LSVT-BIG) program offers a more practical intervention option by combining clinical and home applications.\n\nThis project aims to comparatively examine the effects of modified LSVT-BIG and Pilates training on cognitive status, physical performance, and proprioception in individuals with MS.",
-    "url": "https://clinicaltrials.gov/study/NCT07968558"
-  },
-  {
     "nct_id": "NCT07673354",
     "title": "Home-based Spinal Cord Stimulation for Hand & Arm Function in MS",
     "status": "ENROLLING_BY_INVITATION",
@@ -1897,44 +2070,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07067463"
   },
   {
-    "nct_id": "NCT07220252",
-    "title": "Study to Assess Effects of Ublituximab in Pediatric Participants With Relapsing Forms of Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE2",
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-07-01",
-    "last_update": "2026-11-24",
-    "interventions": [
-      "Ublituximab",
-      "Placebo",
-      "Placebo",
-      "Fingolimod"
-    ],
-    "summary": "The primary purpose of this study is to evaluate the pharmacokinetics (PK) and pharmacodynamics (PD) of ublituximab in participants ages 10 to less than (\\<)18 years and body weight greater than or equal to (≥)25 kilograms (kg) to less than or equal to (≤)40 kg with RMS (Part A) and to evaluate the non-inferiority of ublituximab compared with fingolimod in pediatric RMS participants with body weight ≥ 25 kg (Part B). The study will further evaluate long-term safety and efficacy of ublituximab in RMS in pediatric participants during its extension period (Part C).",
-    "url": "https://clinicaltrials.gov/study/NCT07220252"
-  },
-  {
-    "nct_id": "NCT07503873",
-    "title": "A Study to Evaluate Pharmacokinetics (PK) and Safety of Subcutaneous (SC) Ublituximab Administered at Various Injection Sites and Relative Bioavailability Via Autoinjector (AI) Versus Syringe Subcutaneously in Participants With Multiple Sclerosis (MS)",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-04-01",
-    "last_update": "2026-11-24",
-    "interventions": [
-      "Ublituximab",
-      "Ublituximab",
-      "Prefilled pen"
-    ],
-    "summary": "The purpose of this study is to evaluate the PK and safety of ublituximab SC at different sites of administration and relative bioavailability of ublituximab SC administered with a prefilled pen versus syringe.",
-    "url": "https://clinicaltrials.gov/study/NCT07503873"
-  },
-  {
     "nct_id": "NCT07956247",
     "title": "McArdle Sign Study",
     "status": "ENROLLING_BY_INVITATION",
@@ -2012,23 +2147,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07731659"
   },
   {
-    "nct_id": "NCT05877963",
-    "title": "Study to Evaluate Safety, Efficacy and Pharmacokinetics (PK) of a Modified Regimen of Ublituximab",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2023-06-13",
-    "last_update": "2026-11-24",
-    "interventions": [
-      "Ublituximab",
-      "Placebo"
-    ],
-    "summary": "The primary purpose of this phase 3b study is to assess the efficacy of a modified regimen of ublituximab in participants with relapsing multiple sclerosis (RMS) as measured by T1 Gadolinium (Gd)-enhancing lesions in Part A; PK in Part B along with efficacy of ublituximab as measured by T1 Gd-enhancing lesions in participants who had a suboptimal experience on prior anti-CD20 therapy in Part C. The study consists of 3 parts: Part A is single-armed and open-label, Part B is randomized, double-blind, placebo-controlled, and Part C is single-armed and open-label.",
-    "url": "https://clinicaltrials.gov/study/NCT05877963"
-  },
-  {
     "nct_id": "NCT07738120",
     "title": "Immersive Virtual Reality and Exercise Programs in Multiple Sclerosis: ExeRVIEM III",
     "status": "COMPLETED",
@@ -2044,20 +2162,6 @@
     ],
     "summary": "TITLE: Immersive Virtual Reality and Exercise Programs in Multiple Sclerosis: ExeRVIEM III. INTRODUCTION: Multiple sclerosis (MS) is a chronic neuroimmunological and degenerative disease characterized by demyelination within the central nervous system. Its clinical course involves motor impairment, sensory disturbances, cognitive dysfunction, and a progressive decline in functional independence. MS is one of the leading causes of non-traumatic disability in young adults. This highlights the considerable impact of the disease, both in terms of healthcare burden and healthcare expenditure. Within this context, therapeutic exercise has evolved from being considered potentially harmful to being recognized as a safe and effective intervention capable of improving gait, balance, cardiorespiratory fitness, fatigue, and quality of life in people with MS. A model has been proposed for prescribing and progressing exercise at different stages of MS: passive range-of-motion exercises designed for patients with the most severe symptoms, a second stage incorporating active muscle-strengthening exercises, and finally, integrated exercise programs that incorporate strength, endurance, balance, and coordination training. Evidence from systematic reviews and meta-analyses shows that structured exercise (including high-intensity protocols when performed under supervision) is safe and can improve functional outcomes. Our ExeRVIEM III project (Physiotherapy program with High-Intensity Exercise Program and Immersive Virtual Reality in Multiple Sclerosis) represents a novel strategy to facilitate rehabilitation exercise programs using head-mounted virtual reality displays. HYPOTHESIS: The ExeRVIEM III project, based on training physical function in people with MS, is feasible and safe, and could have a potential clinical impact in the motor and cognitive domains, as well as applicability in community settings, such as patient associations. GENERAL OBJECTIVES: 1.1 To design and implement an ExeRVIEM III exercise program/protocol for people with MS. 1.2 To evaluate the safety of the high-intensity virtual reality exercise program. SPECIFIC OBJECTIVES: 2.1 To analyze the possible changes in disability, functional variables, cognitive domains and biomarkers in the short and medium term in people who attend a patient association and carry out the ExeRVIEM III exercise program for people with MS. METHODOLOGY: A randomized controlled trial, double-arm (experimental and control group) study will be conducted at a patient association (Santiago de Compostela, Spain). The intervention will consist of an 6-month supervised virtual rehabilitation program, with two weekly sessions on alternate days, in addition to the standard rehabilitation prescribed by the patient association clinical team (physiotherapy, occupational therapy, and cognitive training sessions). An inmersive virtual reality (IVR) body combat exercise videogame will be used, administered via a virtual reality headset. In accordance with clinical guidelines for IVR, sessions will be intentionally brief (10 minutes) to minimize cybersickness and excessive fatigue. Assessments will be conducted at baseline (week 0) and immediately after the intervention (week 24). Demographic and clinical data will also be collected, including sex, age, comorbidities, disease duration, MS subtype, and pharmacological treatment. Assessments will be conducted at the patient association and in the Neurology Department of the referral hospital. Feasibility, safety, strength parameters, dual-task performance and fatigue levels assessments will be performed at the patient association by physiotherapists, while the remaining assessments will be completed at the hospital by a neurologist specializing in MS. The content of the assessments will be: Patient characteristics that will include data on age, sex, years since diagnosis, MS subtype, and pharmacological treatment. Feasibility: Number of virtual sessions attended by each participant (adherence rate via registration sheet). Rate Perceived Effort using the modified Borg scale, which measures the level of perceived exertion on a scale of 0 to 10 from no effort to maximum effort. Safety: adverse events using the Simulator Sickness Questionnaire (SSQ).Strength parameters using Five times sit to stand test (FTSST) and handgrip test. Functional mobility will be assessed using Timed and Go test (TUG) and with dual task performance using TUG-cog. Level of fatigue using the Fatigue Severity Scale (FSS). Level of disability: using the Expanded Disability Status Scale (EDSS).Gait will be evaluated using the 25Foot Walk Test (25FWT). Manual dexterity will be assessed using 9-Hole Peg Test (9HPT). Cognitive domains evaluated by the Symbol Digit Modalities Test (SDMT)Axonal injury biomarker evaluated by Neurofilament light chain (sNfL) concentrations.",
     "url": "https://clinicaltrials.gov/study/NCT07738120"
-  },
-  {
-    "nct_id": "NCT06433765",
-    "title": "A Study Evaluating the Effect of BRIUMVI® (Ublituximab) on Pregnancy and Infant Outcomes in Participants With Multiple Sclerosis (MS)",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2024-06-01",
-    "last_update": "2026-11-24",
-    "interventions": [
-      "No intervention"
-    ],
-    "summary": "The primary objective of the study is to compare the prevalence rate of major congenital malformations (MCM) between 2 cohorts of pregnant participants with MS who are exposed to BRIUMVI® and who are unexposed to BRIUMVI®.",
-    "url": "https://clinicaltrials.gov/study/NCT06433765"
   },
   {
     "nct_id": "NCT07616050",
@@ -5802,23 +5906,6 @@
     "url": "https://clinicaltrials.gov/study/NCT05958381"
   },
   {
-    "nct_id": "NCT06210581",
-    "title": "The Effects of Internet-Based and Supervised Exercise Programs in People With Multiple Sclerosis",
-    "status": "COMPLETED",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2023-05-29",
-    "last_update": "2026-09-15",
-    "interventions": [
-      "Supervised Exercise Program Group",
-      "Internet Based Exercise Program Group"
-    ],
-    "summary": "The main aim of this study is resarch and compare the effects of supervised exercise programs and internet-based exercise programs, which have started to benefit from their effects in recent years, known for not requiring conditions such as transportation distance, cost and time, on motor disorders and quality of life in people with multiple sclerosis (MS). This study conducting for develop a new perspective on conventional physiotherapy and rehabilitation practices. Our study will be performed in people with MS with a high EDSS score, is seen as an important contribution for the literature.",
-    "url": "https://clinicaltrials.gov/study/NCT06210581"
-  },
-  {
     "nct_id": "NCT06261489",
     "title": "Cannabis (THC vs. CBD) in Multiple Sclerosis",
     "status": "RECRUITING",
@@ -6040,24 +6127,6 @@
     ],
     "summary": "Fatigability is one of the most prevalent disorder in MS followed by walking, balance and cognitive disorders.\n\nHowever, there are few experimental studies on the effects of fatigability on balance and gait hampering the knowledge of causal fatigue-related changes of walking, balance and cognition. Nowadays, instrumented systems such as wearable devices and optoelectronic systems are available and can be used to provide quantitative and objective indexes useful to monitor the changes of gait parameters during a fatiguing performance. (Moreover), instrumented assessment of patients' performances in dual task paradigms can reveal the possible impact of fatigability on cognitive functions. So far, high intensity functional training has been already used in MS to reduce fatigability. However, the true impact of reduced fatigability on walking, balance and cognition has not been assessed after a fatiguing task making impossible to understand the real impact of treatments focusing on fatigability on these functions.\n\nThus, the aims of the present proposal are to assess the: 1) the acute effect of experimentally induced motor fatigability on walking, balance and cognitive functions using an objective instrumented assessment before, during, and after an overground fatiguing walking test. 2) to investigate the effect of high intensity multimodal functional training to improve motor and cognitive disorders.",
     "url": "https://clinicaltrials.gov/study/NCT06219304"
-  },
-  {
-    "nct_id": "NCT06408259",
-    "title": "Study to Evaluate the Effectiveness and Safety of Ozanimod Compared to Fingolimod in Children and Adolescents With Relapsing Remitting Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-04-08",
-    "last_update": "2026-09-10",
-    "interventions": [
-      "Ozanimod",
-      "Fingolimod",
-      "Placebo"
-    ],
-    "summary": "The purpose of this study is to evaluate the effectiveness, safety, tolerability, drug levels and drug effects of ozanimod compared to fingolimod in children and adolescents with relapsing remitting multiple sclerosis (RRMS).",
-    "url": "https://clinicaltrials.gov/study/NCT06408259"
   },
   {
     "nct_id": "NCT07240649",
@@ -14023,23 +14092,6 @@
     "url": "https://clinicaltrials.gov/study/NCT04306939"
   },
   {
-    "nct_id": "NCT04458051",
-    "title": "Primary Progressive Multiple Sclerosis (PPMS) Study of Bruton's Tyrosine Kinase (BTK) Inhibitor Tolebrutinib (SAR442168) (PERSEUS)",
-    "status": "COMPLETED",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2020-08-13",
-    "last_update": "2026-01-07",
-    "interventions": [
-      "Tolebrutinib",
-      "Placebo"
-    ],
-    "summary": "Primary Objective:\n\nTo determine the efficacy of SAR442168 compared to placebo in delaying disability progression in primary progressive multiple sclerosis (PPMS)\n\nSecondary Objectives:\n\nTo evaluate efficacy of SAR442168 compared to placebo on clinical endpoints, magnetic resonance imaging (MRI) lesions, cognitive performance, physical function, and quality of life To evaluate safety and tolerability of SAR442168 To evaluate population pharmacokinetics (PK) of SAR442168 in PPMS and its relationship to efficacy and safety To evaluate pharmacodynamics of SAR442168",
-    "url": "https://clinicaltrials.gov/study/NCT04458051"
-  },
-  {
     "nct_id": "NCT06583967",
     "title": "The Effect of Aerobic Exercise on an Elliptical Trainer Versus a Treadmill, in People With Multiple Sclerosis",
     "status": "COMPLETED",
@@ -18186,23 +18238,6 @@
     "interventions": [],
     "summary": "This study aims to evaluate a questionnaire used by a specialized nurse to help manage relapses in people with multiple sclerosis (MS). The questionnaire is completed during a phone call when the patient reports new or worsening symptoms. It helps the nurse decide whether further tests or treatments are needed, based on a protocol developed with a neurologist. The goal is to improve how quickly and effectively patients receive care during a relapse. The study will include 10 adult patients with active forms of MS over a two-month period.",
     "url": "https://clinicaltrials.gov/study/NCT06994026"
-  },
-  {
-    "nct_id": "NCT06986278",
-    "title": "tdCS Combined With Treadmill Training in Patients With Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-05-26",
-    "last_update": "2025-05-29",
-    "interventions": [
-      "tDCS",
-      "shamtDCS"
-    ],
-    "summary": "This clinical trial aims to evaluate the therapeutic effectiveness of transcranial direct current stimulation (tDCS), a non-invasive technique that modulates cortical excitability, in combination with gait training in patients with multiple sclerosis (MS). The study focuses on improving balance and walking ability, which are commonly impaired in this population. A randomized, triple-blind, controlled design will be used, comparing an active tDCS group with a sham stimulation group, both receiving the same gait training protocol. Outcomes will include functional and clinical measures related to mobility, balance, and fatigue. The project builds on previous meta-analytical evidence suggesting positive effects of tDCS in MS and aims to confirm these findings using an optimized stimulation protocol.",
-    "url": "https://clinicaltrials.gov/study/NCT06986278"
   },
   {
     "nct_id": "NCT06256159",
@@ -24266,25 +24301,6 @@
     ],
     "summary": "Progressive MS remains the most difficult therapeutic challenge. Remyelination is a promising therapeutic strategy but an effective pharmacologic intervention remains elusive. Remote ischemic conditioning (RIC) is a non-pharmacologic intervention that has been studied in the context of stroke, where transient limb ischemia leads to neuroprotection. However, RIC has not yet been studied in MS. The investigators hypothesized that repeating RIC over several days may induce molecular/cellular changes in the CNS that promote remyelination. Since RIC is safe, tolerable and ready for clinical translation (recent stroke trials have shown promise), the investigators will run a clinical study to test RIC in people with primary progressive MS.\n\nThe purpose of this clinical trial is to determine if RIC in a dose of 4 cycles daily can prevent worsening of walking ability in people PPMS. The trial is funded through MS Canada as well as a private donation to the Hotchkiss Brain Institute MS Translational Clinical Trials Research Program and the University of Calgary. There is no sponsorship from the pharmaceutical industry.",
     "url": "https://clinicaltrials.gov/study/NCT06171334"
-  },
-  {
-    "nct_id": "NCT05920018",
-    "title": "Effects of a Combined Supplementation of Conjugated Linoleic Acid (CLA) and Probiotics (Vivomixx®) as add-on to a First-line Immunotherapy in Relapsing-remitting Multiple Sclerosis",
-    "status": "UNKNOWN",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2023-10-02",
-    "last_update": "2024-05-08",
-    "interventions": [
-      "Vivomixx®",
-      "Conjugated linoleic acid (CLA/Tonalin® FFA 80)",
-      "Maltose placebo",
-      "Sunflower oil placebo"
-    ],
-    "summary": "The goal of this randomized, double-blind, placebo-controlled multicenter study is to investigate whether the combination of food supplementation with Tonalin® and specific probiotics is a safe and effective add-on to first-line disease modifying treatment (DMT, interferon-beta derivatives as well as glatirameracetate and other glatirameroids) in relapsing remitting MS (RRMS).\n\n100 patients will be randomly assigned in a 1:1 ratio to receive either both food supplements for 48 weeks or to receive placebo in addition to their established first-line disease modifying treatment (DMT). The two randomized groups will be compared concerning the change in volume of T2-weighted hyperintense lesions from baseline to 48 weeks.",
-    "url": "https://clinicaltrials.gov/study/NCT05920018"
   },
   {
     "nct_id": "NCT04203498",
