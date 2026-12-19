@@ -1,5 +1,39 @@
 [
   {
+    "nct_id": "NCT07321093",
+    "title": "A Study of the Efficacy and Safety of BCD-281 in Patients With Relapsing-Remitting Multiple Sclerosis",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2025-11-01",
+    "last_update": "2026-12-18",
+    "interventions": [
+      "BCD-281",
+      "Ocrelizumab"
+    ],
+    "summary": "The aim of this study is to compare the efficacy, safety profile, pharmacokinetics, pharmacodynamics, and immunogenicity of BCD-281 and the reference drug in subjects with relapsing multiple sclerosis.",
+    "url": "https://clinicaltrials.gov/study/NCT07321093"
+  },
+  {
+    "nct_id": "NCT08003203",
+    "title": "Effects of Scapular Proprioceptive Neuromuscular Facilitation (PNF) Exercises in Individuals With Multiple Sclerosis (MS)",
+    "status": "ENROLLING_BY_INVITATION",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-12-10",
+    "last_update": "2026-12-18",
+    "interventions": [
+      "1/PNF study group",
+      "2/Distal muscle strengthening group"
+    ],
+    "summary": "Multiple sclerosis (MS) is a chronic, autoimmune, and demyelinating disease that affects the central nervous system and predominantly occurs in young adults. In addition to various sensory, motor, and cognitive impairments, as well as deficits in balance and gait, the majority of individuals with MS experience upper extremity dysfunction, including tremor, impaired coordination, and muscle weakness. Upper extremity function plays a crucial role in activities of daily living and participation among individuals with MS. Impairments in fine motor skills (67%), difficulties in manipulating and carrying objects (59%), and reduced handwriting ability (56%) have been reported in this population. These impairments in fine motor function may contribute to depression and subsequently reduce individuals' quality of life. Previous studies have reported that individuals with MS experience the greatest difficulty in activities such as trimming their nails, using a hammer, peeling fruits and vegetables, fastening buttons, and shuffling and dealing cards. In contrast, activities such as eating a sandwich, washing hands, using a remote control, drinking beverages, and brushing teeth are generally performed with greater ease.\n\nProprioceptive Neuromuscular Facilitation (PNF) is a therapeutic exercise approach developed on the basis of functional activities performed in daily life. These techniques aim to facilitate neuromuscular responses and enhance motor function. The present study will investigate upper extremity impairments in individuals with MS from the perspective of proximal muscle weakness as a potential contributing factor. Accordingly, an eight-week scapular PNF intervention is planned to address proximal muscle weakness, enhance proximal stability, and consequently improve manual dexterity in individuals with MS. Previous studies have demonstrated that quality of life in individuals with MS is adversely affected by various factors. Impairments in manual dexterity are also considered to negatively influence quality of life by compromising individuals' ability to perform activities of daily living and maintain functional independence. The aim of the present study is to investigate the effects of scapular-focused PNF exercises on manual dexterity and quality of life in individuals with MS by comparing their effectiveness with that of a conventional upper extremity strengthening exercise protocol focusing on improving distal hand muscle strength.",
+    "url": "https://clinicaltrials.gov/study/NCT08003203"
+  },
+  {
     "nct_id": "NCT07211633",
     "title": "A Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety, Radiological and Clinical Effects of Subcutaneous Ublituximab in Participants With Relapsing Multiple Sclerosis (RMS)",
     "status": "ACTIVE_NOT_RECRUITING",
@@ -401,23 +435,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06392009"
   },
   {
-    "nct_id": "NCT07321093",
-    "title": "A Study of the Efficacy and Safety of BCD-281 in Patients With Relapsing-Remitting Multiple Sclerosis",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2025-11-01",
-    "last_update": "2026-12-15",
-    "interventions": [
-      "BCD-281",
-      "Ocrelizumab"
-    ],
-    "summary": "The aim of this study is to compare the efficacy, safety profile, pharmacokinetics, pharmacodynamics, and immunogenicity of BCD-281 and the reference drug in subjects with relapsing multiple sclerosis.",
-    "url": "https://clinicaltrials.gov/study/NCT07321093"
-  },
-  {
     "nct_id": "NCT05837949",
     "title": "Multiple Sclerosis Falls Insight Track",
     "status": "COMPLETED",
@@ -484,6 +501,18 @@
     ],
     "summary": "The purpose of this study is to evaluate the effectiveness, safety, tolerability, drug levels and drug effects of ozanimod compared to fingolimod in children and adolescents with relapsing remitting multiple sclerosis (RRMS).",
     "url": "https://clinicaltrials.gov/study/NCT06408259"
+  },
+  {
+    "nct_id": "NCT07222618",
+    "title": "\"Selfie\" Videos: A Novel, Patient-centered, Comprehensive Approach to Measuring Function in MS",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2025-10-01",
+    "last_update": "2026-12-15",
+    "interventions": [],
+    "summary": "The goal of this observational study is to validate a novel, cost-effective method for real-world assessment using patient-acquired \"selfie\" videos in people with multiple sclerosis. The investigators aim to prove the feasibility and validity of monitoring walking changes remotely through a truly patient-centered, low-burden, low-cost approach. The main question this study aims to answer is: do remotely collected walking and speech videos from a mobile phone match the information investigators can gather from an in person visit?\n\nParticipants will collect 5 \"selfie\" videos at baseline, 3 months, 6 months and 12 months (about 15 minutes every 3 months). They will also come in person at baseline, 6 months, and 12 months for in person data collection (about 1 hour per in person visit).",
+    "url": "https://clinicaltrials.gov/study/NCT07222618"
   },
   {
     "nct_id": "NCT06053749",
@@ -555,6 +584,22 @@
     ],
     "summary": "Multi-Center, Randomized, Double-Blinded Phase 3 Study to Evaluate the Efficacy, Safety, and Tolerability of IMU-838 versus Placebo in Adults with Relapsing Multiple Sclerosis (ENSURE-2)",
     "url": "https://clinicaltrials.gov/study/NCT05201638"
+  },
+  {
+    "nct_id": "NCT05864846",
+    "title": "A Study to Investigate Behavioral and Other Co-Occurring Outcomes With Epidiolex as Add-On Therapy in Participants Aged 1 to 65 Years of Age With Tuberous Sclerosis Complex",
+    "status": "COMPLETED",
+    "phase": [
+      "PHASE4"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2023-06-29",
+    "last_update": "2026-12-14",
+    "interventions": [
+      "Cannabidiol Oral Solution [Epidiolex]"
+    ],
+    "summary": "The purpose of this study is to investigate behavioral and other co-occurring outcomes with EPID(I/Y)OLEX as an add-on therapy in participants aged 1 to 65 years with tuberous sclerosis complex (TSC) who experience seizures.",
+    "url": "https://clinicaltrials.gov/study/NCT05864846"
   },
   {
     "nct_id": "NCT06591429",
@@ -10819,22 +10864,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07552428"
   },
   {
-    "nct_id": "NCT05864846",
-    "title": "A Study to Investigate Behavioral and Other Co-Occurring Outcomes With Epidiolex as Add-On Therapy in Participants Aged 1 to 65 Years of Age With Tuberous Sclerosis Complex",
-    "status": "COMPLETED",
-    "phase": [
-      "PHASE4"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2023-06-29",
-    "last_update": "2026-04-27",
-    "interventions": [
-      "Cannabidiol Oral Solution [Epidiolex]"
-    ],
-    "summary": "The purpose of this study is to investigate behavioral and other co-occurring outcomes with EPID(I/Y)OLEX as an add-on therapy in participants aged 1 to 65 years with tuberous sclerosis complex (TSC) who experience seizures.",
-    "url": "https://clinicaltrials.gov/study/NCT05864846"
-  },
-  {
     "nct_id": "NCT04289909",
     "title": "Identification of Retinal Perivascular Inflammation in Patients With Multiple Sclerosis Using Adaptive Optics (RETIMUS)",
     "status": "COMPLETED",
@@ -15437,18 +15466,6 @@
     ],
     "summary": "This study will be conducted to evaluate the safety, pharmacokinetics (PK), and efficacy of adjunctive GWP42003-P in participants \\< 2 years of age with tuberous sclerosis complex (TSC), Lennox-Gastaut syndrome (LGS), or Dravet syndrome (DS).",
     "url": "https://clinicaltrials.gov/study/NCT04485104"
-  },
-  {
-    "nct_id": "NCT07222618",
-    "title": "\"Selfie\" Videos: A Novel, Patient-centered, Comprehensive Approach to Measuring Function in MS",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2025-10-01",
-    "last_update": "2025-10-31",
-    "interventions": [],
-    "summary": "The goal of this observational study is to validate a novel, cost-effective method for real-world assessment using patient-acquired \"selfie\" videos in people with multiple sclerosis. The investigators aim to prove the feasibility and validity of monitoring walking changes remotely through a truly patient-centered, low-burden, low-cost approach. The main question this study aims to answer is: do remotely collected walking and speech videos from a mobile phone match the information investigators can gather from an in person visit?\n\nParticipants will collect 5 \"selfie\" videos at baseline, 3 months, 6 months and 12 months (about 15 minutes every 3 months). They will also come in person at baseline, 6 months, and 12 months for in person data collection (about 1 hour per in person visit).",
-    "url": "https://clinicaltrials.gov/study/NCT07222618"
   },
   {
     "nct_id": "NCT06191380",
