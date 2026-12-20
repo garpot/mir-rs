@@ -68,6 +68,25 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43201831/"
   },
   {
+    "pmid": "43214781",
+    "title": "Myelin basic protein-specific FOXP3+ regulatory T cell clones in multiple sclerosis.",
+    "date": "2027 Jan 18",
+    "journal": "iScience",
+    "authors": [
+      "Lorenzini T",
+      "Faigle W",
+      "Naghavian R",
+      "Stutz S",
+      "Ruder J",
+      "Meyer M",
+      "Momburg F",
+      "Martin R"
+    ],
+    "abstract": "Adoptive transfer of antigen-specific T regulatory cells (Tregs) is a promising therapy for multiple sclerosis (MS). Current approaches focus on T effector cells as a source of T cell receptors (TCRs). Based on the hypothesis that Treg-derived TCRs might better replicate Treg function, we aimed to isolate myelin-specific Treg clones from patients with MS. Given the lack of autoreactivity indicators in patient TCR repertoires, myelin-specific T cells were enriched by stimulation with myelin basic protein (MBP)-pulsed autologous antigen-presenting cells. Three out of seven MBP-specific clones showed a Treg phenotype, suppressive capacity, and Treg-specific demethylation. These clones responded to MBP(83-99), MBP(146-170), and MBP(78-90). Two clones were human leukocyte antigen-DRB1∗15:01-restricted, including one identified with an MBP(83-99) tetramer. These findings provide a foundation for the development of antigen-specific Treg-based therapies for MS.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214781/"
+  },
+  {
     "pmid": "43198009",
     "title": "Biologically Informed Prediction of Multiple Sclerosis Progression Using Blood and MRI Biomarkers.",
     "date": "2027 Jan 12",
@@ -11095,6 +11114,28 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43207907/"
   },
   {
+    "pmid": "43214907",
+    "title": "Cardiovascular disease risk in individuals with complex and disabling health conditions: a systematic review and meta-analysis.",
+    "date": "2026 Nov",
+    "journal": "European heart journal open",
+    "authors": [
+      "Xu Y",
+      "Koelbener E",
+      "Jutzeler CR",
+      "Eriks-Hoogland I",
+      "Minder B",
+      "Gayet-Ageron A",
+      "Huh S",
+      "Engkasan JP",
+      "Pattanakuhar S",
+      "Sabariego C",
+      "Glisic M"
+    ],
+    "abstract": "To quantify cardiovascular disease (CVD) risk among individuals with multiple sclerosis (MS), spinal cord injury (SCI), traumatic brain injury (TBI), cerebral palsy (CP), poliomyelitis, or spina bifida, and examine the roles of traditional risk factors and condition-specific characteristics. We systematically searched Embase, MEDLINE, and Web of Science from inception to March 2025. Two reviewers independently screened studies, extracted data, and assessed risk of bias. Random-effects meta-analyses were conducted, and heterogeneity, publication bias, and study quality were evaluated. Sex was considered according to SAGER guidelines. Thirty-eight studies involving over 1.6 million individuals were included. Individuals with disabling conditions had higher CVD risk estimates than the general population (IRR = 1.80; HR = 1.83; OR = 2.21). Substantial between-study heterogeneity was observed. MS and SCI were associated with increased risks of stroke, myocardial infarction, and heart failure, while TBI was particularly associated with stroke. Traditional risk factors, including age, sex, diabetes, dyslipidaemia, and hypertension, and condition-specific characteristics, including injury severity and recurrence in TBI, injury level in SCI, disease severity in MS, and nontraumatic fractures in CP, were associated with CVD risk or variation in risk estimates. Evidence for some conditions was limited. Individuals with disabling conditions had higher CVD risk estimates than the general population, although substantial heterogeneity warrants cautious interpretation. Further research is needed to determine whether tailored cardiovascular risk assessment and preventive strategies improve outcomes.",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214907/"
+  },
+  {
     "pmid": "42953809",
     "title": "The Emerging Role of Optogenetics in Multiple Sclerosis Research.",
     "date": "2026 May",
@@ -11534,6 +11575,43 @@
     "abstract": "",
     "category": "Другие исследования",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43075772/"
+  },
+  {
+    "pmid": "43214220",
+    "title": "Infections and malignancies in multiple sclerosis: Meta-analysis and real-world data from the Czech national ReMuS registry.",
+    "date": "2026 Jan-Dec",
+    "journal": "Sage open chronic disease",
+    "authors": [
+      "Stastna D",
+      "Sturmova M",
+      "Fistravec G",
+      "Drahota J",
+      "Dzerengova B",
+      "Menkyova I",
+      "Ampapa R",
+      "Dufek M",
+      "Houskova J",
+      "Hradilek P",
+      "Kubala Havrdova E",
+      "Libertinova J",
+      "Mares M",
+      "Mares J",
+      "Pavelek Z",
+      "Peterka M",
+      "Recmanova E",
+      "Rous M",
+      "Stetkarova I",
+      "Stourac P",
+      "Vachova M",
+      "Novotna K",
+      "Dušek L",
+      "Mazouch P",
+      "Horakova D",
+      "Mazouchova A"
+    ],
+    "abstract": "Infection and malignancy risk inform safety assessment of disease-modifying therapies (DMTs) in people with multiple sclerosis (pwMS), particularly with earlier high-efficacy DMTs (HE-DMTs) over platform DMTs (P-DMTs). Population-level comparisons against the general population are few, severity-narrow, and unevenly distributed across DMT classes; nationwide registry capture can address gaps such as outpatient infection burden and DMT-class granularity. To synthesise observational evidence comparing infection and malignancy risk in pwMS against general-population or matched comparators, with exploratory DMT-class subgroup analyses, and to complement this with descriptive data from the Czech national MS registry (ReMuS). Systematic review and random-effects meta-analysis of observational studies, complemented by a descriptive registry-based analysis of national real-world data. MEDLINE, Scopus, and Web of Science were searched (January 2010-March 2026). Random-effects models with Hartung-Knapp adjustment pooled log-transformed incidence rate ratios for infection and, as approximations of a common rate ratio, standardised incidence, hazard and incidence rate ratios for malignancy. Crude incidence rates per 1,000 person-years were calculated by DMT class in the 2024-2025 ReMuS cohort. The pooled malignancy rate ratio (7 studies) was 1.16 (95% CI 0.94-1.45; p = 0.14); strict sensitivity (4 studies): 1.31 (0.96-1.79; p = 0.07). Pooled incidence rate ratios (3 estimates, 2 publications) were 2.31 (1.68-3.16; p = 0.008) for serious or hospitalised infection and 1.57 (0.96-2.55; p = 0.06) for any infection. Drug-specific estimates for serious infection on HE-DMTs (1.12-1.70) were not pooled. In the ReMuS cohort (22,468 pwMS; 43,180 person-years), crude infection rates were higher on HE-DMT than P-DMT (incidence rate ratios 1.45-1.93), unadjusted for confounding by indication. The rate of serious or hospitalised infection in pwMS is approximately twofold that of comparator populations; estimates for overall malignancy and any infection are inconclusive. Structured prospective registry capture, complemented by administrative linkage, can address these gaps.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214220/"
   },
   {
     "pmid": "43109504",
@@ -13119,6 +13197,72 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43180505/"
   },
   {
+    "pmid": "43216318",
+    "title": "Association of SGLT2 inhibitor use with risk of new-onset autoimmune diseases in type 2 diabetes: A target trial emulation study.",
+    "date": "2026 Dec 19",
+    "journal": "Journal of autoimmunity",
+    "authors": [
+      "Hung CH",
+      "Weng SE",
+      "Kuo CY",
+      "Chang TW",
+      "Lee YT"
+    ],
+    "abstract": "Patients with type 2 diabetes mellitus (T2DM) have increased risks of autoimmune diseases (AIDs). Sodium-glucose cotransporter-2 inhibitors (SGLT2i) confer cardiometabolic benefits, but their impact on risk of new-onset autoimmune diseases remains unclear. We emulated a target trial using de-identified electronic health records from the TriNetX Research Network. Adults (≥18 years) with T2DM initiating SGLT2i or glucagon-like peptide-1 receptor agonists (GLP-1 RA) between June 2013 and June 2025 were included. After exclusions for prior AIDs and other criteria, cohorts were matched 1:1 by propensity score. Cox proportional hazards models estimated hazard ratios (HRs) with 95% confidence intervals (CIs) for individual AID outcomes. After matching, 246,669 patients were included per group. Before multiplicity adjustment, initiation of SGLT2i was associated with lower risks of ankylosing spondylitis (HR 0.81; 95% CI, 0.66-0.98), multiple sclerosis (HR 0.77; 95% CI, 0.63-0.94), vasculitis (HR 0.81; 95% CI, 0.72-0.92), and inflammatory bowel disease codes (K50-K52; HR 0.94; 95% CI, 0.91-0.97) compared with GLP-1 RA. No significant differences were observed for other AIDs. After Bonferroni correction, vasculitis and inflammatory bowel disease (K50-K52) remained significant (five-year risk differences -0.09 and -0.35 percentage points), whereas multiple sclerosis and ankylosing spondylitis did not. Sensitivity analyses supported inflammatory bowel disease and, less consistently, vasculitis. In this target-trial emulation study, SGLT2i was associated with a lower incidence of vasculitis and of noninfective enteritis and colitis (K50-K52) versus GLP-1 RA; the associations with multiple sclerosis and ankylosing spondylitis did not remain significant after multiplicity correction. These hypothesis-generating findings warrant replication.",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216318/"
+  },
+  {
+    "pmid": "43216135",
+    "title": "Electrochemical Cytometry Reveals Differential Effects of Fingolimod on Vesicular Storage and Exocytotic Release.",
+    "date": "2026 Dec 19",
+    "journal": "Analytical chemistry",
+    "authors": [
+      "Niu Y",
+      "Gu C",
+      "Rabasco S",
+      "Ewing AG",
+      "Wang Y"
+    ],
+    "abstract": "Fingolimod (FTY720) is an approved therapeutic agent for relapsing-remitting multiple sclerosis with reported neuroprotective effects, yet its direct influence on neurotransmitter release remains poorly understood. Here, single-cell amperometry (SCA), intracellular vesicle impact electrochemical cytometry (IVIEC), and transmission electron microscopy (TEM) were combined to quantitatively investigate the effects of FTY720 at two concentrations and two time points on exocytotic release, vesicular storage, and vesicle morphology in individual model nerve cells. Treatment with 1 μM FTY720 significantly reduced the number of catecholamine molecules released per exocytotic event after both 0.5 h and 24 h without altering vesicular content. In contrast, 5 μM FTY720 did not significantly change quantal release compared with the control at either time point. However, 24 h exposure increased quantal release relative to 0.5 h while markedly reducing the number of exocytotic events. IVIEC measurements showed no significant change in vesicular catecholamine storage compared with the control, but TEM demonstrated increased vesicle diameter and a higher proportion of large dense-core vesicles classified as containing multiple dense cores. These structural changes may contribute to the greater release per event after 24 h relative to 0.5 h despite fewer exocytotic events. MTT assays showed that 24 h treatment with either concentration of FTY720 significantly reduced cell viability. By combining complementary electrochemical measurements with ultrastructural analysis, this study provides a quantitative description of how FTY720 modulates vesicular storage, fusion dynamics, and neurotransmitter release at the single-cell level. The observed effects differed across the concentrations and exposure times examined, providing insight into the complex actions of FTY720 in the nervous system.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216135/"
+  },
+  {
+    "pmid": "43216107",
+    "title": "Excessive daytime sleepiness across rehabilitation populations: a proposed cross-diagnostic screening framework.",
+    "date": "2026 Dec 19",
+    "journal": "Disability and rehabilitation",
+    "authors": [
+      "Abdulsalam AJ",
+      "Abdulsalam M",
+      "BaHammam AS",
+      "Özçakar L"
+    ],
+    "abstract": "To argue that excessive daytime sleepiness (EDS) should be assessed separately from fatigue in populations commonly seen in rehabilitation, and to propose a cross-diagnostic screening framework. This Perspective draws on a nonsystematic search of PubMed, Embase, CINAHL, and Web of Science to April 2026 covering traumatic brain injury, stroke, multiple sclerosis, spinal cord injury, Parkinson's disease, and cancer. Four questions were addressed: whether sleepiness is separable from fatigue, how common EDS is and what produces it, which contributors are shared and reversible, and what treatment trials show. The framework was developed by author consensus. In most multiple sclerosis studies, sleepiness and fatigue scores correlated only moderately. Reported EDS prevalence varies with instrument, threshold, and sample as much as with disease. Mechanisms differ between populations, whereas the reversible contributors (sleep-disordered breathing, sedating medication, depression, and disrupted or mistimed sleep) recur across them. Few wake-promoting agent trials selected patients on sleepiness. EDS is a potentially treatable contributor to poor rehabilitation participation that may go unrecognized when recorded as fatigue. The proposed six-step framework is expert opinion informed by the literature. It has not been tested for feasibility or validated, and requires prospective evaluation before routine use.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216107/"
+  },
+  {
+    "pmid": "43215091",
+    "title": "Margin-dependent probability of noninferiority of rituximab versus ocrelizumab in relapsing multiple sclerosis: a Bayesian reanalysis of randomized and observational head-to-head evidence.",
+    "date": "2026 Dec 19",
+    "journal": "Neurological research",
+    "authors": [
+      "Hamodat O",
+      "Almuzainy S",
+      "Hassoun J",
+      "Aljubeh R",
+      "Alilo A",
+      "Hassoun M",
+      "Alsalem S",
+      "Hafez W"
+    ],
+    "abstract": "Noninferiority of rituximab to ocrelizumab in relapsing multiple sclerosis depends on the endpoint and margin. We examined sensitivity to margin scale, comparator relapse rate, priors and observational borrowing. We reanalyzed the OVERLORD-MS annualized relapse rate (ARR) difference under three priors and pooled two adjusted cohort rate ratios using a Bayesian random-effects model. We translated relative effects into absolute differences across comparator rates and examined comparator-rate uncertainty, rescaled margins and exploratory borrowing. The randomized ARR difference was 0.050 relapses per patient-year (95% credible interval -0.020 to 0.120). Probabilities of a difference below 0.10 were 0.920, 0.887 and 0.979 under vague, sceptical and enthusiastic priors, respectively; the vague-prior probability below 0.05 was 0.501. Rescaling the absolute margin to a rate-ratio margin of 1.63 gave vague-prior probabilities of 0.244-0.575 at comparator ARRs of 0.04-0.09. The observational rate ratio was 1.78 (95% credible interval 0.88-3.41). Conditional probabilities of an absolute excess below 0.10 were 0.978 and 0.766 at comparator ARRs of 0.04 and 0.09; propagating comparator-rate uncertainty gave 0.886-0.981. Randomized secondary MRI evidence gave a probability of 0.983 of meeting its margin of -10% points. Noninferiority probabilities depend on margin scale, comparator relapse rate and assumptions. The historical 0.10 absolute margin is permissive at low relapse rates. High probabilities do not establish clinical equivalence or remove confounding. Interpretation should prioritize randomized-only inference; borrowing remains exploratory.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215091/"
+  },
+  {
     "pmid": "43194441",
     "title": "Inflammatory bowel disease and multiple sclerosis: converging immunobiology, divergent therapeutics, and unmet clinical needs.",
     "date": "2026 Dec 18",
@@ -13185,6 +13329,51 @@
     "abstract": "BackgroundMultiple sclerosis (MS) can impair balance and gait. Plantar-pressure images provide a potential basis for objective assessment of MS-related ataxia.ObjectiveTo evaluate a hybrid deep-feature framework for distinguishing MS ataxia from healthy controls.MethodsThe single-centre public dataset comprised 226 images from 105 participants: 43 with MS ataxia and 62 controls, with 126 and 100 images, respectively. Features from 19 pretrained convolutional neural networks were screened, and five representations were fused. Iterative neighbourhood component analysis (INCA) reduced the fused vector. Nested participant-grouped cross-validation used ten outer folds and five inner folds for model selection. Support vector machine (SVM) and k-nearest neighbour (kNN) classifiers were evaluated. Participant labels were obtained by majority voting, with ties assigned to controls. An overlay-masking probe tested whether overlays drive classification.ResultsPooled image-level accuracy was 96.46% for kNN and 95.58% for SVM. Participant-level kNN accuracy was 96.19% (101/105; Wilson 95% confidence interval, 90.61-98.51%), with 97.67% sensitivity, 95.16% specificity and 96.42% balanced accuracy. Participant-level SVM accuracy was 98.10% (103/105) with ties assigned to controls and 96.19% (101/105) with ties assigned to MS. In the probe, overlay-only images gave near-chance accuracy, and training on masked images gave accuracy similar to training on original images.ConclusionThe framework achieved high internal performance for separating MS ataxia from healthy controls in one cohort. The overlays alone carried little class information, but accuracy depended on how repeated images were grouped. Audited participant identifiers, external validation and comparison with other balance disorders are required before clinical use.",
     "category": "Реабилитация и мобильность",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43208871/"
+  },
+  {
+    "pmid": "43212656",
+    "title": "Lifestyle factors and disease progression in persons with multiple sclerosis: results from the German National Cohort.",
+    "date": "2026 Dec 18",
+    "journal": "Neurological research and practice",
+    "authors": [
+      "Holz A",
+      "Obi N",
+      "Scholz K",
+      "Bamberg F",
+      "Flöel A",
+      "Frase S",
+      "Fromherz P",
+      "Keil T",
+      "Meinke-Franze C",
+      "Schikowski T",
+      "Schmidt B",
+      "Wiendl H",
+      "Willich SN",
+      "Riemann-Lorenz K",
+      "Heesen C",
+      "Becher H"
+    ],
+    "abstract": "Lifestyle factors may influence disease progression in multiple sclerosis (MS), yet evidence from population-based studies remains limited. We investigated the association of the key lifestyle factors smoking, alcohol consumption, and physical activity (PA) with disability change in persons with MS participating in the German National Cohort (NAKO). This analysis included participants with a prevalent MS diagnosis at NAKO baseline examinations who additionally participated in the StERKE study approximately 5 years later. MS severity was assessed at StERKE participation and retrospectively at diagnosis using the Patient Determined Disease Steps (PDDS) questionnaire. Progression was defined as the change in PDDS level between the two time points. Associations between lifestyle factors (assessed at NAKO baseline, i.e., at a time between MS diagnosis and StERKE participation) and change in PDDS were analysed using multivariable linear regression adjusted for PDDS at diagnosis. Overall, 353 persons with MS (243 women, 110 men) with complete PDDS information were included. We observed a trend towards a smaller increase in the PDDS with higher leisure time PA (medium vs. low: β = -0.80, 95% CI ​-1.25 to -​0.35; high vs. low: β = -0.87, 95% CI  -1.32 to  -0.41). The direction of the effect among current smokers (vs. never smokers) suggested t​hat smoking may be associated with a greater increase in PDDS levels (β = 0.37, 95% CI ​-0.13 to 0.86). No association was observed with risky vs. non-risky alcohol consumption. Our study provides initial insights into the potential association between lifestyle factors and changes in MS-related disability. Further prospective studies are needed to support these findings and rule out possible reverse causation.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212656/"
+  },
+  {
+    "pmid": "43212415",
+    "title": "Clinical Drug-Drug Interaction Study to Evaluate the Effects of Pantoprazole and Itraconazole on the Pharmacokinetics of Tolebrutinib in Healthy Volunteers.",
+    "date": "2026 Dec 18",
+    "journal": "Clinical drug investigation",
+    "authors": [
+      "Nicolas O",
+      "Gassiot M",
+      "Brun P",
+      "Soubayrol P",
+      "Delfolie A",
+      "Cohen YZ",
+      "Krupka E"
+    ],
+    "abstract": "Tolebrutinib, an oral, central nervous system (CNS)-penetrant, irreversible Bruton's tyrosine kinase inhibitor, has shown an overall consistent effect on disability accumulation in Phase 3 pivotal studies in multiple sclerosis. Given its weak-base physiochemistry, pH-dependent solubility, and predominantly in vitro cytochrome P450 (CYP) 3A4-dependent metabolism, tolebrutinib carries potential susceptibility to drug-drug interactions with gastric pH modifiers and CYP3A4 inhibitors. To evaluate potential drug-drug interactions of pantoprazole, a proton-pump inhibitor that elevates gastric pH, or itraconazole, a strong CYP3A4 inhibitor, when co-administered with tolebrutinib. This Phase 1, single-center, open-label study (WHO universal trial number: U1111-1228-9490) was conducted in healthy volunteers. Participants received a single oral dose of 60 mg tolebrutinib alone or co-administered with repeated, twice daily doses of 40 mg pantoprazole or a once daily dose of 200 mg itraconazole. The effects of co-administration on the pharmacokinetic parameters of tolebrutinib and its pharmacologically active metabolite M2 (area under the concentration-time curve extrapolated to infinity (AUC) and maximum plasma concentrations (C Of the 16 participants enrolled, 14 completed the study. The co-administration of pantoprazole did not affect the AUC of tolebrutinib or M2 under fasted or fed conditions. However, pantoprazole decreased the C The co-administration of tolebrutinib with pantoprazole did not affect the exposure (AUC) of tolebrutinib and M2, whereas itraconazole mildly increased tolebrutinib exposure (AUC and C",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212415/"
   },
   {
     "pmid": "43200715",
@@ -13320,7 +13509,7 @@
   },
   {
     "pmid": "43198865",
-    "title": "Dual Leucine Kinase signaling drives neuronal vulnerability during age-associated remyelination failure.",
+    "title": "Dual Leucine Zipper Kinase signaling drives neuronal vulnerability during age-associated remyelination failure.",
     "date": "2026 Dec 16",
     "journal": "Neurobiology of disease",
     "authors": [
@@ -13339,7 +13528,7 @@
       "Mishra A",
       "Emery B"
     ],
-    "abstract": "Age-related decline in remyelination efficiency is thought to contribute to progressive neurodegeneration and the cumulative disability observed in multiple sclerosis (MS). How age affects neuronal loss in the context of demyelination remains poorly understood and is difficult to disentangle in MS tissue alone, where age and disease tend to be closely linked. In this study, we use a genetic mouse model of demyelination to investigate how biological aging affects remyelination efficiency and neuronal integrity in the visual system, a frequent target of demyelination in MS and optic neuritis. We find that induction of demyelination in middle-aged mice (58 weeks of age) results in a profound failure to remyelinate the optic nerve, whereas induction of demyelination in young adult mice (8 weeks of age) is associated with near-complete optic nerve remyelination. This age-associated remyelination failure is associated with robust retinal ganglion cell (RGC) degeneration, leading to a decline in total RGC numbers, that is not observed in young adult mice following demyelination and remyelination. At the transcriptional level, chronically demyelinated RGCs in middle-aged mice show upregulation of axonal injury response genes, including known targets of dual leucine zipper kinase (DLK) signaling. We find that genetic inhibition of DLK suppresses RGC death over a several-month period of chronic demyelination in the middle-aged mice, while also preserving axonal conduction in the optic nerve. Collectively, our findings introduce a new model of remyelination failure using middle-aged mice and highlight DLK as a long-term neuroprotective target in chronic demyelinating diseases.",
+    "abstract": "Age-related decline in remyelination efficiency is thought to contribute to progressive neurodegeneration and the cumulative disability observed in multiple sclerosis (MS). How age affects neuronal loss in the context of demyelination remains poorly understood and is difficult to disentangle in MS tissue alone, where age and disease tend to be closely linked. In this study, we use a genetic mouse model of demyelination to investigate how biological aging affects remyelination efficiency and neuronal integrity in the visual system, a frequent target of demyelination in MS and optic neuritis. We find that induction of demyelination in middle-aged mice (58 weeks of age) results in a profound failure to remyelinate the optic nerve, whereas induction of demyelination in young adult mice (8 weeks of age) is associated with near-complete optic nerve remyelination. This age-associated remyelination failure is associated with robust retinal ganglion cell (RGC) degeneration, leading to a decline in total RGC numbers, that is not observed in young adult mice following demyelination and remyelination. At the transcriptional level, chronically demyelinated RGCs in middle-aged mice show upregulation of axonal injury response genes, including known targets of dual leucine zipper kinase (DLK) signaling. We find that genetic inhibition of DLK suppresses RGC death over a several-month period of chronic demyelination in the middle-aged mice, while also preserving axonal conduction in the optic nerve. Collectively, our findings introduce a new model of remyelination failure using middle-aged mice and highlight DLK as a long-term neuroprotective target in chronic demyelinating diseases.",
     "category": "Ремиелинизация и восстановление",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198865/"
   },
@@ -13362,10 +13551,10 @@
       "Zhong X",
       "Nieuwschepen R",
       "Sels M",
-      "Broeckhoven JV",
+      "Van Broeckhoven J",
       "Piccart E",
       "Ekhteraeitousi S",
-      "Vries HE",
+      "de Vries HE",
       "Bogie JFJ",
       "Popescu V",
       "Koster M",
@@ -13429,6 +13618,48 @@
     "abstract": "Multiple sclerosis (MS) is a chronic inflammatory and neurodegenerative disease of the central nervous system characterized by demyelination, axonal injury, and progressive disability. Mitochondrial dysfunction and disturbances in protein quality control (PQC) contribute to cellular stress, impaired bioenergetics, and oligodendrocyte vulnerability in MS. Melatonin, an indoleamine with antioxidant and regulatory properties, has been investigated for its potential to influence these processes. Experimental studies, predominantly in non-MS models, suggest that melatonin may affect mitochondrial biogenesis and function, mitochondrial fission-fusion dynamics, and mitophagy through pathways involving sirtuin 1 (SIRT1)- peroxisome proliferator-activated receptor gamma coactivator 1-alpha (PGC-1α), PTEN-induced kinase 1 (PINK1)/Parkin, and BCL2 interacting protein 3 (BNIP3)/ FUN14 domain containing 1 (FUNDC1). Other experimental findings suggest that melatonin may modulate endoplasmic reticulum stress (ER), the unfolded protein response (UPR), ER-associated degradation, lysosomal clearance, and ER-mitochondria communication. However, the extent to which these molecular effects occur in MS remains insufficiently established. In experimental autoimmune encephalomyelitis (EAE), melatonin has been reported to reduce disease severity and oxidative stress and to support remyelination-related outcomes, although responses may depend on dose and treatment timing. Clinical studies in people with MS remain limited and heterogeneous. Some report favorable changes in selected biomarkers, sleep-related outcomes, or physical function, whereas others have not demonstrated significant improvements in relapse rates, disability, fatigue, or magnetic resonance imaging outcomes. Overall, these promising preclinical findings support further investigation of melatonin as a potential adjunct to established MS therapies. Future clinical studies should clarify its therapeutic benefits and optimize dosing and timing.",
     "category": "Ремиелинизация и восстановление",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43207145/"
+  },
+  {
+    "pmid": "43216568",
+    "title": "Psychiatric comorbidity, sleep quality, and thalamic volume-cognition associations in adolescents with pediatric-onset multiple sclerosis.",
+    "date": "2026 Dec 16",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Saruhan K",
+      "Özdemir DF",
+      "Anlar B",
+      "Oğuz KK",
+      "Öncel İ",
+      "Altunbulak AY",
+      "Konuşkan G"
+    ],
+    "abstract": "Pediatric-onset multiple sclerosis (POMS) occurs during adolescence, a period of ongoing neurodevelopment, and may be associated with psychiatric, sleep, quality-of-life, cognitive, and neuroanatomical difficulties. This study evaluated psychiatric disorders, health-related quality of life, sleep quality, and brain volumetric measures in adolescents with POMS and examined associations between thalamic volume and cognitive performance. Thirty-four adolescents with POMS and 25 age-matched adolescents with recurrent headache were included. Psychiatric disorders were assessed using the DSM-5-based Schedule for Affective Disorders and Schizophrenia for School-Age Children-Present and Lifetime Version. Participants completed measures of health-related quality of life, depressive symptoms, anxiety, fatigue, and sleep quality. Cognitive functioning was assessed in the POMS group using the Wechsler Intelligence Scale for Children-Fourth Edition. Brain MRI scans were analyzed using automated volumetric assessment. Psychiatric disorders were more frequent in POMS than in headache controls (59% vs. 12%, p < 0.001), as were mood or anxiety disorders (41% vs. 12%, p = 0.014). Patients with POMS had poorer global sleep quality (median PSQI score: 6 vs. 3, p < 0.001), lower thalamic volume, and larger lateral and third ventricle volumes than controls. In the POMS group, thalamic volume was positively associated with perceptual reasoning, working memory, processing speed, and FSIQ. After adjustment for age and disease duration, thalamic volume normalized to intracranial volume remained significantly associated with processing speed. These findings support integrated psychiatric, sleep, and cognitive assessment in adolescents with POMS; the association between thalamic volume and cognition warrants longitudinal study.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216568/"
+  },
+  {
+    "pmid": "43216551",
+    "title": "7 T MRSI identifies metabolically distinct multiple sclerosis lesion phenotypes.",
+    "date": "2026 Dec 16",
+    "journal": "NeuroImage. Clinical",
+    "authors": [
+      "Rumbak R",
+      "Petrova A",
+      "Kloss-Brandstätter A",
+      "Niess F",
+      "Strasser B",
+      "Hingerl L",
+      "Motyka S",
+      "Berger T",
+      "Grabner G",
+      "Rommer P",
+      "Bogner W",
+      "Niess E",
+      "Dal-Bianco A"
+    ],
+    "abstract": "Multiple sclerosis lesions are heterogeneous, but their in vivo metabolic characteristics remain poorly defined. We used 7 T MR spectroscopic imaging to determine whether white matter lesions can be stratified based on metabolic patterns and whether these relate to paramagnetic rim status, normal-appearing white matter metabolism, and clinical disability. In this cross-sectional study, 50 people with multiple sclerosis underwent 7 T MR imaging, including 3D spectroscopic imaging. After quality control, 304 white matter lesions from 45 participants were analyzed for metabolite ratios reflecting redox balance, gliosis, and neuronal integrity. Lesions were grouped using unsupervised clustering, and associations with imaging features and clinical outcomes were assessed. Three lesion clusters emerged, showing distinct inflammation-, tissue-loss-, and repair-associated metabolic profiles. Paramagnetic rim lesions were most frequent in the inflammation-associated cluster and least frequent in the repair-like cluster. Repair-like lesions were associated with higher antioxidative capacity in normal-appearing white matter. Exploratory patient-level analyses indicated that lesion burden within the metabolically defined clusters was differentially associated with cognitive and motor measures. These findings demonstrate that 7 T spectroscopic imaging identifies metabolically distinct lesion phenotypes reflecting heterogeneous pathological processes with potentially different clinical relevance. Metabolic characterization provides complementary biological information beyond lesion detection and warrants longitudinal evaluation of its potential clinical relevance.",
+    "category": "Ремиелинизация и восстановление",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216551/"
   },
   {
     "pmid": "43190927",
@@ -13826,6 +14057,23 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198293/"
   },
   {
+    "pmid": "43216845",
+    "title": "Laparoscopic surgery and percutaneous sclerotherapy for splenic cysts in children: a systematic review.",
+    "date": "2026 Dec 14",
+    "journal": "Seminars in pediatric surgery",
+    "authors": [
+      "Cantagalli MM",
+      "Mitri MD",
+      "Carmine AD",
+      "Ciardini E",
+      "Coletta R",
+      "Morabito A"
+    ],
+    "abstract": "The optimal management of pediatric splenic cysts remains unsettled. Minimally invasive approaches aim to relieve symptoms and prevent recurrence while preserving splenic function. We examined the reported outcomes of laparoscopic surgery and percutaneous sclerotherapy in children. A systematic search of PubMed, Scopus, Embase, and the Cochrane Library was summarized according to PRISMA 2020. Clinical reports describing laparoscopic treatment or image-guided sclerotherapy were assessed. The primary outcome was reported cyst recurrence or persistence after treatment; secondary outcomes were additional intervention, adverse events, and length of hospital stay. Given the heterogeneity in design, follow-up, and endpoint definitions, results were summarized descriptively. The search identified 1868 records, of which 31 publications were included after screening. Twenty-six reports addressed laparoscopic surgery and five percutaneous sclerotherapy. The extracted cohorts comprised 205 laparoscopic and 72 sclerotherapy treatment records. Following laparoscopic unroofing, 37 recurrences were recorded among 103 patients (35.9%), compared with two among 102 patients undergoing partial or total splenectomy (2.0%). For sclerotherapy, 30 of 72 treatment records (41.7%) were classified as persistent or recurrent disease after initial treatment. Definitions of response and recurrence differed markedly between interventions, particularly when multiple sclerosis sessions were planned. Laparoscopic unroofing preserves splenic tissue but is followed by appreciable cyst recurrence in several pediatric series. Partial splenectomy offers more definitive cyst removal while retaining splenic parenchyma. Sclerotherapy avoids resection and remains an option in selected patients, although its course frequently entails repeated treatment. Differences in patient selection and outcome ascertainment preclude an unqualified ranking of these approaches.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216845/"
+  },
+  {
     "pmid": "43182040",
     "title": "The protective role of psychological flexibility in fostering positive psychosocial outcomes in multiple sclerosis: a latent profile analysis.",
     "date": "2026 Dec 13",
@@ -13908,6 +14156,22 @@
     "abstract": "Ocular microtremor (OMT) is a high-frequency, low-amplitude involuntary eye movement generated by brainstem activity and has potential as a biomarker for neurological disorders. Progress in OMT measurement has historically been limited by the difficulty of obtaining stable, high-quality recordings, with earlier methods often invasive or technically complex. Recent advances, including the development of the non-invasive iTremor ONE device, now enable reliable and accessible OMT measurement, renewing interest in its role as an indicator of brain function, including in multiple sclerosis (MS). This study assessed the measurement reliability of iTremor ONE and examined factors influencing OMT frequency, alongside an evaluation of its potential relevance in MS. OMT was recorded from both eyes of 132 participants (66 MS, 66 controls). Reliability was assessed using intraclass correlation coefficients (ICCs) and Bland-Altman analysis, and linear mixed-effects models characterised age-related trends and other covariates. OMT measured with iTremor ONE showed excellent reliability (ICC = 0.97) with narrow limits of agreement. Age demonstrated a strong nonlinear association with OMT frequency and was the dominant predictor of variability, while other covariates had minimal influence. A secondary MS-control comparison found no significant overall group difference, though interaction effects suggested lower OMT frequencies in younger MS participants. ROC analysis showed moderate discriminative ability (AUC=0.643), improving slightly in younger adults (AUC=0.657). These findings demonstrate that iTremor ONE provides robust OMT measurements and highlight age as a key determinant. OMT may have value within multimodal biomarker panels for early MS detection.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43205068/"
+  },
+  {
+    "pmid": "43216567",
+    "title": "Serum interleukin-36 and interleukin-36 receptor antagonist levels in relapsing-remitting multiple sclerosis: A case-control study of their association with disease status.",
+    "date": "2026 Dec 13",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Kouchaki E",
+      "Arefnezhad R",
+      "Azadchehr MJ",
+      "Motedayyen H",
+      "Jahed R"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a chronic autoimmune and neurodegenerative disorder characterized by persistent neuroinflammation and progressive neurological dysfunction. Interleukin-36 (IL-36) and interleukin-36 receptor antagonist (IL-36Ra), members of the IL-1 cytokine family, have recently emerged as important regulators of inflammatory responses. However, their biological and clinical significance in MS remains incompletely understood. This study aimed to investigate serum IL-36 and IL-36Ra concentrations and evaluate their potential discriminatory ability in distinguishing patients with relapsing-remitting multiple sclerosis (RRMS) from healthy controls. In this case-control study, serum IL-36 and IL-36Ra concentrations were measured using enzyme-linked immunosorbent assay (ELISA) in 40 patients with RRMS and 40 healthy controls. Receiver operating characteristic (ROC) curve analysis was performed to evaluate the potential diagnostic performance of these markers. Serum IL-36 and IL-36Ra concentrations were significantly higher in patients with RRMS than in healthy controls (12.73 ± 4.55 vs. 7.98 ± 3.66 pg/mL and 97.01 ± 34.11 vs. 62.03 ± 27.06 pg/mL, respectively; both p < 0.0001). In exploratory ROC analyses, IL-36 demonstrated an AUC of 0.819 with 80% sensitivity and 85% specificity, whereas IL-36Ra yielded an AUC of 0.796 with 67.5% sensitivity and 87.5% specificity. Elevated serum IL-36 and IL-36Ra levels may be associated with RRMS-related immune dysregulation, with both markers showing moderate discriminatory ability in exploratory comparisons with healthy controls. Larger studies involving diverse clinical populations are needed to establish their diagnostic specificity and clinical utility.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216567/"
   },
   {
     "pmid": "43177889",
@@ -15463,6 +15727,92 @@
     "abstract": "Addressing sex-based differences is critical to ensure equitable and evidence-based care for all people with multiple sclerosis (pwMS), especially considering that females compose the majority of pwMS. This retrospective observational study analyzes sex-based differences in an Italian cohort over the last 25 years. Data from 55,098 pwMS were extracted. Trends in the female-to-male (F:M) ratio of disease onset were analyzed by comparing three quinquennia (2000-2004, 2010-2014, and 2020-2024) and age-at-onset groups (0-29, 30-44, and over 45 years), and by estimating annual changes using joinpoint regression. Males and females were compared in disease course and treatment timing using a matched cohort, applying 1:1 propensity score matching based on key clinical and demographic variables. The estimated F:M ratio was 1.86 in the 2020-2024 period, -11% compared to 2000-2004 and -5% compared to 2010-2014. This decrease was most pronounced in people with a disease onset under the age of 45. Analysis of the propensity-score matched cohort revealed no significant sex-based differences in the time from onset to diagnosis and care management. A slight decreasing trend in F:M ratio was observed over the last 25 years, especially for pwMS with an onset before the age of 45, and needs to be further investigated. No differences in access to care or treatment approach were found between sexes, confirming established clinical differences and equitable access to care. A dramatic reduction in the time from onset to diagnosis and diagnosis to treatment for both sexes reflects improved healthcare access.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43211007/"
+  },
+  {
+    "pmid": "43215822",
+    "title": "Abstract Supplement: Public Health.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Nasuti PI",
+      "Lee S",
+      "Roque H",
+      "Han Y"
+    ],
+    "abstract": "Clinical trials and patient registries for mild cognitive impairment (MCI) and Alzheimer's disease (AD) often exclude individuals with certain characteristics, comorbidities or ongoing medication use, limiting generalisability. This study aims to characterise the broad, least-restricted MCI/AD population, as seen in routine clinical practice and quantify the prevalence of comorbidities and medication use frequently representing exclusion criteria in trials and registries. This retrospective observational cohort study used United States of America (US) Centers for Medicare and Medicaid Services insurance claims data. Individuals with a first recorded MCI/AD diagnosis (index date) between 1 January 2019 and 31 December 2022 were eligible. Selected comorbidities and medications were identified from records during the Baseline period, comprising 12 months prior to the index date. To ensure the index date reflected a newly diagnosed case of MCI/AD, individuals were required to have ≥12 months' continuous dual pharmacy and medical enrolment before and after the index date. In total, 460,775 people with newly diagnosed MCI/AD met the eligibility criteria (male: 41.7%; female: 58.3%). The three most common self-reported ethnicities were White (84.5%), Black (7.7%) and Asian (1.9%). Overall, 49.1% had >1 diagnosed psychiatric disorder (major depressive disorder, generalised anxiety disorder, bipolar disorder, schizophrenia, obsessive-compulsive disorder), 16.0% had a neurological disorder (Parkinson's, Huntington's disease, multiple sclerosis, epilepsy). Cardiometabolic disorders (stroke, myocardial infarction, heart failure) occurred in 38.1% of individuals. Nearly one-fifth (19.7%) had a malignant neoplasm and 21.7% had chronic kidney disease at Baseline; a substantial proportion of individuals (23.5%) were treated with anticoagulant and/or antiplatelet agents at Baseline. Sensitivity analyses demonstrated that comorbidity prevalence estimates remained broadly consistent across specifications, except in malignancy, where some expected variation was observed. People with newly diagnosed MCI/AD often have complex clinical profiles and multiple comorbidities that require long-term treatment and management. This large-scale study reflects the complexity and heterogeneity of real-world populations in the US. Recognising and accounting for these real-world complexities is essential when designing future studies or registries, to ensure people with more complex profiles are appropriately represented. It is also critical when interpreting clinical trial/registry data, as complexities directly influence generalisability of findings.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215822/"
+  },
+  {
+    "pmid": "43215421",
+    "title": "Abstract Supplement: Public Health.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Román CA"
+    ],
+    "abstract": "Research of Alzheimer's disease and related dementias (ADRD) is limited and mixed for people with multiple sclerosis (MS), with some studies arguing that MS is a protective factor against ADRD and others arguing that MS increases the risk and onset of ADRD. In addition to general information about the risk, manifestation, and prevalence of ADRD in MS remaining largely unknown, whether ADRD is an \"independent\" comorbid condition or plays a causal/contributory role to the development of ADRD is highly debated. The current study presents a narrative debate to fill a significant gap in our knowledge and provide a conceptual foundation for the MS-ADRD relationship. Systematic literature reviews were conducted using established scientific search engines (e.g., PubMed, Medline) with a focus on MS and ADRD. Primary exclusion criteria included: (1) absence of variables of interest; (2) article in language other than English or Spanish; and (3) non-peer reviewed articles and dissertations. Given the novelty of the topic and dearth of research, abstracts, case studies, and real-world clinical information (e.g., reports) were permitted. MS and ADRD do co-exist. There is overlap between the syndromes regarding the biological mechanisms, such as immuno-senescence, microglial activation, neurodegenerative changes, accelerated aging, tau seeding, astrocyte activation, and increased comorbid illnesses. It was proposed that biological processes, such as inflammation and damage to the brain over time, may be contributing factors to the development of dementia. In contrast, was reported that the biology of MS and related genetics protect against AD. Lower amyloid burden (50%; blood) has been observed in a large cohort of MS patients. Contextual factors (e.g., S/SDoH) and underrepresented populations were not often included in available studies. A conceptual model was also developed. Evidence continues to remain mixed about how MS and ADRD are related. We know the two syndromes co-occur, and while there is evidence of shared biological mechanisms, more work needs to be conducted to fully understand the relationship. The absence of factors that are known to be contributors to ADRD (e.g., S/SDoH) are crucial for fully understanding this relationship. Regardless, it is possible that these syndromes are linked.",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215421/"
+  },
+  {
+    "pmid": "43215364",
+    "title": "Abstract Supplement: Public Health.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Dellavale D",
+      "Godoy ME",
+      "Mostert CM",
+      "Aniotz CD",
+      "Ibañez A"
+    ],
+    "abstract": "ABO blood group antigens are expressed on red blood cell membranes and also on the surface of other human cells and tissues, including platelets, neurons, epithelia, and vascular endothelium. A substantial body of evidence links ABO antigens with the pathogenesis of various systemic diseases, particularly cardiovascular diseases (CVD). In vivo animal studies indicate a relevant role of the ABO locus in neurogenesis of sensory cells (olfactory system and inner ear). Thus, the clinical relevance of the ABO blood system may transcend transfusion/transplantation medicine, with potential (coagulation-related) modulatory effects on relevant dementia risk pathways including CVD and sensory impairments like hearing loss. Although some studies investigated associations between ABO blood groups, age-related neurodegeneration and dementia risk, most were conducted in high-income Western populations and yielded inconsistent findings. Cross-sectional study was conducted using Canonical Correlation Analysis (CCA) on population-level aggregated data from the Global Burden of Disease database, comprising prevalence estimates of 30 diseases across 126 countries spanning 6 continents. We elucidated latent dimensions underlying multivariate associations between ABO and Rh blood group phenotypes and dementia-spectrum outcomes across inter- and intra-continental populations. In the inter-continental analysis (Figure 1), differences in mean prevalence across continents were preserved. For the intra-continental approach, prevalence data of each continent were individually z-score normalized prior to concatenation into a single array. Blood group A disclosed the strongest associations with Alzheimer's disease (AD), CVD, and Ischemic Stroke (IS), with large effect size (Cohen's f This is the first cross-continental study on the ABO system in relation to dementia-spectrum outcomes. The findings assess the critical need for scalable and cost-effective population-level dementia risk prediction models to inform public health policies and intervention strategies, particularly in low-income Global South regions facing a projected rise in dementia prevalence.",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215364/"
+  },
+  {
+    "pmid": "43215331",
+    "title": "Abstract Supplement: Public Health.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Almeida SSC",
+      "Gomes AC"
+    ],
+    "abstract": "The age at menopause marks a critical neuroendocrine transition that may influence later-life cognitive health. Earlier estrogen deprivation has been linked to increased neuronal vulnerability, but large-scale population-based data are scarce. To investigate the association between age at menopause and dementia risk using real-world data from the TriNetX Global Research Network. We conducted a retrospective cohort study including women aged ≥18 years with a recorded diagnosis of menopause (ICD-10 N95). Participants were classified into two groups: early menopause (<45 years) and typical or late menopause (≥45 years). Women with prior diagnoses of dementia, multiple sclerosis, Parkinson's disease, epilepsy, or severe traumatic brain injury were excluded. Outcomes included incident dementia (ICD-10 F00-F03, G30, G31.*). Two analyses were performed: an unmatched crude comparison and an age-matched propensity score analysis. Risk ratios (RR) and hazard ratios (HR) were estimated using Cox regression and Kaplan-Meier survival analyses. In the crude analysis (n = 2,681,006), dementia incidence was 3.9% among women with menopause ≥45 years and 0.3% among those with menopause <45 years (HR 11.2, 95% CI, 10.4-12.0). After age matching (130,740 per group), the association reversed: early menopause was associated with higher dementia risk (0.6% vs. 0.4%, HR 2.95, 95% CI, 2.6-3.3). This indicates that the initial apparent effect was fully confounded by current age, and that early menopause independently predicts dementia. Early menopause (<45 years) is associated with nearly a threefold higher risk of dementia compared with menopause after age 45, after controlling for age. These findings highlight the need for gender-focused dementia prevention strategies and reinforce the relevance of reproductive history in cognitive aging.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215331/"
+  },
+  {
+    "pmid": "43213103",
+    "title": "Abstract Supplement: Drug Development.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Agus S",
+      "Furest O",
+      "Ilan Y"
+    ],
+    "abstract": "Setting a treatment strategy to prevent or slow the progression of a chronic disease, such as Alzheimer's Disease (AD) is challenging. Disease progression is non-linear, variable among patients, and there is a low response rate with a high-risk profile of newly available treatments for AD. The Constrained-Disorder-Principle (CDP) provides a platform for understanding the function of biological systems. A growing body of evidence shows that CDP-based interventions which comprise personalized biological noise, could improve response, even when treatment resistance is experienced. Life Lever is an AI/ML powered tool, which serves as a reminder with variance in dose and time, within the approved label. It is agnostic to condition or remedy and is using pre-defined measures (e.g., a lab or performance test, or patient-reported), to guide the variance pattern, in order to optimize the outcome. A set of open-label POC studies, with individuals, who have experienced a significant degree of treatment resistance, was conducted. Life lever was used to guide the pattern of the medical treatment, to which resistance was experienced. Outcome measures included biomarkers, function and disease scales. The follow up was between 6 and 12 weeks. The platform was tested in patients with congestive heart failure (CHF), multiple sclerosis (MS), Gaucher's Disease, metastatic cancer, and chronic pain. In most participants, consistent improvements were seen in majority of measures, including reduction of dose (e.g., diuretics in the CHF study), improved biomarkers (e.g., natriuretic peptides in CHF, imaging for MS and cancer), improvement on function (e.g., measured by the 10m walk test), and with good adherence (>80% engagement in a real-world setting, for >3 months). Life Lever can be combined with remedies that were tested in AD, showed some positive signals, but failed in pivotal studies, or was not pursued, due to dosing uncertainties, or even due to lack of proprietary. A POC study is being planned, whereby Life Lever will be combined with curcumin, in individuals with early-symptomatic AD. The primary endpoint will be based on plasma biomarkers. Additional endpoints will include cognitive and functional tests.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213103/"
+  },
+  {
+    "pmid": "43212911",
+    "title": "Abstract Supplement: Drug Development.",
+    "date": "2026 Dec",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": [
+      "Mukim RD",
+      "Xu Y",
+      "Evola V",
+      "Parmar M",
+      "Associate Professor of Pharmacology"
+    ],
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), initially developed for the treatment of type 2 diabetes and obesity, are now being investigated as potential therapies for neurological disorders at the intersection of metabolic and brain health. Semaglutide, a potent and long-acting GLP-1 RA, engages intracellular signaling pathways such as PI3K/Akt, cAMP/PKA, and MAPK in experimental systems, thereby modulating oxidative stress, mitochondrial function, autophagy, and neuroinflammation. These actions indicate broad neuroprotective potential, though most mechanistic data remain preclinical. This review synthesizes preclinical and clinical evidence on semaglutide across Alzheimer's disease (AD), Parkinson's disease (PD), stroke, multiple sclerosis, idiopathic intracranial hypertension (IIH), spinal cord injury (SCI), and psychiatric and neurodevelopmental conditions, with the strength of evidence varying by indication. Data from preclinical studies, observational cohorts, and randomized clinical trials were examined. In multiple AD models, semaglutide has been shown to reduce amyloid-B and tau-related pathology, attenuate microglial and astrocytic activation, improve mitochondrial and oxidative stress markers, and enhance performance on learning and memory tasks, although some studies in aged amyloid mice report neutral effects. In PD and experimental stroke models, semaglutide and related GLP-1 RAs mitigate a-synuclein associated changes, limit infarct size and apoptosis, and promote motor and functional recovery in rodents. Observational and cardiovascular outcome data in individuals with diabetes or obesity associate GLP-1 RA exposure, including semaglutide, with reduced risks of dementia and ischemic or small-vessel stroke, while early and exploratory human studies in IIH, SCI, and other CNS conditions suggest additional central nervous system relevant benefits. In early symptomatic AD, the phase 3 EVOKE and EVOKE+ trials of oral semaglutide did not demonstrate cognitive or functional benefit versus placebo, despite improvements in AD related biomarkers, underscoring the current gap between biomarker engagement and clinical efficacy. Collectively, these findings suggest that semaglutide engages shared metabolic, inflammatory, and neurotrophic pathways across neurodegenerative and cerebrovascular disorders, positioning it as a promising candidate for disease modification in dementia and related conditions. However, most human evidence is indirect or derived from secondary and observational analyses, and definitive conclusions will depend on results from dedicated, adequately powered clinical trials targeting neurological outcomes.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212911/"
   },
   {
     "pmid": "42983836",
@@ -18692,5 +19042,19 @@
     "abstract": "This Special Communication outlines a pragmatic, governance-aware schema for implementing digital twins (DTs) within a Learning Health System (LHS) and a companion Learning Research System (LRS), using multiple sclerosis (MS) as a translational model. Within the LHS, routine clinical data are transformed into actionable insights, while the LRS extends this process to discovery and iterative improvement. The NEurOinformatics Network (NEON) initiative initiated a DT framework for MS as a foundation for AI-enabled precision neurology. The DT integrates multimodal longitudinal data, including electronic health records, MRI, biomarkers, digital behavioral metrics, and registry datasets to model disease trajectories and guide individualized care. Synthetic data augment underrepresented cohorts, improving representativeness while safeguarding privacy. NEON's multi-phase roadmap spans ideation through early clinical translation. Integrated within the Great Plains Institutional Development Award (GP IDeA) Clinical and Translational Research Network, the project advances data infrastructure, workforce development, and AI-driven translational science across IDeA states. Emerging insights highlight the importance of team science and institution-wide collaboration, while addressing barriers related to interoperability, digital biomarker validation, and limited AI workforce capacity. Collectively, this work positions DTs as scalable and generalizable assets for precision neurology within LHS and LRS environments.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43201710/"
+  },
+  {
+    "pmid": "43213792",
+    "title": "Pharmacologic GSK3 inhibition promotes checkpoint-associated myeloid remodeling and attenuates chronic and relapsing experimental autoimmune encephalomyelitis.",
+    "date": "2026",
+    "journal": "Frontiers in immunology",
+    "authors": [
+      "Alkhimovitch A",
+      "Miller SD",
+      "Ifergan I"
+    ],
+    "abstract": "Myeloid cells are central regulators of neuroinflammation in multiple sclerosis (MS) and its preclinical model, experimental autoimmune encephalomyelitis (EAE), but strategies that promote their regulatory functions remain underexplored. Although pharmacologic inhibition of glycogen synthase kinase-3 (GSK3) can attenuate EAE, its effects on myeloid checkpoint programs and myelin-reactive responses during relapse remain incompletely defined. We used SB216763 to examine the effects of pharmacologic GSK3 inhibition on the phenotype of healthy-donor human CD14 In human monocytes, SB216763 increased total β-catenin protein levels and promoted a checkpoint-enriched, cytokine-restrained phenotype characterized by increased programmed death ligand 1 (PD-L1) and PD-L2 expression and reduced frequencies of IL-12p40-, IL-23p19-, and IL-1β-expressing cells. Murine CD11b These findings extend prior efficacy studies by defining checkpoint-associated myeloid and T-lymphocyte remodeling during therapeutic relapsing-remitting EAE and support a contribution of PD-L1-associated signaling to disease restraint during SB216763 treatment.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213792/"
   }
 ]
