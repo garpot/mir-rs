@@ -481,6 +481,65 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198017/"
   },
   {
+    "pmid": "43217080",
+    "title": "Background incidence rates of 10 autoimmune disease flares: a population-based cohort study using data from over 70 million individuals.",
+    "date": "2027 Jan",
+    "journal": "EClinicalMedicine",
+    "authors": [
+      "Riefolo F",
+      "Durán CE",
+      "Gini R",
+      "Messina D",
+      "Roberto G",
+      "Pazos I",
+      "Luxi N",
+      "Riera-Arnau J",
+      "Solorzano M",
+      "Mohammadi S",
+      "Vilaseca A",
+      "Morton K",
+      "Barbieri E",
+      "Sturniolo G",
+      "Chiusaroli L",
+      "Riveiro-Barciela M",
+      "Davies M",
+      "Zafon C",
+      "Viapiana O",
+      "Rotta D",
+      "Borruel N",
+      "Dhanda S",
+      "Roy D",
+      "Ingrasciotta Y",
+      "Carollo M",
+      "Erra A",
+      "Lopez-Lasanta M",
+      "Rossini M",
+      "Bellitto C",
+      "Villalobos F",
+      "Nordeng H",
+      "Zidan M",
+      "Castillo-Cano B",
+      "Martín-Merino E",
+      "Carreras JJ",
+      "Urchueguía-Fornes A",
+      "Souverein P",
+      "Jové J",
+      "Droz C",
+      "Svingel LS",
+      "Ehrenstein V",
+      "Vo T",
+      "Tolppanen AM",
+      "Poblador-Plou B",
+      "Santos-Mejías A",
+      "Pacurariu A",
+      "Cohet C",
+      "Sturkenboom M"
+    ],
+    "abstract": "Measuring background incidence rates (IRs) of autoimmune disease flares using large-scale electronic health record (EHR) data sources is challenging as these events are often not recorded. This study developed tailored algorithms to identify disease flares and estimate background IRs, and 6- and 12-month cumulative incidence of flares of Graves' disease, Hashimoto's thyroiditis, polyarteritis nodosa, autoimmune hepatitis, rheumatoid arthritis, psoriatic arthritis, multiple sclerosis, erythema nodosum, systemic lupus erythematosus, and ulcerative colitis in EHR data sources. We conducted a multi-database cohort study from January 2017 to the latest data available (from March 2022 to March 2024) in ten data sources from seven European countries (Spain, Italy, United Kingdom, Norway, Denmark, Finland, France). Disease-specific cohort inclusion started with the first index diagnosis of each autoimmune disease of interest. Follow-up started 30-90 days after cohort entry, depending on the condition, and stopped at the earliest of death, loss to follow-up, or last data extraction date. Follow-up was interrupted upon occurrence of a flare or vaccination, and resumed after 30-90 days, depending on the condition. The study accessed data on >70.9 million individuals. Flare background IRs varied across conditions and data sources. Overall, the IRs decreased after the first flare episode in most of the cohorts and were higher in females than in males, except for autoimmune hepatitis and polyarteritis nodosa. The risk of developing flares within twelve months after the autoimmune disease index diagnosis was around 20-50% for all conditions, and <30% for Hashimoto's thyroiditis, multiple sclerosis, and polyarteritis nodosa. Medicine use was the most important component in identifying IRs of flares. This population-based estimates of flare incidence across 10 autoimmune diseases found that first-flare IRs exceeded that of subsequent flares, with 12-month flare risk of 30-50% for most diseases. Medication records accounted for 90% of flare identification. This work may support future safety signal evaluation of vaccines and other medicinal products, while paving the way for strategies to identify flares of the selected diseases in EHR databases. This study was funded by the European Medicines Agency (Framework service contract no. EMA/2020/46/TDA/L5.06).",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217080/"
+  },
+  {
     "pmid": "43197976",
     "title": "Burden of Multiple Sclerosis Across the United States, 1990-2021: A Systematic Analysis for the Global Burden of Disease Study 2021.",
     "date": "2027 Feb 9",
@@ -1003,6 +1062,37 @@
     "abstract": "Accurate discrimination of inflammatory demyelinating diseases remains clinically challenging, particularly in seronegative cases where conventional diagnostic biomarkers are absent. Existing metabolomic studies have largely relied on pairwise classification approaches, which do not capture shared and disease-specific metabolic components across related disorders. Here, we investigated whether integrated metabolomics and lipidomics combined with a multi-axis modelling framework could resolve disease-specific and overlapping metabolic structure across inflammatory demyelinating diseases, including double-negative cases (DN). Serum samples from relapsing-remitting multiple sclerosis (RRMS, n = 29), secondary progressive MS (SPMS, n = 20), primary progressive MS (PPMS, n = 4), aquaporin-4 antibody-positive neuromyelitis optica spectrum disorder (AQP4-NMOSD; n = 49), myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD; n = 18), and DN cases (n = 41) were analysed using nuclear magnetic resonance (NMR) metabolomics and liquid chromatography-mass spectrometry (LC-MS) lipidomics. Independent supervised models were trained, and outputs were transformed to logit probabilities (P_MOGAD, P_AQP4-NMOSD, P_SPMS) to construct a three-dimensional metabolic disease space, into which all individuals were projected. The combined model showed strong discrimination across disease groups (MS vs. antibody-mediated disease AUC = 0.938; RRMS vs. NMOSD AUC = 0.962; RRMS vs. MOGAD AUC = 0.920), with lower separation for RRMS vs. SPMS (AUC = 0.887). In the two-axis space, RRMS, NMOSD, and MOGAD formed clearly distinct regions, while DN and SPMS cases associated with the MOGAD axis. Adding a third SPMS axis separated SPMS from DN and captured an additional progression-related component. The position in this 3D space reflects how closely individuals aligned with different disease components rather than forcing discrete classification. Key discriminatory features included myo-inositol, glucose, histidine, and lipid-related measures (phosphatidylcholines, high-density lipoproteins), with consistent differences between MS and antibody-mediated disease. Multi-axis probabilistic modelling defines a continuous metabolic disease space that captures both shared and disease-specific components across inflammatory demyelinating disorders. Rather than enforcing discrete classification, this framework resolves overlapping and clinically ambiguous phenotypes, improves separation of progressive and seronegative cases, and reveals DN as a heterogeneous entity that is metabolically distinct from MS while demonstrating closer proximity to MOGAD. The compatibility of this analytical approach with clinically deployable metabolomics platforms highlights its potential utility for improving disease classification and patient stratification in inflammatory demyelinating disorders.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43206980/"
+  },
+  {
+    "pmid": "43218514",
+    "title": "Intrathecal mesenchymal stem cell therapy in progressive multiple sclerosis: integrated blood and CSF profiling in the SMART-MS randomized trial.",
+    "date": "2026 Sep 29",
+    "journal": "Fluids and barriers of the CNS",
+    "authors": [
+      "Kleftogiannis D",
+      "Gavasso S",
+      "Eidem LE",
+      "Haugsøen JB",
+      "Holmøy T",
+      "Steffensen L",
+      "Wesnes K",
+      "Rojewski M",
+      "Barsnes H",
+      "Al-Sharabi N",
+      "Mohamed-Ahmed S",
+      "Ytterdal M",
+      "Sandvik CE",
+      "Torkildsen Ø",
+      "Schrezenmeier H",
+      "Mustafa K",
+      "Berven FS",
+      "Bø L",
+      "Kråkenes T",
+      "Kvistad CE"
+    ],
+    "abstract": "Therapeutic options for progressive multiple sclerosis (MS) remain limited, and the mechanisms engaged by intrathecal mesenchymal stem cell (MSC) therapy are incompletely understood. MSCs are proposed to exert immunomodulatory and trophic effects, yet most studies rely on targeted biomarkers and lack systems-level analysis across immune compartments. Here, we applied an integrated blood-cerebrospinal fluid (CSF) multi-omics framework to characterize responses after intrathecal MSC exposure in patients with progressive MS enrolled in the SMART-MS trial, a randomized, placebo-controlled crossover study of a single intrathecal MSC injection. Although the trial did not demonstrate a neuro-regenerative signal for the primary endpoint, exploratory MRI findings and adverse events, including fever and back pain, suggested localized responses after intrathecal administration. Within the 18-participant SMART-MS cohort, peripheral blood mass cytometry was analysed longitudinally across baseline, six months, and 12 months, whereas matched CSF proteomics was analysed using paired baseline and six-month samples from the first treatment period. Immune phenotypes and marker-derived functional program scores were quantified using mixed-effects modelling. To summarize CSF proteomic changes, we generated exploratory composite scores reflecting extracellular matrix/interface-associated, innate/vascular inflammatory, metabolic/cytoskeletal, and reactivity-associated proteins. These scores enabled exploratory integration with circulating immune programs. MSC exposure was not associated with broad remodelling of peripheral immune-cell composition or marker-derived functional programs across circulating lymphocyte, monocyte, B-cell, and NK-cell populations. Instead, the most consistent treatment-associated changes were observed within the CSF proteome, where MSC exposure was associated with coordinated extracellular-matrix-associated protein changes, including fibrillar collagens and matrix-regulatory proteins, together with changes in innate, vascular, metabolic, and cytoskeletal pathways. Inflammatory, metabolic, and reactivity-associated CSF protein signatures tended to show greater changes in exploratory analyses of patients with adverse events or spinal MRI reactivity, consistent with heterogeneous local responsiveness rather than a uniform response. Cross-compartment analyses showed weak and heterogeneous coupling between circulating immune programs and CSF proteomic changes. Together, these findings suggest that intrathecal MSC exposure in progressive MS is associated with compartmentalized CSF proteomic changes rather than broad systemic immune alterations. This study demonstrates the value of integrated blood-CSF profiling for dissecting treatment-associated biology in CNS-targeted interventional trials.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218514/"
   },
   {
     "pmid": "42940001",
@@ -11895,6 +11985,25 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198294/"
   },
   {
+    "pmid": "43217623",
+    "title": "One-year changes in multimodal evoked potentials, disability, and neuropsychological status in primary progressive multiple sclerosis.",
+    "date": "2026 Dec 9",
+    "journal": "Biomolecules & biomedicine",
+    "authors": [
+      "Duranović J",
+      "Pavelin S",
+      "Duka Glavor K",
+      "Dolić K",
+      "Šoda J",
+      "Režić Mužinić N",
+      "Đogaš Z",
+      "Rogić Vidaković M"
+    ],
+    "abstract": "Disability progression in primary progressive multiple sclerosis (PPMS) may not be fully captured by the Expanded Disability Status Scale (EDSS). This exploratory single-center cohort study examined one-year changes in disability, multimodal evoked potentials (EPs), and neuropsychological status in 15 adults with PPMS receiving ocrelizumab. All participants completed both study visits. Disability was assessed using the EDSS, Nine-Hole Peg Test (9HPT), and Timed 25-Foot Walk (T25FW); neurophysiology using visual (VEPs), somatosensory (SEPs), and motor evoked potentials (MEPs); and neuropsychological status using measures of cognition, fatigue, mood, and disease impact. Analyses included Wilcoxon signed-rank tests, Spearman and partial Spearman correlations, and linear mixed-effects models. T25FW completion time increased over one year (p = 0.012), whereas no statistically significant changes were detected in EDSS scores, 9HPT performance, or neuropsychological measures. Significant EP changes included prolonged VEP N75 and P100, SEP N20, and lower-limb MEP latencies (p < 0.05). At follow-up, EP parameters were associated with general or pyramidal EDSS scores. Associations with manual dexterity and leg mobility remained after adjustment for general EDSS score, age, and disease duration. These findings suggest partly divergent short-term changes across domains and support further evaluation of multimodal EPs as objective measures of neurophysiological change. The small sample, unadjusted multiple comparisons, and one-year observation period limit interpretation. The findings do not establish greater sensitivity than EDSS, prediction of future progression, or clinical utility and require confirmation in larger independent cohorts.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217623/"
+  },
+  {
     "pmid": "42987244",
     "title": "Impact of 2024 Revisions of Multiple Sclerosis Diagnostic Criteria in People With Radiologically Isolated Syndrome.",
     "date": "2026 Dec 8",
@@ -13011,6 +13120,50 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43135210/"
   },
   {
+    "pmid": "43219139",
+    "title": "McArdle Sign in Multiple Sclerosis.",
+    "date": "2026 Dec 21",
+    "journal": "The Canadian journal of neurological sciences. Le journal canadien des sciences neurologiques",
+    "authors": [
+      "Ntoskas K",
+      "Doskas T"
+    ],
+    "abstract": "",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219139/"
+  },
+  {
+    "pmid": "43219132",
+    "title": "Reviewer Comment on Giacobbe et al. \"Treating Depression in Multiple Sclerosis with Transcranial Magnetic Stimulation: A Pilot Study\".",
+    "date": "2026 Dec 21",
+    "journal": "The Canadian journal of neurological sciences. Le journal canadien des sciences neurologiques",
+    "authors": [
+      "Peters A",
+      "Morrow SA"
+    ],
+    "abstract": "",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219132/"
+  },
+  {
+    "pmid": "43218696",
+    "title": "Clinical Drug-Drug Interaction Study to Evaluate the Effect of Gemfibrozil and Rifampicin on the Pharmacokinetics of Tolebrutinib in Healthy Male Volunteers.",
+    "date": "2026 Dec 21",
+    "journal": "Clinical drug investigation",
+    "authors": [
+      "Nicolas O",
+      "Vitse O",
+      "Brun P",
+      "Soubayrol P",
+      "Delfolie A",
+      "Jiang H",
+      "Krupka E"
+    ],
+    "abstract": "Tolebrutinib is a brain-penetrant, orally administered, irreversible inhibitor of Bruton's tyrosine kinase. In Phase 3 studies, tolebrutinib treatment consistently delayed disability accumulation in people with multiple sclerosis. To evaluate any impact on tolebrutinib exposure due to concomitant administration of gemfibrozil, a strong cytochrome P450 (CYP) 2C8 inhibitor, and rifampicin, a strong CYP inducer. This was a Phase 1, open-label, single-center, two-cohort, two-period, one-sequence, drug-drug interaction study (NCT06064539) in healthy male volunteers. The gemfibrozil cohort was treated with a single dose of 60 mg tolebrutinib alone followed by repeated doses of twice daily (BID) 600 mg gemfibrozil for 6 days with coadministration of a single dose of 60 mg tolebrutinib on the last day. A similar protocol was followed for the rifampicin cohort (600 mg rifampicin once daily (QD) for 8 days). The pharmacokinetic (PK) variables (maximum plasma concentrations [C Of the total of 30 enrolled participants (15 per cohort), 29 participants completed this study; one participant from the gemfibrozil cohort withdrew from the study due to personal reasons, and no associated AEs were reported. The coadministration of gemfibrozil increased the C The coadministration of tolebrutinib with gemfibrozil or rifampicin substantially altered the PK parameters (C",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218696/"
+  },
+  {
     "pmid": "43125481",
     "title": "FTY720-(S)-P Induces Redox-Driven Mitochondrial Dysfunction and Apoptotic Cell Death in TM3 Leydig Cells: An in Vitro Study.",
     "date": "2026 Dec 2",
@@ -13261,6 +13414,71 @@
     "abstract": "Noninferiority of rituximab to ocrelizumab in relapsing multiple sclerosis depends on the endpoint and margin. We examined sensitivity to margin scale, comparator relapse rate, priors and observational borrowing. We reanalyzed the OVERLORD-MS annualized relapse rate (ARR) difference under three priors and pooled two adjusted cohort rate ratios using a Bayesian random-effects model. We translated relative effects into absolute differences across comparator rates and examined comparator-rate uncertainty, rescaled margins and exploratory borrowing. The randomized ARR difference was 0.050 relapses per patient-year (95% credible interval -0.020 to 0.120). Probabilities of a difference below 0.10 were 0.920, 0.887 and 0.979 under vague, sceptical and enthusiastic priors, respectively; the vague-prior probability below 0.05 was 0.501. Rescaling the absolute margin to a rate-ratio margin of 1.63 gave vague-prior probabilities of 0.244-0.575 at comparator ARRs of 0.04-0.09. The observational rate ratio was 1.78 (95% credible interval 0.88-3.41). Conditional probabilities of an absolute excess below 0.10 were 0.978 and 0.766 at comparator ARRs of 0.04 and 0.09; propagating comparator-rate uncertainty gave 0.886-0.981. Randomized secondary MRI evidence gave a probability of 0.983 of meeting its margin of -10% points. Noninferiority probabilities depend on margin scale, comparator relapse rate and assumptions. The historical 0.10 absolute margin is permissive at low relapse rates. High probabilities do not establish clinical equivalence or remove confounding. Interpretation should prioritize randomized-only inference; borrowing remains exploratory.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43215091/"
+  },
+  {
+    "pmid": "43218102",
+    "title": "[Geographic variation in neurologist density and distribution of patients with neurological diseases in Japan: a prefecture-level cross-sectional study].",
+    "date": "2026 Dec 19",
+    "journal": "Rinsho shinkeigaku = Clinical neurology",
+    "authors": [
+      "Arai A"
+    ],
+    "abstract": "A prefecture-level cross-sectional study was conducted to examine the relationship between Neurologist (Board-Certified Member of the Japanese Society of Neurology) density (per 100,000 population) and the number of holders of medical expense certificates for designated intractable neurological diseases in Japan. The densities of Neurologists across prefectures were standardized as deviation values and compared with those of Fellows of the Japanese Society of Internal Medicine and Board-Certified Members of the Japanese Circulation Society. For all three specialist groups, deviation values were consistently lower in eastern Japan, suggesting that the current situation cannot be fully explained by the conventional urban-rural dichotomy. Multivariable regression analyses revealed that Neurologist density was significantly and positively associated with the number of Parkinson disease subsidy certificate holders, whereas no significant association was observed with multiple sclerosis subsidy certificate holders. Although this study is limited by its prefecture-level ecological design, the findings suggest that the geographic distribution of Neurologists may be associated with the supply-demand structure of neurological care for patients with designated intractable neurological diseases.",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218102/"
+  },
+  {
+    "pmid": "43216978",
+    "title": "Baseline sleepiness as a modifier of wake-promoting treatment effects in multiple sclerosis fatigue: A Bayesian secondary analysis of TRIUMPHANT-MS.",
+    "date": "2026 Dec 19",
+    "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+    "authors": [
+      "Lee NJ",
+      "Waubant E",
+      "Nourbakhsh B"
+    ],
+    "abstract": "In TRIUMPHANT-MS, a randomized crossover trial in people with multiple sclerosis (MS) fatigue, amantadine, modafinil, and methylphenidate were not better than placebo, but a post hoc analysis suggested benefit from modafinil and methylphenidate in participants with excessive daytime sleepiness. To estimate how the effect of each drug changes with baseline Epworth Sleepiness Scale (ESS) scores and the probability of clinically meaningful benefit at different ESS values. We modeled post-period fatigue scores using generalized estimating equations with interactions between treatment and continuous ESS, and applied empirical-Bayes shrinkage to the treatment terms. In 136 participants, treatment-by-sleepiness interaction coefficients per 1 SD were -0.33 (95% CI -3.32 to 2.65), -2.87 (-6.03 to 0.29), and -3.57 (-5.82 to -1.33) for amantadine, modafinil, and methylphenidate, respectively. At a baseline ESS of 20, posterior probabilities of at least a 4-point fatigue improvement versus placebo were 0.5% for amantadine, 25.7% for modafinil, and 68.5% for methylphenidate. Methylphenidate interaction persisted in analyses addressing regression to the mean. Excessive sleepiness at baseline may identify a subgroup of people with MS fatigue who respond differently to treatment. With higher sleepiness, methylphenidate and modafinil were more effective than placebo. These observations need prospective validation. ClinicalTrials.gov, NCT03185065.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216978/"
+  },
+  {
+    "pmid": "43216977",
+    "title": "Age and baseline IgG levels predict hypogammaglobulinemia during anti-CD20 therapy in multiple sclerosis.",
+    "date": "2026 Dec 19",
+    "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+    "authors": [
+      "Steinegger L",
+      "Kana V",
+      "Otto F",
+      "Weller M",
+      "Herwerth M",
+      "Roth P"
+    ],
+    "abstract": "Anti-CD20 therapies are widely used in multiple sclerosis, but the impact of age on hypogammaglobulinemia risk remains unclear. We compared the incidence and predictors of hypogammaglobulinemia in older versus younger people with multiple sclerosis receiving anti-CD20 therapy. In this retrospective single-center cohort study, people with multiple sclerosis treated with ocrelizumab, rituximab, or ofatumumab were grouped by age at treatment initiation (18-40 vs ⩾50 years). The primary outcome was hypogammaglobulinemia (IgG < 7 g/L) within 24 months. Secondary outcomes included time to hypogammaglobulinemia, longitudinal IgG dynamics, infections, and IgM/IgA hypogammaglobulinemia. A total of 116 people with multiple sclerosis were included (58 per group). Hypogammaglobulinemia within 24 months occurred more often in older than younger people with multiple sclerosis (27.6% vs 6.9%). Age ⩾50 years was associated with increased risk in univariable analysis (odds ratio: 5.14; p = 0.006) and remained independently associated after adjustment for baseline IgG (adjusted odds ratio: 4.75; p = 0.026). Higher baseline IgG was strongly associated with lower risk (adjusted odds ratio per 1 g/L: 0.24; p < 0.001). In time-to-event analyses, the age effect was attenuated after adjustment for baseline IgG. Both older age and lower baseline IgG were associated with hypogammaglobulinemia risk. Risk stratification before anti-CD20 therapy should integrate baseline humoral immune status in addition to age.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216977/"
+  },
+  {
+    "pmid": "43216974",
+    "title": "Mild gait impairment in multiple sclerosis: wearable sensor - derived gait domains identify motor abnormalities despite normal neurological examination.",
+    "date": "2026 Dec 19",
+    "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+    "authors": [
+      "Banks SA",
+      "Jahanian O",
+      "Howe CL",
+      "Zhao KD",
+      "Pittock SJ",
+      "Sagen JA",
+      "Flanagan EP",
+      "Keegan BM",
+      "Kantarci OH",
+      "Ali F",
+      "Tobin WO"
+    ],
+    "abstract": "People with multiple sclerosis often report motor symptoms that are not detectable on routine neurologic examination. The aim of this study is to identify gait domains associated with early motor impairment in people with multiple sclerosis with normal neurologic examinations. Twenty-seven people with multiple sclerosis who had normal neurologic examinations and 41 healthy controls completed a natural-pace Timed 25-Foot Walk and tests of balance and gait using Clario's OPAL™ devices. Analysis included principal component analysis and adjusted logistic regression controlling for age, sex, and height. People with multiple sclerosis with normal neurologic examinations had low self-reported disability (median Patient-Determined Disease Steps: 0, interquartile range: 0-1). Principal component analysis identified five independent gait domains explaining 85.6% of gait variance. Adjusted logistic regression demonstrated that the domain containing metrics of forward progression and foot mechanics (stride length, speed, toe-off angle, foot-strike angle) independently distinguished people with multiple sclerosis from healthy controls (odds ratio: 0.40, 95% confidence interval: 0.21-0.78). Descriptive analyses demonstrated that people with multiple sclerosis had slower gait speed, shorter stride length, increased double-support time, and altered ankle kinematics. Among people with multiple sclerosis with normal neurological examinations and minimal self-reported disability, alterations in forward progression and foot mechanics represent the gait domain most associated with multiple sclerosis after adjustment and may represent an early manifestation of multiple sclerosis-related motor dysfunction that warrants further validation.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216974/"
   },
   {
     "pmid": "43194441",
@@ -14172,6 +14390,20 @@
     "abstract": "Multiple sclerosis (MS) is a chronic autoimmune and neurodegenerative disorder characterized by persistent neuroinflammation and progressive neurological dysfunction. Interleukin-36 (IL-36) and interleukin-36 receptor antagonist (IL-36Ra), members of the IL-1 cytokine family, have recently emerged as important regulators of inflammatory responses. However, their biological and clinical significance in MS remains incompletely understood. This study aimed to investigate serum IL-36 and IL-36Ra concentrations and evaluate their potential discriminatory ability in distinguishing patients with relapsing-remitting multiple sclerosis (RRMS) from healthy controls. In this case-control study, serum IL-36 and IL-36Ra concentrations were measured using enzyme-linked immunosorbent assay (ELISA) in 40 patients with RRMS and 40 healthy controls. Receiver operating characteristic (ROC) curve analysis was performed to evaluate the potential diagnostic performance of these markers. Serum IL-36 and IL-36Ra concentrations were significantly higher in patients with RRMS than in healthy controls (12.73 ± 4.55 vs. 7.98 ± 3.66 pg/mL and 97.01 ± 34.11 vs. 62.03 ± 27.06 pg/mL, respectively; both p < 0.0001). In exploratory ROC analyses, IL-36 demonstrated an AUC of 0.819 with 80% sensitivity and 85% specificity, whereas IL-36Ra yielded an AUC of 0.796 with 67.5% sensitivity and 87.5% specificity. Elevated serum IL-36 and IL-36Ra levels may be associated with RRMS-related immune dysregulation, with both markers showing moderate discriminatory ability in exploratory comparisons with healthy controls. Larger studies involving diverse clinical populations are needed to establish their diagnostic specificity and clinical utility.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216567/"
+  },
+  {
+    "pmid": "43217898",
+    "title": "Comment on \"Hyperreflective foci as a biomarker of retinal inflammation, degeneration, and visual function in multiple sclerosis and neuromyelitis optica spectrum disorder\".",
+    "date": "2026 Dec 13",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Arya R",
+      "Shakya H",
+      "Mohapatra AK"
+    ],
+    "abstract": "",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217898/"
   },
   {
     "pmid": "43177889",
