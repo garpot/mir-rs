@@ -1,5 +1,96 @@
 [
   {
+    "nct_id": "NCT00001532",
+    "title": "Role of Genetic Factors in the Development of Lung Disease",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "1996-09-13",
+    "last_update": "2026-12-21",
+    "interventions": [],
+    "summary": "This study is designed to evaluate the genetics involved in the development of lung disease by surveying genes involved in the process of breathing and examining the genes in lung cells of patients with lung disease.\n\nThe study will focus on defining the distribution of abnormal genes responsible for processes directly involved in different diseases affecting the lungs of patients and healthy volunteers.\n\nOptional CT Sub-study\n\nThe standard CT scan will be compared to the low dose radiation CT scan for the 150 subjects enrolled in the sub-study to assess the variation between the two techniques. Specifically, the quantitative computer aided detection of lung CT abnormalities from LAM can be compared to assess whether low radiation dose CT exams is an alternative to conventional CT to monitor disease\n\nstatus.\n\nThis optional sub-study will be offered to up to 100 adult subjects with lung disease and up to 50 children age 9 and older with CF. Children will not be enrolled in the optional CT sub-study unless they have had a standard CT scan for medical purposes to use in comparison. One additional low dose radiation CT scan of the chest may be done as part of this sub-study when these subjects have their next annual CT scan.",
+    "url": "https://clinicaltrials.gov/study/NCT00001532"
+  },
+  {
+    "nct_id": "NCT07299019",
+    "title": "A Study of Orelabrutinib in Patients With Secondary Progressive Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-03-23",
+    "last_update": "2026-12-21",
+    "interventions": [
+      "Orelabrutinib",
+      "Placebo"
+    ],
+    "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with non-active Secondary Progress MS. Patients will be treated for approximately 24 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 990 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
+    "url": "https://clinicaltrials.gov/study/NCT07299019"
+  },
+  {
+    "nct_id": "NCT00794352",
+    "title": "Comprehensive Multimodal Analysis of Neuroimmunological Diseases of the Central Nervous System",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2008-10-01",
+    "last_update": "2026-12-21",
+    "interventions": [],
+    "summary": "Inflammatory or degenerative diseases of the brain and spinal cord, such as multiple sclerosis, may be related to problems with an individual s immune system. However, more information is needed on the ways in which the cells of the immune system interact with the central nervous system (CNS). This study will compare tests performed on both healthy volunteers and individuals who have signs or symptoms of immune-related damage to their CNS.\n\nThis study will include two groups of subjects at least 12 years old. Subjects will either have symptoms of immune-related CNS damage, or will be healthy volunteers selected for comparison purposes.\n\nStudy participants will visit the NIH Clinical Center on an outpatient basis for an initial evaluation visit. During the visit, patients will provide a comprehensive medical history and undergo a neurological examination, and will provide blood samples for research purposes. The healthy volunteers will be asked to schedule a return visit for a magnetic resonance imaging (MRI) procedure, and may be asked to undergo other tests requested by the study researchers on an as-needed basis. The group of patients with symptoms of immune-related CNS damage will be asked to undergo a series of tests, including the following:\n\n* MRI procedures, with a minimum of three brain MRIs and one spinal cord MRI taken approximately 4 weeks apart\n* A diagnostic lumbar puncture, performed on an outpatient basis\n* Tests of brain and vision activity\n* Additional blood and tissue samples\n\nPatients with symptoms of immune-related CNS damage may be offered the opportunity to participate in additional followup tests with NIH researchers.",
+    "url": "https://clinicaltrials.gov/study/NCT00794352"
+  },
+  {
+    "nct_id": "NCT04387734",
+    "title": "Effects of Ocrevus in Relapsing Multiple Sclerosis",
+    "status": "COMPLETED",
+    "phase": [
+      "PHASE4"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2021-02-05",
+    "last_update": "2026-12-21",
+    "interventions": [
+      "Ocrelizumab",
+      "Platform"
+    ],
+    "summary": "The purpose of this study is to test if people with relapsing multiple sclerosis (RMS) can improve ambulatory functions after one-year treatment with Ocrevus in comparison with other Disease Modifying Treatments (DMT). Sixty qualified individuals with RMS will be evenly assigned into two groups: Ocrevus and other DMT. Each group will receive the respective treatment following the FDA regulations over the one-year course. Their ambulatory functions will be assessed five times three months apart. In addition, they will receive brain MRI scans three times six months apart. Their ambulatory functions and MRI measurements will be compared between groups over time to fulfill the purposes of this study.",
+    "url": "https://clinicaltrials.gov/study/NCT04387734"
+  },
+  {
+    "nct_id": "NCT04917705",
+    "title": "Search for Diagnostic and Prognostic Biomarkers in Systemic Sclerosis and Inflammatory Myopathies",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2021-11-25",
+    "last_update": "2026-12-21",
+    "interventions": [
+      "Collection of biological samples"
+    ],
+    "summary": "Systemic sclerosis and inflammatory myopathies, which sometimes combine (scleromyositis), have shared pathophysiological elements. In both diseases, many cell subtypes are involved in damage to organs such as T lymphocytes, B lymphocytes, and unconventional (non-B, non-T) lymphocytes called innate lymphoid cell (ILC). The increasing complexity of our understanding of the immune system (multiplication of recognized cell subtypes) also makes the strategies for analyzing pathophysiological mechanisms more complex. Currently, no biomarker perfectly predicts the phenotype and evolution of patients. Multi-OMIC analyzes will be performed (identification of cell populations as well as genomic, transcriptomic and proteomic characterization) in blood and tissue samples (skin and muscle biopsy) in patients with systemic sclerosis and inflammatory myopathies, with the objective of identifying discriminating molecular signatures (biomarkers) according to the characteristics of the disease and its evolution.",
+    "url": "https://clinicaltrials.gov/study/NCT04917705"
+  },
+  {
+    "nct_id": "NCT08005998",
+    "title": "The Effect of Stroboscopic Visual Interruption-Based Balance Training on Muscle Mechanical Properties, Postural Control, and Gait in Individuals With Multiple Sclerosis",
+    "status": "NOT_YET_RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2027-01-01",
+    "last_update": "2026-12-21",
+    "interventions": [
+      "Stroboscopic Glasses",
+      "Balance Training"
+    ],
+    "summary": "The goal of this clinical trial is to learn whether adding stroboscopic glasses (glasses that briefly and repeatedly block vision) to balance training improves balance, walking, and lower-leg muscle properties in adults aged 18-55 with multiple sclerosis (MS) who have mild to moderate disability (EDSS 0-4).\n\nThe main questions it aims to answer are:\n\n* Does stroboscopic balance training improve postural control (standing balance) more than standard balance training?\n* Does it improve walking and functional mobility?\n* Does it change the mechanical properties (tone, stiffness, elasticity) of the leg muscles, and are these changes related to balance and walking? Researchers will compare balance training with stroboscopic glasses to the same type of balance training without the glasses to see whether intermittently reducing vision helps people with MS rely more on their other senses (body position sense and inner-ear balance) to keep their balance.\n\nParticipants will:\n\n* Be randomly assigned to one of two groups\n* Attend supervised balance exercise sessions 2 times a week for 6 weeks (30-35 minutes per session)\n* Complete balance, walking, cognitive, and muscle measurements before and after the 6-week program",
+    "url": "https://clinicaltrials.gov/study/NCT08005998"
+  },
+  {
     "nct_id": "NCT07321093",
     "title": "A Study of the Efficacy and Safety of BCD-281 in Patients With Relapsing-Remitting Multiple Sclerosis",
     "status": "ACTIVE_NOT_RECRUITING",
@@ -32,6 +123,41 @@
     ],
     "summary": "Multiple sclerosis (MS) is a chronic, autoimmune, and demyelinating disease that affects the central nervous system and predominantly occurs in young adults. In addition to various sensory, motor, and cognitive impairments, as well as deficits in balance and gait, the majority of individuals with MS experience upper extremity dysfunction, including tremor, impaired coordination, and muscle weakness. Upper extremity function plays a crucial role in activities of daily living and participation among individuals with MS. Impairments in fine motor skills (67%), difficulties in manipulating and carrying objects (59%), and reduced handwriting ability (56%) have been reported in this population. These impairments in fine motor function may contribute to depression and subsequently reduce individuals' quality of life. Previous studies have reported that individuals with MS experience the greatest difficulty in activities such as trimming their nails, using a hammer, peeling fruits and vegetables, fastening buttons, and shuffling and dealing cards. In contrast, activities such as eating a sandwich, washing hands, using a remote control, drinking beverages, and brushing teeth are generally performed with greater ease.\n\nProprioceptive Neuromuscular Facilitation (PNF) is a therapeutic exercise approach developed on the basis of functional activities performed in daily life. These techniques aim to facilitate neuromuscular responses and enhance motor function. The present study will investigate upper extremity impairments in individuals with MS from the perspective of proximal muscle weakness as a potential contributing factor. Accordingly, an eight-week scapular PNF intervention is planned to address proximal muscle weakness, enhance proximal stability, and consequently improve manual dexterity in individuals with MS. Previous studies have demonstrated that quality of life in individuals with MS is adversely affected by various factors. Impairments in manual dexterity are also considered to negatively influence quality of life by compromising individuals' ability to perform activities of daily living and maintain functional independence. The aim of the present study is to investigate the effects of scapular-focused PNF exercises on manual dexterity and quality of life in individuals with MS by comparing their effectiveness with that of a conventional upper extremity strengthening exercise protocol focusing on improving distal hand muscle strength.",
     "url": "https://clinicaltrials.gov/study/NCT08003203"
+  },
+  {
+    "nct_id": "NCT07325292",
+    "title": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-01-14",
+    "last_update": "2026-12-18",
+    "interventions": [
+      "Frexalimab",
+      "Frexalimab",
+      "MRI contrast-enhancing preparations"
+    ],
+    "summary": "This is a randomized, open-label, parallel, Phase 3 study with 2-arms for treatment.\n\nThe purpose of this study is to evaluate SC administration of frexalimab every 4 weeks (q4w) compared to IV administration of frexalimab q4w in male and female participants with RMS and nrSPMS (aged 18 to 60 years at the time of enrollment). People diagnosed with MS are eligible for enrollment as long as they meet all the inclusion criteria and none of the exclusion criteria.\n\nStudy details include:\n\nThe study intervention duration will be 48 weeks (12 months) for Parts A and B combined. Optional Part C will last until the initiation of a long term safety study for Frexalimab.The follow up duration after the end of study intervention (in case of discontinuation) will be 6 months.\n\nThe number of scheduled visits (Parts A and B) will be 17 for participants receiving frexalimab SC or IV, with an on-site visit frequency of every month between Week 4 and Week 24 in Part A, then every 1 to 3 months in Part B, then every 6 months in Part C. Participants discontinuing treatment before the End of Study will have an additional 3 follow-up visits.",
+    "url": "https://clinicaltrials.gov/study/NCT07325292"
+  },
+  {
+    "nct_id": "NCT07067463",
+    "title": "A Study of Orelabrutinib in Patients With Primary Progressive Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-03-23",
+    "last_update": "2026-12-18",
+    "interventions": [
+      "Orelabrutinib",
+      "Placebo"
+    ],
+    "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with PPMS. Patients will be treated for approximately 30 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 705 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
+    "url": "https://clinicaltrials.gov/study/NCT07067463"
   },
   {
     "nct_id": "NCT07211633",
@@ -169,6 +295,22 @@
     ],
     "summary": "This clinical trial aims to evaluate the therapeutic effectiveness of transcranial direct current stimulation (tDCS), a non-invasive technique that modulates cortical excitability, in combination with gait training in patients with multiple sclerosis (MS). The study focuses on improving balance and walking ability, which are commonly impaired in this population. A randomized, triple-blind, controlled design will be used, comparing an active tDCS group with a sham stimulation group, both receiving the same gait training protocol. Outcomes will include functional and clinical measures related to mobility, balance, and fatigue. The project builds on previous meta-analytical evidence suggesting positive effects of tDCS in MS and aims to confirm these findings using an optimized stimulation protocol.",
     "url": "https://clinicaltrials.gov/study/NCT06986278"
+  },
+  {
+    "nct_id": "NCT07742579",
+    "title": "Online Mindfulness-Based Cognitive Therapy for People With Multiple Sclerosis With Mild-Moderate Depression",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE3"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-12-11",
+    "last_update": "2026-12-17",
+    "interventions": [
+      "Mindfulness-Based Cognitive Therapy"
+    ],
+    "summary": "This study will use a waiting list randomized controlled trial design with a mixed-methods research approach, including both quantitative and qualitative methods. Randomization helps minimize research bias and controls for participant and contextual factors that might otherwise make interpretation of results challenging. We will recruit 152 people with multiple sclerosis (PwMS) with any type of MS, who also have mild-moderate depression, aged 18 or greater, and able to understand spoken and written English.\n\nFor the quantitative part, we will examine how much change in depression there is following mindfulness-based cognitive therapy (MBCT), as well as whether participants attend the course and complete study measures or not, and how much participants complete MBCT home practices. We will also examine how much change there is in fatigue, sleep pain, quality of life, and anxiety.\n\nFor the qualitative part of the study, we will use semi-structured interviews to explore participant experiences of online MBCT, how people used online MBCT, what worked, what didn't and why, how online MBCT impacted self-management of depression, and suggestions for improving the course to make it more relevant for PwMS with depression.",
+    "url": "https://clinicaltrials.gov/study/NCT07742579"
   },
   {
     "nct_id": "NCT04586010",
@@ -357,18 +499,6 @@
     ],
     "summary": "This study examined whether adding whole-body vibration to usual care improved walking endurance, leg strength, balance and fatigue in adults with multiple sclerosis. Participants were randomly assigned to continue usual care alone or to receive supervised vibration sessions alongside usual care twice a week for four weeks. Assessments took place before treatment and at the end of week 4.",
     "url": "https://clinicaltrials.gov/study/NCT07998042"
-  },
-  {
-    "nct_id": "NCT00001532",
-    "title": "Role of Genetic Factors in the Development of Lung Disease",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "1996-09-13",
-    "last_update": "2026-12-15",
-    "interventions": [],
-    "summary": "This study is designed to evaluate the genetics involved in the development of lung disease by surveying genes involved in the process of breathing and examining the genes in lung cells of patients with lung disease.\n\nThe study will focus on defining the distribution of abnormal genes responsible for processes directly involved in different diseases affecting the lungs of patients and healthy volunteers.\n\nOptional CT Sub-study\n\nThe standard CT scan will be compared to the low dose radiation CT scan for the 150 subjects enrolled in the sub-study to assess the variation between the two techniques. Specifically, the quantitative computer aided detection of lung CT abnormalities from LAM can be compared to assess whether low radiation dose CT exams is an alternative to conventional CT to monitor disease\n\nstatus.\n\nThis optional sub-study will be offered to up to 100 adult subjects with lung disease and up to 50 children age 9 and older with CF. Children will not be enrolled in the optional CT sub-study unless they have had a standard CT scan for medical purposes to use in comparison. One additional low dose radiation CT scan of the chest may be done as part of this sub-study when these subjects have their next annual CT scan....",
-    "url": "https://clinicaltrials.gov/study/NCT00001532"
   },
   {
     "nct_id": "NCT00001248",
@@ -665,23 +795,6 @@
     "url": "https://clinicaltrials.gov/study/NCT05378100"
   },
   {
-    "nct_id": "NCT07299019",
-    "title": "A Study of Orelabrutinib in Patients With Secondary Progressive Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-03-23",
-    "last_update": "2026-12-11",
-    "interventions": [
-      "Orelabrutinib",
-      "Placebo"
-    ],
-    "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with non-active Secondary Progress MS. Patients will be treated for approximately 24 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 990 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
-    "url": "https://clinicaltrials.gov/study/NCT07299019"
-  },
-  {
     "nct_id": "NCT06805318",
     "title": "Feasibility of a Vocational Rehabilitation Intervention for Job Retention in Workers With MS-RiaLSM Intervention Project",
     "status": "COMPLETED",
@@ -708,18 +821,6 @@
     "interventions": [],
     "summary": "Tuberous sclerosis is a rare, hereditary disease in which patients develop multiple tumors. Although not cancerous, the tumors can affect various organs, including the heart, lungs, kidneys, skin, and central nervous system, with serious medical consequences. The severity of disease varies greatly among patients, from barely detectable to fatal. This study will investigate what causes skin tumors to develop in patients with this disease.\n\nPatients with tuberous sclerosis 18 years and older may enroll in this study. Participants will undergo a medical history and thorough skin examination by a dermatologist. Those with skin tumors will be asked to undergo biopsy (tissue removal) of up to eight lesions, under a local anesthetic, for research purposes. The biopsies will all be done the same day. The tissue samples will be used for: examination of genetic changes, measurement of certain proteins and other substances, and growing in culture to study the genetics of tuberous sclerosis.",
     "url": "https://clinicaltrials.gov/study/NCT00001975"
-  },
-  {
-    "nct_id": "NCT00794352",
-    "title": "Comprehensive Multimodal Analysis of Neuroimmunological Diseases of the Central Nervous System",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2008-10-01",
-    "last_update": "2026-12-10",
-    "interventions": [],
-    "summary": "Inflammatory or degenerative diseases of the brain and spinal cord, such as multiple sclerosis, may be related to problems with an individual s immune system. However, more information is needed on the ways in which the cells of the immune system interact with the central nervous system (CNS). This study will compare tests performed on both healthy volunteers and individuals who have signs or symptoms of immune-related damage to their CNS.\n\nThis study will include two groups of subjects at least 12 years old. Subjects will either have symptoms of immune-related CNS damage, or will be healthy volunteers selected for comparison purposes.\n\nStudy participants will visit the NIH Clinical Center on an outpatient basis for an initial evaluation visit. During the visit, patients will provide a comprehensive medical history and undergo a neurological examination, and will provide blood samples for research purposes. The healthy volunteers will be asked to schedule a return visit for a magnetic resonance imaging (MRI) procedure, and may be asked to undergo other tests requested by the study researchers on an as-needed basis. The group of patients with symptoms of immune-related CNS damage will be asked to undergo a series of tests, including the following:\n\n* MRI procedures, with a minimum of three brain MRIs and one spinal cord MRI taken approximately 4 weeks apart\n* A diagnostic lumbar puncture, performed on an outpatient basis\n* Tests of brain and vision activity\n* Additional blood and tissue samples\n\nPatients with symptoms of immune-related CNS damage may be offered the opportunity to participate in additional followup tests with NIH researchers.\n\n...",
-    "url": "https://clinicaltrials.gov/study/NCT00794352"
   },
   {
     "nct_id": "NCT07914257",
@@ -1742,24 +1843,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06680037"
   },
   {
-    "nct_id": "NCT07325292",
-    "title": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-01-14",
-    "last_update": "2026-11-30",
-    "interventions": [
-      "Frexalimab",
-      "Frexalimab",
-      "MRI contrast-enhancing preparations"
-    ],
-    "summary": "This is a randomized, open-label, parallel, Phase 3 study with 2-arms for treatment.\n\nThe purpose of this study is to evaluate SC administration of frexalimab every 4 weeks (q4w) compared to IV administration of frexalimab q4w in male and female participants with RMS and nrSPMS (aged 18 to 60 years at the time of enrollment). People diagnosed with MS are eligible for enrollment as long as they meet all the inclusion criteria and none of the exclusion criteria.\n\nStudy details include:\n\nThe study intervention duration will be 48 weeks (12 months) for Parts A and B combined. Optional Part C will last until the initiation of a long term safety study for Frexalimab.The follow up duration after the end of study intervention (in case of discontinuation) will be 6 months.\n\nThe number of scheduled visits (Parts A and B) will be 17 for participants receiving frexalimab SC or IV, with an on-site visit frequency of every month between Week 4 and Week 24 in Part A, then every 1 to 3 months in Part B, then every 6 months in Part C. Participants discontinuing treatment before the End of Study will have an additional 3 follow-up visits.",
-    "url": "https://clinicaltrials.gov/study/NCT07325292"
-  },
-  {
     "nct_id": "NCT05809986",
     "title": "Ofatumumab in Portuguese Multiple Sclerosis Patients - an Observational Study",
     "status": "RECRUITING",
@@ -2096,23 +2179,6 @@
     ],
     "summary": "This study is an experimental, prospective, two-arm randomized study. The objective of this case study is to develop a Value-Based Healthcare framework for people with multiple sclerosis (MS), specifically targeting young patients (≤40 years old) with a relapsing-remitting disease course. Patient Reported Outcome Measures (PROMs) will be collected through national MS Care Unit(s) focused on neurorehabilitation treatments and used together with Patient Reported Experience Measures (PREMs) and Patient Preference Information (PPI) to determine whether a high-performing national MS Care Unit in terms of PROMs and/or PREMS and/or PPI generates an impact on direct or indirect healthcare cost. The investigators aim to collect information about the use of the selected outcomes across MS Care Unit rehabilitation facilities at the national level via a tailored web-survey that can be implemented as a service to maximise access to and increase effectiveness of multidisciplinary rehabilitation in young people with MS. This service allows the seamless accumulation of global data, in a digitized format which can be used as input for digital and statistical analyses. The investigators will engage different stakeholders (healthcare professionals, patients, caregivers, industry and academics) to adopt a framework for meaningful patient and public involvement in improving access to neurorehabilitation treatments and informing service design.",
     "url": "https://clinicaltrials.gov/study/NCT07958730"
-  },
-  {
-    "nct_id": "NCT07067463",
-    "title": "A Study of Orelabrutinib in Patients With Primary Progressive Multiple Sclerosis",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-03-23",
-    "last_update": "2026-11-24",
-    "interventions": [
-      "Orelabrutinib",
-      "Placebo"
-    ],
-    "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with PPMS. Patients will be treated for approximately 30 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 705 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
-    "url": "https://clinicaltrials.gov/study/NCT07067463"
   },
   {
     "nct_id": "NCT07956247",
@@ -7546,22 +7612,6 @@
     "url": "https://clinicaltrials.gov/study/NCT06220201"
   },
   {
-    "nct_id": "NCT07742579",
-    "title": "Online Mindfulness-Based Cognitive Therapy for People With Multiple Sclerosis With Mild-Moderate Depression",
-    "status": "NOT_YET_RECRUITING",
-    "phase": [
-      "PHASE3"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-08",
-    "last_update": "2026-08-03",
-    "interventions": [
-      "Mindfulness-Based Cognitive Therapy"
-    ],
-    "summary": "This study will use a waiting list randomized controlled trial design with a mixed-methods research approach, including both quantitative and qualitative methods. Randomization helps minimize research bias and controls for participant and contextual factors that might otherwise make interpretation of results challenging. We will recruit 152 people with multiple sclerosis (PwMS) with any type of MS, who also have mild-moderate depression, aged 18 or greater, and able to understand spoken and written English.\n\nFor the quantitative part, we will examine how much change in depression there is following mindfulness-based cognitive therapy (MBCT), as well as whether participants attend the course and complete study measures or not, and how much participants complete MBCT home practices. We will also examine how much change there is in fatigue, sleep pain, quality of life, and anxiety.\n\nFor the qualitative part of the study, we will use semi-structured interviews to explore participant experiences of online MBCT, how people used online MBCT, what worked, what didn't and why, how online MBCT impacted self-management of depression, and suggestions for improving the course to make it more relevant for PwMS with depression.",
-    "url": "https://clinicaltrials.gov/study/NCT07742579"
-  },
-  {
     "nct_id": "NCT07741864",
     "title": "Effectiveness of a Mindfulness-Based Intervention for Pain Management in Patients With Multiple Sclerosis (MPIMS).",
     "status": "NOT_YET_RECRUITING",
@@ -8783,23 +8833,6 @@
     "interventions": [],
     "summary": "Neuroimmune diseases are more prevalent among women of reproductive age. Studies have shown that neuroimmune diseases may impact fertility. Therefore, effective management of neuroimmune diseases during pregnancy is particularly important. This study included a follow-up period of up to five years in patients with pregnancy-associated neuroimmune disorders. Data collected included relapse frequency, symptomatology, imaging findings, treatment regimens, peripheral blood profiles, EDSS scores, and MRI results. In addition, maternal drug concentrations, postpartum relapse rates, and neonatal development were monitored after delivery. Following the successful completion of the five-year follow-up, the research team plans to continue the prospective epidemiological study with ten-year follow-up phases. The aim of this study is to generate detailed clinical data on pregnancy-associated autoimmune diseases and to equip clinicians with evidence-based strategies for optimizing disease management during the reproductive age.",
     "url": "https://clinicaltrials.gov/study/NCT07653984"
-  },
-  {
-    "nct_id": "NCT04387734",
-    "title": "Effects of Ocrevus in Relapsing Multiple Sclerosis",
-    "status": "ACTIVE_NOT_RECRUITING",
-    "phase": [
-      "PHASE4"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2021-02-05",
-    "last_update": "2026-06-17",
-    "interventions": [
-      "Ocrelizumab",
-      "Platform"
-    ],
-    "summary": "The purpose of this study is to test if people with relapsing multiple sclerosis (RMS) can improve ambulatory functions after one-year treatment with Ocrevus in comparison with other Disease Modifying Treatments (DMT). Sixty qualified individuals with RMS will be evenly assigned into two groups: Ocrevus and other DMT. Each group will receive the respective treatment following the FDA regulations over the one-year course. Their ambulatory functions will be assessed five times three months apart. In addition, they will receive brain MRI scans three times six months apart. Their ambulatory functions and MRI measurements will be compared between groups over time to fulfill the purposes of this study.",
-    "url": "https://clinicaltrials.gov/study/NCT04387734"
   },
   {
     "nct_id": "NCT03050268",
@@ -34950,22 +34983,6 @@
     ],
     "summary": "This study was a retrospective observational claims data study of commercial and Medicare Advantage with Part D (MAPD) patients initiating fingolimod.",
     "url": "https://clinicaltrials.gov/study/NCT05141669"
-  },
-  {
-    "nct_id": "NCT04917705",
-    "title": "Search for Diagnostic and Prognostic Biomarkers in Systemic Sclerosis and Inflammatory Myopathies",
-    "status": "RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2021-11-25",
-    "last_update": "2021-12-15",
-    "interventions": [
-      "Collection of biological samples"
-    ],
-    "summary": "Systemic sclerosis and inflammatory myopathies, which sometimes combine (scleromyositis), have shared pathophysiological elements. In both diseases, many cell subtypes are involved in damage to organs such as T lymphocytes, B lymphocytes, and unconventional (non-B, non-T) lymphocytes called innate lymphoid cell (ILC). The increasing complexity of our understanding of the immune system (multiplication of recognized cell subtypes) also makes the strategies for analyzing pathophysiological mechanisms more complex. Currently, no biomarker perfectly predicts the phenotype and evolution of patients. Multi-OMIC analyzes will be performed (identification of cell populations as well as genomic, transcriptomic and proteomic characterization) in blood and tissue samples (skin and muscle biopsy) in patients with systemic sclerosis and inflammatory myopathies, with the objective of identifying discriminating molecular signatures (biomarkers) according to the characteristics of the disease and its evolution.",
-    "url": "https://clinicaltrials.gov/study/NCT04917705"
   },
   {
     "nct_id": "NCT01047319",
