@@ -854,6 +854,21 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43107008/"
   },
   {
+    "pmid": "43226963",
+    "title": "What Do NIRS Measurements of Absolute Cytochrome C Oxidase Concentrations Tell Us About Mitochondria in Neurological Disorders?",
+    "date": "2027",
+    "journal": "Advances in experimental medicine and biology",
+    "authors": [
+      "Hashem M",
+      "Shafqat Q",
+      "Wu Y",
+      "Dunn JF"
+    ],
+    "abstract": "Mitochondrial dysfunction plays a key role in neurological disorders, including multiple sclerosis (MS). Mitochondrial damage may be associated with changes in cytochrome c oxidase (CCO)-an essential enzyme for aerobic cellular respiration and energy production. While most in vivo studies focus on acute relative redox changes of CCO, absolute quantification could provide deeper insights. To explore whether different mitochondrial changes occur in distinct disease states, we combined near-infrared spectroscopy with 9.4 T MRI to measure CCO and oxygen metabolism in two MS mouse models: the experimental autoimmune encephalomyelitis (EAE) model of inflammation, and the cuprizone (CPZ) model of demyelination. Both models showed increased CCO oxidation states, while EAE mice exhibited lower CCO content. CPZ showed reduced oxygen use with preserved supply, suggesting \"virtual\" hypoxia, while EAE showed damaged mitochondrial structure, reduced cerebral blood flow and tissue oxygenation, but preserved oxygen use, indicating \"real\" hypoxia. Despite differing mechanisms, both models showed disrupted metabolism. These findings highlight the importance of quantifying absolute CCO and oxygenation metrics in distinguishing pathological processes and could help guide targeted therapies for neurological diseases.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226963/"
+  },
+  {
     "pmid": "43181937",
     "title": "Caregiver mental health in chronic neurological disorders: A comparative study of depression, anxiety, and OCD in Parkinson's and multiple sclerosis caregivers.",
     "date": "2026 Sep 9",
@@ -2080,6 +2095,20 @@
     "abstract": "Extracellular vesicle (EV) preparations have emerged as potentially useful therapeutic tools for various inflammatory or neurodegenerative CNS disorders. Compared to mesenchymal stem cell preparations, they feature enhanced blood-brain barrier permeability and access to injured brain tissue, and better quality assessment and dosing options. A particular case where such therapies may prove beneficial is multiple sclerosis (MS), an autoimmune disease likely triggered by cross-reactivity with some viral antigens, producing an extended demyelinating encephalomyelitis with multiple patchy lesions. Several animal models of MS have been developed, including experimental autoimmune encephalomyelitis (EAE) via injection of myelin oligodendrocyte glycoprotein (MOG) 35-55, inoculation with Theiler's murine encephalomyelitis virus (TMEV), and the Cuprizone model. Via literature search we retrieved 24 experimental studies on rodent (rat or mouse) MS models with therapeutic administration of native or enhanced EV preparations suitable for this meta-analysis. We found statistically significant mean differences between experimental and control groups for clinical scores (normalized to a 0-5 scale) (-1.21, 95% confidence interval (CI) [-1.49,-0.93] (native EVs); -1.67, CI [-2.28,-1.05] (enhanced EVs)), for pathological scores of inflammation and demyelination, and for several molecular markers of inflammation and myelin repair. These results point to the need for clinical translation of the encouraging preliminary results obtained using such MS animal models.",
     "category": "Ремиелинизация и восстановление",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42939708/"
+  },
+  {
+    "pmid": "43229057",
+    "title": "CARASIL misdiagnosed as multiple sclerosis in two Iranian siblings: a case report.",
+    "date": "2026 Oct 5",
+    "journal": "BMC neurology",
+    "authors": [
+      "Mamdouhi V",
+      "Azar H",
+      "Hosseini S"
+    ],
+    "abstract": "Cerebral autosomal recessive arteriopathy with subcortical infarcts and leukoencephalopathy (CARASIL), also known as HTRA1-related cerebral small vessel disease, is a rare hereditary arteriopathy caused by biallelic pathogenic variants in the HTRA1 gene. Because of overlapping clinical and radiological features, CARASIL may be misdiagnosed as multiple sclerosis (MS), leading to delayed diagnosis and unnecessary exposure to immunomodulatory therapies. We report two Iranian siblings with genetically confirmed CARASIL who presented with early-onset leukoencephalopathy, premature alopecia, and recurrent low back pain. The male sibling presented with acute right-sided hemiparesis. Brain magnetic resonance imaging (MRI) demonstrated symmetrical periventricular and deep white matter hyperintensities together with the characteristic middle cerebellar peduncle \"arc sign.\" His sister experienced recurrent episodes of hemiparesis, progressive cognitive and mood impairment, and MRI findings consistent with CARASIL. She had previously been misdiagnosed with multiple sclerosis and treated accordingly. Whole-exome sequencing identified a homozygous HTRA1 frameshift variant (NM_002775.5:c.406_409dup; p.Arg137Glnfs*33), confirming the diagnosis in both siblings. These cases highlight CARASIL as an important diagnostic mimic of multiple sclerosis. Early recognition of characteristic clinical features-including premature alopecia and recurrent lumbago-together with distinctive neuroimaging findings such as symmetrical deep white matter involvement, relative sparing of subcortical U-fibers, anterior temporal lobe and external capsule involvement, cerebral microbleeds, and the middle cerebellar peduncle \"arc sign\" may facilitate timely diagnosis. Although no disease-modifying therapy is currently available for CARASIL, early diagnosis can prevent inappropriate MS-directed treatment, enable appropriate supportive management, and facilitate genetic counselling for affected families.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229057/"
   },
   {
     "pmid": "42939703",
@@ -11783,6 +11812,29 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43214220/"
   },
   {
+    "pmid": "43226802",
+    "title": "Self-reported menstrual changes in women with multiple sclerosis receiving cladribine, ocrelizumab, or ofatumumab: A retrospective survey-based study.",
+    "date": "2026 Jan-Dec",
+    "journal": "Women's health (London, England)",
+    "authors": [
+      "Skuljec J",
+      "Sand AL",
+      "Defourny J",
+      "Buyukyatikci AA",
+      "Bilir E",
+      "Bilir Esmer S",
+      "Janjic MM",
+      "Holle D",
+      "Yetkin MF",
+      "Skripuletz T",
+      "Kleinschnitz C",
+      "Pul R"
+    ],
+    "abstract": "BackgroundMultiple sclerosis (MS) typically begins in young adulthood and affects women about three times more often than men. Emerging evidence suggests that disease-modifying therapies may influence reproductive or hormonal function, but menstrual outcomes associated with high-efficacy therapies remain poorly characterized.ObjectivesTo assess the frequency and characteristics of menstrual-cycle changes in women with MS treated with cladribine, ocrelizumab, or ofatumumab.DesignSingle-centre, retrospective survey-based observational study within real-world treatment cohorts.MethodsNon-pregnant women with MS aged 18-45 years who received cladribine, ocrelizumab, or ofatumumab between November 2017 and March 2025 were included. Menstrual-cycle data before and after treatment were obtained through structured telephone interviews, and changes were assessed relative to each participant's self-reported pre-treatment menstrual pattern. Women without self-reported menstrual changes comprised the internal comparison group. Patients with pre-existing menstrual disorders or abnormal uterine bleeding (PALM-COEIN) were excluded.ResultsOut of 673 treated patients, 54 cladribine-treated, 41 ocrelizumab-treated, and 43 ofatumumab-treated women met the inclusion criteria. Menstrual changes were reported by 44.4% of women treated with cladribine, 29.3% of those receiving ocrelizumab, and 25.6% of those receiving ofatumumab. Among women reporting menstrual changes, increased menstrual bleeding was reported by 54.2%, 33.3% and 45.5%, and worsening menstrual pain by 45.8%, 33.3%, and 27.3%, respectively. Changes in menstrual frequency were reported by 16.7%, 66.7%, and 45.5%, respectively. Menstrual changes were most frequently reported more than 12 months after cladribine initiation and within 6 months after ocrelizumab or ofatumumab initiation. No serious reproductive or gynecological adverse events were reported.ConclusionsMenstrual changes were commonly reported by women receiving cladribine, ocrelizumab, or ofatumumab, most frequently as heavier bleeding or increased menstrual pain. Given the retrospective, self-reported design, these findings should be considered hypothesis-generating and do not establish a treatment effect. Prospective studies are needed to confirm these observations and determine their clinical relevance.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226802/"
+  },
+  {
     "pmid": "43109504",
     "title": "Effect of whole-body cryotherapy on biomechanical parameters of gait in patients with multiple sclerosis - controlled randomised studies.",
     "date": "2026 Jan 1",
@@ -13123,6 +13175,28 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43176389/"
   },
   {
+    "pmid": "43229480",
+    "title": "Pre-diagnostic Epstein-Barr virus DNA detection and risk of multiple sclerosis.",
+    "date": "2026 Dec 23",
+    "journal": "Brain : a journal of neurology",
+    "authors": [
+      "Ygonia M",
+      "Ding Y",
+      "Mejia Garcia A",
+      "Hamitouche D",
+      "Sorella MY",
+      "Stridh P",
+      "Kockum I",
+      "Thebault S",
+      "Kearns PKA",
+      "Butler-Laporte G",
+      "Harroud A"
+    ],
+    "abstract": "Epstein-Barr virus (EBV) exposure precedes nearly all cases of multiple sclerosis (MS), and anti-EBV antibody titers increase prior to clinical onset. However, these measures reflect host response and do not directly capture the circulating viral reservoir. Characterizing EBV persistence in the pre-diagnostic phase has implications for the timing of intervention. Here, we determined whether whole-genome sequencing (WGS)-derived EBV DNA positivity was elevated before MS diagnosis, and evaluated its association with disease stage, neuroaxonal injury, HLA genotype, and disease-modifying therapy. We conducted a nested matched case-control analysis within the UK Biobank, a population-based prospective cohort, which recruited participants from 2006 to 2010 with follow-up through March 2023 (median 14.1 years). EBV DNA positivity was defined as ≥1 WGS read mapping to the EBV genome. The primary analysis matched 2,038 MS cases (459 incident, 1,579 prevalent) 1:10 to 20,380 controls on birth year, sex, ancestry, and proteomic data availability. The primary outcome was incident MS, with secondary outcomes of prevalent MS, plasma neurofilament light chain (NfL), and glial fibrillary acidic protein (GFAP). Baseline EBV DNA positivity was further tested as a predictor of subsequent MS diagnosis in the full cohort (N = 397,906) using Cox regression. In prevalent cases, positivity was compared for interferon beta and glatiramer acetate against no therapy. Among incident MS cases sampled up to 15.2 years before diagnosis (median, 6.3), EBV DNA was detected in 20.0% versus 13.5% of matched controls (adjusted OR, 1.52; 95% CI, 1.18 to 1.96), with similar estimates after adjustment for major HLA alleles. In the full cohort, baseline EBV DNA positivity predicted incident MS diagnosis (adjusted HR, 1.37; 95% CI, 1.09 to 1.72). The association was attenuated in prevalent MS (OR, 1.07; 95% CI, 0.93 to 1.24). Among prevalent cases, EBV DNA detectability was associated with elevated NfL (β, 0.24; 95% CI, 0.04 to 0.44), with no corresponding association in matched controls (Pinteraction = 0.02); GFAP showed no association. Interferon beta exposure was associated with lower EBV DNA positivity (OR, 0.47; 95% CI, 0.22 to 0.92), whereas glatiramer acetate was not (OR, 1.01; 95% CI, 0.37 to 2.34). EBV DNA positivity was elevated years before MS diagnosis and differed by disease stage. In established disease, it tracked with neuroaxonal injury and was lower in interferon beta users. These findings support altered EBV persistence in early MS, beyond host serological responses, and point to a potential window for EBV-directed intervention.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229480/"
+  },
+  {
     "pmid": "43105776",
     "title": "Exposome-guided precision neurorehabilitation: A scoping review of biology, circuits, exposure, and recovery.",
     "date": "2026 Dec 22",
@@ -13254,6 +13328,23 @@
     "abstract": "Multiple sclerosis is traditionally viewed as an inflammatory and neurodegenerative disorder, yet growing evidence indicates that early and persistent neurovascular dysfunction, encompassing impaired perfusion, altered oxygen metabolism, and disrupted neurovascular coupling, plays a central role in disease pathophysiology. The retina shares developmental origin and microvascular organisation with the brain and offers a unique, non-invasive opportunity to interrogate central nervous system neurovascular health at high spatial resolution. This review aims to reframe retinal vascular imaging in multiple sclerosis as a model of central nervous system neurovascular failure by integrating functional (perfusion, oxygenation, vascular responsiveness) and structural (vessel calibre, network complexity, microcapillary density) metrics within a functional-to-structural framework that clarifies biological and clinical interpretation. We performed a comprehensive literature search in Embase and Medline, complemented by hand searches in Google Scholar and PubMed. We identified 27 studies that met predefined inclusion criteria. We grouped the studies by vascular parameters and evaluated them by sample size, imaging modality, analytical approach, and key findings. In multiple sclerosis, functional abnormalities, such as reduced retinal perfusion, altered oxygen extraction, and altered retinal vascular responsiveness, are observed even in eyes without prior optic neuritis, indicating early neurovascular dysregulation independent of focal inflammatory injury. Structural changes, including reduced vessel number/calibre, lower fractal dimension, and OCT-A-derived rarefaction, appear to reflect more cumulative disease burden and correlate with disability and brain atrophy. Retinal vascular involvement in multiple sclerosis reflects a continuum from early, dynamic neurovascular dysfunction to cumulative structural remodelling. Interpreting retinal vascular measures through a functional-to-structural framework reconciles heterogeneity in the literature and positions retinal imaging as a non-invasive probe of central nervous system neurovascular failure with emerging translational relevance.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43224826/"
+  },
+  {
+    "pmid": "43229561",
+    "title": "Systemic Oligodendrocyte-Selective Gene Therapy via AAV-PHP.eB Attenuates Inflammatory Demyelination.",
+    "date": "2026 Dec 22",
+    "journal": "Molecular therapy : the journal of the American Society of Gene Therapy",
+    "authors": [
+      "Guo X",
+      "Namekata K",
+      "Shinozaki Y",
+      "Hisatsune C",
+      "Harada C",
+      "Harada T"
+    ],
+    "abstract": "Multiple sclerosis (MS) is characterized by inflammatory demyelination and progressive neurological decline, yet current therapies do not directly preserve oligodendrocyte density and myelin integrity. Here, we developed a systemic gene delivery strategy to target oligodendrocytes in experimental autoimmune encephalomyelitis (EAE). Using the engineered AAV-PHP.eB capsid, which enables efficient central nervous system transduction following intravenous administration in rodents, together with the myelin-associated glycoprotein 2.2 (MAG2.2) promoter, we achieved oligodendrocyte-directed expression of a constitutively active TrkB variant (iTrkB). Systemic administration of AAV-PHP.eB-MAG2.2-iTrkB resulted in robust oligodendrocyte transduction in the spinal cord and optic nerve. This minimally invasive approach significantly reduced clinical severity and cumulative disease burden in EAE mice. Histological analyses demonstrated preservation of oligodendrocytes and myelin integrity, reduced axonal injury, and attenuated neuroinflammation, accompanied by decreased microglial and astrocytic activation. Retinal ganglion cell survival and retinal function were also improved. Detection of pS6, pAKT, and pERK in iTrkB-expressing oligodendrocytes supported activation of canonical TrkB downstream signaling in vivo. Together, these findings demonstrate that systemic oligodendrocyte-selective AAV gene delivery can attenuate inflammatory demyelination and highlight the potential of cell-targeted gene therapy for inflammatory demyelinating disease.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229561/"
   },
   {
     "pmid": "43219139",
@@ -13660,6 +13751,22 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43180505/"
   },
   {
+    "pmid": "43227796",
+    "title": "Modifiable predictors of sleep quality in multiple sclerosis: A prospective cohort study.",
+    "date": "2026 Dec 2",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "DelSignore M",
+      "Venkatesh S",
+      "Zhu W",
+      "Goodman M",
+      "Xia Z"
+    ],
+    "abstract": "Poor sleep quality is common in people with multiple sclerosis (pwMS) and reduces quality of life. To examine associations between modifiable factors and sleep quality in pwMS. In a prospective clinic cohort (2017-2023), we evaluated whether baseline measures of disability, depression, fatigue, and pain were associated with poor sleep quality (Pittsburgh Sleep Quality Index, PSQI) cross-sectionally using covariate-adjusted linear regression, structural equation modeling (SEM), and LASSO logistic regression, and longitudinally using mixed-effects models. In this cohort (n = 750; mean age 48.9 years; 80.3% women, 88.7% relapsing type), higher body mass index (β [95% CI]: 0.06 [0.01, 0.12], p = .001) and area deprivation index (6.78 [2.17, 11.39], p < .001) were associated with worse baseline PSQI scores. In adjusted analyses (n = 730), disability, depression, fatigue, and pain were each associated with worse sleep. In SEM, pain had a moderate direct effect on sleep (β [95% CI]: 0.56 [0.48, 0.64], p < .001). LASSO models that included pain outperformed the benchmark (AUROC 0.741 vs 0.517). Longitudinally (n = 382), time and higher baseline pain predicted worse sleep (β [95% CI]: time in months, 0.04 [0.02, 0.06], p < .001; pain, 0.36 [0.31, 0.41], p < .001). Pain is a key, potentially modifiable driver of poor sleep quality in pwMS.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227796/"
+  },
+  {
     "pmid": "43216318",
     "title": "Association of SGLT2 inhibitor use with risk of new-onset autoimmune diseases in type 2 diabetes: A target trial emulation study.",
     "date": "2026 Dec 19",
@@ -13904,6 +14011,20 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43212415/"
   },
   {
+    "pmid": "43229169",
+    "title": "EPAMed-DA: development and formative evaluation of a web-based patient decision aid for preference-sensitive treatment decisions.",
+    "date": "2026 Dec 18",
+    "journal": "BMC medical informatics and decision making",
+    "authors": [
+      "Fusiak J",
+      "Wolkenstein A",
+      "Hoffmann VS"
+    ],
+    "abstract": "Digital patient decision aids rarely combine evidence presentation, explicit preference clarification, and preparation for the clinical encounter in a single patient-facing workflow. We developed EPAMed-DA, a configurable web-based patient decision aid architecture, and describe its current multiple sclerosis instantiation, EPAMed-MS. The current multiple sclerosis (MS) instantiation, EPAMed-MS, which addresses treatment decisions in relapsing-remitting MS, was developed within EPAMed-DA using a Design Science Research approach and stakeholder input at defined stages from patient representatives, clinicians, decision scientists, and medical ethics researchers. It represents six anonymized disease-modifying therapy profiles across five criteria: efficacy, side effects, serious risks, administration route, and monitoring burden, together with a no-treatment comparator that is displayed but deliberately not scored. Preference clarification is implemented through PAPRIKA-based pairwise comparisons using the fairpaprika backend. Formative qualitative evaluation comprised eight usability sessions: three people with multiple sclerosis, three people with chronic myeloid leukaemia (CML), and two clinicians, one working in MS care and one in CML care. Feedback from participants with CML was interpreted as supplementary evidence on general interface comprehensibility rather than on MS-specific content validity. The initial EPAMed-MS question bank contains 19 candidate trade-off questions covering all 10 criterion pairs, compared with 2,556 exhaustive profile comparisons. The application supports answer revision with immediate model recomputation, optional post-elicitation weight adjustment, downloadable consultation summaries, and evidence displays using natural frequencies, consistent denominators, and 100-unit icon arrays. In this small mixed-condition sample, all of whom were already established on treatment, participants generally described the prototype as understandable and potentially useful for preparation before consultation, while identifying needs for clearer terminology, additional help functions, larger font sizes, and a shorter elicitation section. EPAMed-DA, illustrated here by EPAMed-MS, shows how structured preference clarification can be embedded into a patient-facing decision aid workflow without requiring direct numerical weighting. The present manuscript contributes the application architecture, interface logic, disease-specific instantiation, and formative qualitative findings. Detailed methodological and normative analyses are addressed separately.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229169/"
+  },
+  {
     "pmid": "43200715",
     "title": "Short-course cladribine tablets after suboptimal response to prior therapies in relapsing multiple sclerosis: results from the Phase IV MASTER-2 and CLICK-MS studies.",
     "date": "2026 Dec 17",
@@ -14017,6 +14138,23 @@
     "abstract": "Chronic lower limb edema (CLLE) is a common but often unrecognized problem amongst people with multiple sclerosis (pwMS). The prevalence of CLLE in pwMS has been examined in some countries, such as Italy and the United Kingdom; however, due to the scarcity of evidence, it is very difficult to determine how common the problem is in developing countries. To evaluate the prevalence of CLLE in pwMS who are residents in Saudi Arabia and to determine the main characteristics of those at high risk of developing CLLE. A total of 269 pwMS were screened for CLLE in two hospitals using the pitting test method. Of these 269, 190 were female and 79 male. Twenty-one (8%) had CLLE in both lower limbs. The mean age of participants with CLLE was 45 years (standard deviation ± 7.6) with a mean multiple sclerosis duration of 12 years and 5 months. The weight, body mass index (BMI), and Expanded Disability Status Scale scores were higher for the population with CLLE (means were 75.9 kg, 28.8 kg/m CLLE is a prevalent problem among pwMS, particularly in those who are older, have limited mobility, high BMI, or extended disease duration.",
     "category": "Реабилитация и мобильность",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43207530/"
+  },
+  {
+    "pmid": "43227797",
+    "title": "A novel NfL-sCD40L dual-biomarker composite integrates neuroaxonal injury and immune activation to predict disability trajectories in multiple sclerosis.",
+    "date": "2026 Dec 17",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Elmetwalli A",
+      "Mousa N",
+      "Algehainy NA",
+      "Altemani FH",
+      "Alanazi MA",
+      "Ali ZA"
+    ],
+    "abstract": "Multiple sclerosis (MS) disability reflects interacting inflammatory and neuroaxonal processes that are incompletely captured by single biomarkers. We evaluated whether integrating plasma neurofilament light chain (NfL) and soluble CD40 ligand (sCD40L) improves the prediction of disability trajectories. In a prospective multicenter cohort, 838 participants were enrolled, comprising relapsing-remitting, secondary progressive, primary progressive, clinically isolated syndrome, and healthy control groups. Plasma NfL and sCD40L were measured longitudinally, and a weighted NfL-sCD40L composite score (NSC) was derived as 0.60(z_NfL)+0.40(z_sCD40L). Clinical disability, MRI, optical coherence tomography, treatment response, validation datasets, and complementary in vitro/ex vivo experiments were analyzed. NfL and sCD40L increased across the MS spectrum and correlated with EDSS. The NSC outperformed NfL, sCD40L, and a clinical model for 3-year disability worsening (AUCs of 0.86, 0.78, 0.74, and 0.68, respectively). Each 1-SD increase in NSC was associated with a higher risk of confirmed disability progression (HR, 1.78; 95% CI, 1.46-2.17). Discrimination remained robust across the discovery, internal-validation, and external-validation cohorts (AUCs of 0.91, 0.86, and 0.80). Higher NSC was also associated with greater lesion burden, brain volume loss, reduced pRNFL thickness, poorer treatment response, and a higher likelihood of treatment escalation. Experimental analyses suggested a possible relationship between CD40L-related immune activation, neuronal injury, and NfL release under controlled experimental conditions. Risk-stratified analyses further identified low-, intermediate-, and high-risk groups with progressively increasing 3-year worsening probabilities, supporting interpretable patient-level risk classification for monitoring decisions. The combination of plasma NfL and sCD40L showed improved prognostic discrimination for disability progression in MS compared with either biomarker alone. Further prospective validation is required to establish its clinical utility.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227797/"
   },
   {
     "pmid": "43200125",
@@ -14188,6 +14326,23 @@
     "abstract": "Multiple sclerosis lesions are heterogeneous, but their in vivo metabolic characteristics remain poorly defined. We used 7 T MR spectroscopic imaging to determine whether white matter lesions can be stratified based on metabolic patterns and whether these relate to paramagnetic rim status, normal-appearing white matter metabolism, and clinical disability. In this cross-sectional study, 50 people with multiple sclerosis underwent 7 T MR imaging, including 3D spectroscopic imaging. After quality control, 304 white matter lesions from 45 participants were analyzed for metabolite ratios reflecting redox balance, gliosis, and neuronal integrity. Lesions were grouped using unsupervised clustering, and associations with imaging features and clinical outcomes were assessed. Three lesion clusters emerged, showing distinct inflammation-, tissue-loss-, and repair-associated metabolic profiles. Paramagnetic rim lesions were most frequent in the inflammation-associated cluster and least frequent in the repair-like cluster. Repair-like lesions were associated with higher antioxidative capacity in normal-appearing white matter. Exploratory patient-level analyses indicated that lesion burden within the metabolically defined clusters was differentially associated with cognitive and motor measures. These findings demonstrate that 7 T spectroscopic imaging identifies metabolically distinct lesion phenotypes reflecting heterogeneous pathological processes with potentially different clinical relevance. Metabolic characterization provides complementary biological information beyond lesion detection and warrants longitudinal evaluation of its potential clinical relevance.",
     "category": "Ремиелинизация и восстановление",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216551/"
+  },
+  {
+    "pmid": "43226791",
+    "title": "Multiple Sclerosis Is Associated with an Exacerbated Aging-Related Decline in Mitochondrial DNA and Function.",
+    "date": "2026 Dec 16",
+    "journal": "Aging and disease",
+    "authors": [
+      "Iribarren-López A",
+      "Zabala A",
+      "Crespillo-Velasco H",
+      "Castillo-Triviño T",
+      "Alberro A",
+      "Otaegui D"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a chronic neurodegenerative disease characterized by immune dysregulation. As the MS population ages, understanding the interplay between aging and disease pathogenesis becomes increasingly important. In this context, mitochondrial dysfunction is a hallmark of aging and a key feature of MS pathophysiology, although their interaction remains poorly understood. The aim of this study was to investigate the impact of aging on mitochondrial function in the immune system of people with MS (pwMS). Two cohorts were used: a DNA cohort (n=264) and a peripheral blood mononuclear cells (PBMCs) cohort (n=60) from pwMS and healthy controls (HCs) across a broad age range (15-89 years). Three complementary parameters were assessed: mitochondrial DNA copy number (mtDNA-CN) via qPCR, ATP production by luminescence assays, and mitochondrial membrane potential (ΔΨm) by tetramethylrhodamine methyl ester (TMRM) assay and flow cytometry. Our results showed that pwMS exhibited significantly lower mtDNA-CN than HCs, with a negative correlation between mtDNA-CN and age observed only in pwMS. Basal ATP levels were similar between groups but declined significantly with age exclusively in pwMS. Under combined inhibition of mitochondrial Complexes I and III, pwMS-particularly donors under 50 years-displayed a reduced ability to maintain ATP production compared with HCs. Finally, ΔΨm was largely preserved, although an age-related downward trend was observed only in pwMS. These findings suggest an MS-specific mitochondrial vulnerability exacerbated by aging, pointing to a cumulative impact of both processes on mitochondrial function in immune cells that may contribute to disease progression and disability.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226791/"
   },
   {
     "pmid": "43190927",
@@ -16380,6 +16535,20 @@
     "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs), initially developed for the treatment of type 2 diabetes and obesity, are now being investigated as potential therapies for neurological disorders at the intersection of metabolic and brain health. Semaglutide, a potent and long-acting GLP-1 RA, engages intracellular signaling pathways such as PI3K/Akt, cAMP/PKA, and MAPK in experimental systems, thereby modulating oxidative stress, mitochondrial function, autophagy, and neuroinflammation. These actions indicate broad neuroprotective potential, though most mechanistic data remain preclinical. This review synthesizes preclinical and clinical evidence on semaglutide across Alzheimer's disease (AD), Parkinson's disease (PD), stroke, multiple sclerosis, idiopathic intracranial hypertension (IIH), spinal cord injury (SCI), and psychiatric and neurodevelopmental conditions, with the strength of evidence varying by indication. Data from preclinical studies, observational cohorts, and randomized clinical trials were examined. In multiple AD models, semaglutide has been shown to reduce amyloid-B and tau-related pathology, attenuate microglial and astrocytic activation, improve mitochondrial and oxidative stress markers, and enhance performance on learning and memory tasks, although some studies in aged amyloid mice report neutral effects. In PD and experimental stroke models, semaglutide and related GLP-1 RAs mitigate a-synuclein associated changes, limit infarct size and apoptosis, and promote motor and functional recovery in rodents. Observational and cardiovascular outcome data in individuals with diabetes or obesity associate GLP-1 RA exposure, including semaglutide, with reduced risks of dementia and ischemic or small-vessel stroke, while early and exploratory human studies in IIH, SCI, and other CNS conditions suggest additional central nervous system relevant benefits. In early symptomatic AD, the phase 3 EVOKE and EVOKE+ trials of oral semaglutide did not demonstrate cognitive or functional benefit versus placebo, despite improvements in AD related biomarkers, underscoring the current gap between biomarker engagement and clinical efficacy. Collectively, these findings suggest that semaglutide engages shared metabolic, inflammatory, and neurotrophic pathways across neurodegenerative and cerebrovascular disorders, positioning it as a promising candidate for disease modification in dementia and related conditions. However, most human evidence is indirect or derived from secondary and observational analyses, and definitive conclusions will depend on results from dedicated, adequately powered clinical trials targeting neurological outcomes.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43212911/"
+  },
+  {
+    "pmid": "43229974",
+    "title": "The Masquerade: Large Anterior ST-Elevation Myocardial Infarction Presenting as a Neurological Emergency in a Patient With Secondary Progressive Multiple Sclerosis.",
+    "date": "2026 Dec",
+    "journal": "Cureus",
+    "authors": [
+      "Ko WK",
+      "Tun ZP",
+      "May Oo H"
+    ],
+    "abstract": "Myocardial infarction in patients with multiple sclerosis (MS) may present atypically, as autonomic dysfunction may alter how cardiac ischaemic pain is perceived and referred. We report a large anterior ST-elevation myocardial infarction (STEMI) that masqueraded as a neurological emergency. A 62-year-old man with secondary progressive MS and no known cardiac history presented with sudden, severe pain beginning in the front of his head and radiating through his neck into his chest, accompanied by mild neck pain and photophobia. Neurological examination showed no new deficit, and subarachnoid haemorrhage, meningitis, and MS relapse were considered. Computed tomography (CT) of the head performed within six hours of symptom onset was normal. His pain improved only partially with paracetamol and morphine in the emergency department (ED), and the persistent chest pain was attributed to an MS hug, which he had experienced previously. An electrocardiogram (ECG) obtained 14 hours after arrival revealed anterior ST-segment elevation with pathological Q waves in leads V1 to V4 and T-wave inversion in I and aVL. Troponin was 4752 ng/L, and bedside echocardiography demonstrated anterior, anteroseptal, and anterolateral wall motion abnormalities. Coronary angiography, performed approximately 16 hours after symptom onset, showed an acute, calcified culprit lesion in the proximal left anterior descending (LAD) artery, treated with percutaneous coronary intervention (PCI) and a single drug-eluting stent. His chest pain resolved after revascularisation. Echocardiography the following day showed a left ventricular ejection fraction (LVEF) of 35% to 40% and a suspected apical thrombus, and triple antithrombotic therapy was commenced. This case demonstrates how diagnostic anchoring to a known neurological condition can delay recognition of an evolving anterior STEMI, and highlights the need for an early ECG and troponin in any patient with MS presenting with acute severe pain, including chest pain presumed to be an MS hug.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229974/"
   },
   {
     "pmid": "42983836",
@@ -19638,5 +19807,22 @@
     "abstract": "Vestibular syndromes in multiple sclerosis (MS) are usually reported as a single acute vestibular syndrome or as triggered, positional episodes of central origin. Spontaneous recurrent vestibular episodes with a peripheral profile as a possible initial manifestation of MS have rarely been described. A 30-year-old man experienced three spontaneous vestibular episodes within 3 months, each lasting several days, with complete recovery. In the first episode, grade I right-beating horizontal nystagmus was accompanied by a negative bedside head impulse test, and video head impulse testing (vHIT) approximately 3 and 7 days after onset was normal. Brain magnetic resonance imaging (MRI) showed nonspecific bilateral supratentorial T2/fluid-attenuated inversion recovery white matter lesions without infratentorial involvement, and cerebrospinal fluid (CSF) showed mild pleocytosis (21 cells/µL) without intrathecal IgG synthesis (oligoclonal band type 1). The second episode presented with right-beating horizontal nystagmus and a fall to the left. The third episode presented with a left horizontal-canal deficit on vHIT (gain 0.58) with covert and overt saccades, while posterior fossa MRI remained negative. Visual evoked potentials recorded after the third episode showed marginally prolonged latencies. All lateralizing signs indicated the left side. Recurrent vestibular neuritis and Ménière's disease were considered, but neither fully explained the clinical course. Ten months later, MRI showed progression with contrast-enhancing lesions, pyramidal signs had appeared, and repeat CSF showed intrathecal IgG synthesis (oligoclonal band type 2); relapsing-remitting MS was diagnosed. Following the CABARET recommendations, a search of PubMed and Scopus identified one report, and reference list screening and a supplementary search identified two more; together, they described five patients with recurrent or episodic vestibular symptoms in MS. Most had central vestibular or ocular motor signs or an infratentorial lesion. None of the reports with individual data described a peripheral horizontal-canal pattern with a negative posterior fossa MRI before MS diagnosis, or changes in vHIT and CSF findings over time. A peripheral vestibular profile and a negative posterior fossa MRI do not exclude MS. In young patients with unexplained recurrent vestibular episodes and white matter lesions, planned follow-up with repeated vestibular testing, MRI, evoked potentials, and CSF analysis is warranted.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43225396/"
+  },
+  {
+    "pmid": "43230157",
+    "title": "Potential Neuroimmune Effects of SGLT2 Inhibitors: A Real-World Target Trial Emulation of Multiple Sclerosis Risk in Type 2 Diabetes.",
+    "date": "2026",
+    "journal": "Drug design, development and therapy",
+    "authors": [
+      "Yen FS",
+      "Hung CH",
+      "Hsu CC",
+      "Chang TW",
+      "Hwu CM",
+      "Wei JC"
+    ],
+    "abstract": "Sodium-glucose cotransporter-2 inhibitors (SGLT2is) exert anti-inflammatory effects, but their association with multiple sclerosis (MS) is unclear. We compared incident MS in patients with type 2 diabetes initiating SGLT2is vs dipeptidyl peptidase-4 inhibitors (DPP-4is). Using the TriNetX US Collaborative Network (2015-2024), we emulated a target trial. Adults aged ≥20 years with type 2 diabetes and no prior autoimmune disease who newly initiated SGLT2is or DPP-4is were propensity score-matched 1:1 and followed for up to 5 years. The primary outcome was incident MS; hazard ratios (HRs) with 95% confidence intervals (CIs) were estimated. After matching, 205,704 patients per group were included. SGLT2i users had 137 MS cases (0.067%) vs 230 (0.112%) in DPP-4i users. SGLT2i initiation was associated with a lower risk of incident MS (HR 0.78; 95% CI 0.63-0.97) and lower cumulative incidence (log-rank p=0.025). The inverse association was consistent across subgroups and most sensitivity analyses, including a definition requiring ≥2 MS diagnoses on separate dates (risk ratio 0.63; 95% CI 0.44-0.90) and a 2-year equal follow-up analysis (HR 0.66; 95% CI 0.46-0.93). No significant differences were seen for most secondary neurological autoimmune outcomes. In this large emulated target trial, SGLT2i use was associated with a significantly lower risk of incident MS than DPP-4i use in type 2 diabetes. This observational association does not establish causality or a direct neuroimmune mechanism; prospective studies and randomized trials are warranted to confirm it.",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230157/"
   }
 ]
