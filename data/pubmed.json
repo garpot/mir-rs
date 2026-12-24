@@ -2082,6 +2082,29 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42940068/"
   },
   {
+    "pmid": "43235421",
+    "title": "Antibody-mediated immune surveillance as an organizing axis of gut microbiota structure.",
+    "date": "2026 Oct 6",
+    "journal": "Microbiome",
+    "authors": [
+      "Nthuku S",
+      "Sterlin D",
+      "Pons N",
+      "Parizot C",
+      "Larsen M",
+      "Rastetter A",
+      "Marie Y",
+      "Vicart S",
+      "Maillart E",
+      "Papeix C",
+      "Gorochov G",
+      "Imamovic L"
+    ],
+    "abstract": "The symbiotic interplay between the immune system and the endogenous microbiome is essential for maintaining homeostasis. However, most microbiome research focuses primarily on associations between disease and microbial composition, often overlooking host-microbiota interactions as a defining component of health and pathology. The gut microbiota is continuously monitored by the immune system, particularly via immunoglobulin A (IgA), which shapes microbial communities by selectively targeting specific taxa. Despite its central role, IgA-mediated immune surveillance has rarely been formalized as a quantitative axis in microbiota analysis, limiting our understanding of how host-microbe interactions influence health and disease. We developed an immune-informed framework to quantify IgA-mediated microbial engagement using the Species Immune Engagement Score (IM These findings establish IgA-mediated immune surveillance as a quantifiable axis of gut microbiota organization, providing an ecological framework for understanding host-microbe interactions. Video Abstract.",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235421/"
+  },
+  {
     "pmid": "42939708",
     "title": "Effectiveness of Native and Enhanced Extracellular Vesicle Preparations Assessed in Animal Models of Multiple Sclerosis: A Meta-Analysis.",
     "date": "2026 Oct 5",
@@ -11676,6 +11699,47 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42953447/"
   },
   {
+    "pmid": "43232719",
+    "title": "Iatrogenic Risks and Therapeutic Potential: Invasive VNS on Swallowing Network.",
+    "date": "2026 Jul",
+    "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+    "authors": [
+      "Sheraz A",
+      "Minakuchi T",
+      "Takahashi K"
+    ],
+    "abstract": "Deglutition is a complex sensorimotor process requiring coordinated swallowing musculature and distributed neural control. Vagus nerve stimulation (VNS) may cause iatrogenic dysfunction, including hoarseness, cough, and aspiration, yet also offers potential for targeted neuromodulation. A systematic review evaluated the effects of invasive VNS on swallowing. A PubMed search identified 12 studies examining invasive VNS and laryngeal nerve stimulation in deglutition disorders. Studies confirmed the superior laryngeal nerve's essential role in protective laryngeal reflexes, with anesthetization causing laryngeal penetration. In epilepsy populations, VNS frequently produced cough, hoarseness, and aspiration due to tetanic vocal cord adduction, generally reversible with parameter adjustment. In contrast, low-frequency stimulation (10 Hz) improved liquid swallowing speed by 65% and reduced piecemeal deglutition by 78% in multiple sclerosis patients(n=3), suggesting central pattern generator modulation. Neuroprosthetic approaches reduced aspiration risk via direct vocal cord adduction. Overall, VNS demonstrates bidirectional effects on swallowing. Adverse effects are typically manageable, while observed benefits indicate a therapeutic window, supporting VNS as a promising intervention for airway protection and swallowing modulation.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43232719/"
+  },
+  {
+    "pmid": "43231973",
+    "title": "Interactive Model of Microglial Mechanotransduction and Inflammatory Signaling.",
+    "date": "2026 Jul",
+    "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+    "authors": [
+      "Tsimperi C",
+      "Savtchenko LP",
+      "Rusakov DA",
+      "Villoslada P"
+    ],
+    "abstract": "Microglial activation in neuroinflammatory diseases including multiple sclerosis (MS) is accompanied by pronounced morphological remodeling, yet how cell geometry shapes mechanosensitive and inflammatory signaling remains unclear. We present a biophysically realistic, morphology-resolved computational model integrating reconstructed resting (ramified) and activated (amoeboid) microglial geometries with mechanosensitive ion channels and intracellular cytokine reaction-transport dynamics. Using NEURON and BRAINCELL simulations, we quantify morphology-dependent mechanosensitive currents and $\\mathbf{C a}^{2+}$ influx through Piezo1, Piezo2, TRPA1, and TRPV4, and the coupling of $\\mathbf{C a}^{2+}$ signals to pro-inflammatory cytokine production (TNF- $\\alpha, IL-1 \\beta$, IL-6). Mechanotransduction is dominated by TRP channels: TRPV4 supports sustained $\\mathbf{C a}^{2+}$ entry, while TRPA1 provides a rapid transient component enhanced in activated morphology. Piezo1 contributes modestly and Piezo2 minimally. Extending the model to cytokines indicates that activated geometry increases cytokine output by \\~{}1.8-fold and alters soma-process compartmentalization under identical parameterization. Overall, these results support a division of labor among mechanoreceptors and identify microglial architecture as a key determinant of coupled mechanosensitive and inflammatory signaling.",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231973/"
+  },
+  {
+    "pmid": "43231912",
+    "title": "Deep-Aging: Prediction of ER-Membrane Contact Sites in Humans to Reduce Aging.",
+    "date": "2026 Jul",
+    "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+    "authors": [
+      "Zulfiqar H"
+    ],
+    "abstract": "Aging has been associated at the cellular level with oxidative stress, accumulated DNA alterations, compromised proteostasis, and ineffective organelle turnover. It should come as no surprise that aging affects the function of specific organelles, such as the endoplasmic reticulum (ER) and mitochondria, which may also impact the contact sites between these organelles. The key risk factor for neurodegenerative illnesses, such as Parkinson's disease (PD), Alzheimer's disease (AD), and primary progressive multiple sclerosis (PPMS), is thought to be aging. Therefore, correct recognition of ER-based membrane contact sites is crucial to tackle the aging and Alzheimer's related diseases. In this work, a CNN-based model was constructed to classify ER-based membrane contact sites. In the projected model, sequences were encoded using the pseudo amino acid composition, word2vec, normalized moreau-broto autocorrelation, and evolutionary scale modeling. Subsequently, these encoded features were optimized by utilizing ANOVA and inputted into a convolutional neural network-based classifier on 10-fold CV. The performance of the projected model was good on training data with an average accuracy score of 88.13 and an AUC value of 0.917.",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231912/"
+  },
+  {
     "pmid": "42960104",
     "title": "Real-World Classification of Pain States in Multiple Sclerosis Patients using Wearable Sensor Data and Ensemble Machine Learning.",
     "date": "2026 Jan-Dec",
@@ -13195,6 +13259,138 @@
     "abstract": "Epstein-Barr virus (EBV) exposure precedes nearly all cases of multiple sclerosis (MS), and anti-EBV antibody titers increase prior to clinical onset. However, these measures reflect host response and do not directly capture the circulating viral reservoir. Characterizing EBV persistence in the pre-diagnostic phase has implications for the timing of intervention. Here, we determined whether whole-genome sequencing (WGS)-derived EBV DNA positivity was elevated before MS diagnosis, and evaluated its association with disease stage, neuroaxonal injury, HLA genotype, and disease-modifying therapy. We conducted a nested matched case-control analysis within the UK Biobank, a population-based prospective cohort, which recruited participants from 2006 to 2010 with follow-up through March 2023 (median 14.1 years). EBV DNA positivity was defined as ≥1 WGS read mapping to the EBV genome. The primary analysis matched 2,038 MS cases (459 incident, 1,579 prevalent) 1:10 to 20,380 controls on birth year, sex, ancestry, and proteomic data availability. The primary outcome was incident MS, with secondary outcomes of prevalent MS, plasma neurofilament light chain (NfL), and glial fibrillary acidic protein (GFAP). Baseline EBV DNA positivity was further tested as a predictor of subsequent MS diagnosis in the full cohort (N = 397,906) using Cox regression. In prevalent cases, positivity was compared for interferon beta and glatiramer acetate against no therapy. Among incident MS cases sampled up to 15.2 years before diagnosis (median, 6.3), EBV DNA was detected in 20.0% versus 13.5% of matched controls (adjusted OR, 1.52; 95% CI, 1.18 to 1.96), with similar estimates after adjustment for major HLA alleles. In the full cohort, baseline EBV DNA positivity predicted incident MS diagnosis (adjusted HR, 1.37; 95% CI, 1.09 to 1.72). The association was attenuated in prevalent MS (OR, 1.07; 95% CI, 0.93 to 1.24). Among prevalent cases, EBV DNA detectability was associated with elevated NfL (β, 0.24; 95% CI, 0.04 to 0.44), with no corresponding association in matched controls (Pinteraction = 0.02); GFAP showed no association. Interferon beta exposure was associated with lower EBV DNA positivity (OR, 0.47; 95% CI, 0.22 to 0.92), whereas glatiramer acetate was not (OR, 1.01; 95% CI, 0.37 to 2.34). EBV DNA positivity was elevated years before MS diagnosis and differed by disease stage. In established disease, it tracked with neuroaxonal injury and was lower in interferon beta users. These findings support altered EBV persistence in early MS, beyond host serological responses, and point to a potential window for EBV-directed intervention.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43229480/"
+  },
+  {
+    "pmid": "43234213",
+    "title": "Differential regulation of adult neural stem cells in response to hippocampal demyelination.",
+    "date": "2026 Dec 23",
+    "journal": "Experimental neurology",
+    "authors": [
+      "Bhamidipati SK",
+      "Radecki DZ",
+      "Dhamale AA",
+      "Hamdan N",
+      "Lehmann AE",
+      "Johnson AS",
+      "Overman CA",
+      "Cribbs DL",
+      "McCleary WS",
+      "Scalia A",
+      "Samanta J"
+    ],
+    "abstract": "Demyelination of the hippocampus is responsible for cognitive decline and is positively correlated with disease progression in people with multiple sclerosis. The hippocampus is also one of two sites in the adult brain where neural stem cells (NSC) generate neurons throughout life. However, it's not clear whether the neural stem cells that reside in the subgranular zone (SGZ) of the dentate gyrus are capable of generating new oligodendrocytes for remyelination of the hippocampus. In this study, we generated a novel genetic mouse model to produce consistent demyelination of the hilus, adjacent to the SGZ, in order to study the response of Gli1 expressing quiescent neural stem cells to demyelination. Our results show that genetic ablation of Gli1 enhances the recruitment of these NSCs and their progeny to the hilus during remyelination. However, these cells predominantly differentiate into astrocytes and do not increase the generation of new oligodendrocytes. This is in contrast to a prior study in the white matter corpus callosum where inhibition of Gli1 enhanced remyelination by neural stem cells residing in the subventricular zone. Overall, our data supports niche dependent regulation of Gli1 NSCs in response to demyelination and indicates that the success of remyelination therapies will differ based on the area of the brain impacted by the disease.",
+    "category": "Ремиелинизация и восстановление",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234213/"
+  },
+  {
+    "pmid": "43233966",
+    "title": "Oral iNKT cell ligand OCH in multiple sclerosis: Exploratory phase 2 evidence that immune modulation can reach secondary progressive disease.",
+    "date": "2026 Dec 23",
+    "journal": "Med (New York, N.Y.)",
+    "authors": [
+      "Raveney BJE",
+      "Okamoto T",
+      "Kimura A",
+      "Lin Y",
+      "Araki M",
+      "Kimura Y",
+      "Sato N",
+      "Shimizu Y",
+      "Nishida Y",
+      "Yokota T",
+      "Maikusa N",
+      "Taketsuna M",
+      "Okada Y",
+      "Ishizuka T",
+      "Nakamura H",
+      "Miyake S",
+      "Takahashi Y",
+      "Sato W",
+      "Yamamura T"
+    ],
+    "abstract": "Why therapies that suppress relapsing-remitting multiple sclerosis (RRMS) often fail in secondary progressive MS (SPMS) remains unclear, and progressive disease is widely considered refractory to peripheral immune modulation. We tested whether activating gut invariant natural killer T (iNKT) cells with the oral glycolipid OCH modulates MS disease activity. In this investigator-initiated, randomized, double-blind, placebo-controlled phase 2 trial (NCT04211740), 30 patients with relapsing MS (18 RRMS, 12 SPMS) received oral OCH or placebo weekly for 24 weeks. The primary outcome was the proportion of patients with new or enlarging T2 MRI lesions; secondary outcomes included relapses and no evidence of disease activity (NEDA-3). Mechanisms were examined by flow cytometry in patients and in experimental autoimmune encephalomyelitis (EAE). Only 4 patients developed new or enlarging T2 lesions, so the primary endpoint was not met. In prespecified subgroups, OCH-treated SPMS patients had fewer relapses (0/6 vs. 5/6 placebo p = 0.0152) and more often maintained NEDA-3 (5/6 vs. 0/6 p = 0.0152); in RRMS, outcomes were similar between groups. In EAE, OCH induced IL-4-producing gut iNKT cells, and its efficacy was IL-4 dependent and enhanced by B cell depletion. OCH reduced GM-CSF-producing Th cells in patients and EAE and lowered pathogenic Eomes These exploratory SPMS findings suggest that peripheral immune modulation may influence disease activity in SPMS. The EAE findings implicate a gut iNKT-IL-4 axis, which requires confirmation in human studies. Japan Agency for Medical Research and Development (AMED) and Japan Society for the Promotion of Science (JSPS).",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233966/"
+  },
+  {
+    "pmid": "43233780",
+    "title": "The role of coping strategies in the relationship between personality traits and disability in multiple sclerosis.",
+    "date": "2026 Dec 23",
+    "journal": "Acta psychologica",
+    "authors": [
+      "Jacot de Alcântara I",
+      "Baldoni V",
+      "Voruz P",
+      "Lalive PH",
+      "Péron JA"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a chronic neuroimmunological disease with a highly heterogeneous clinical course. To manage stressful situations, individuals rely on coping strategies, which are often associated with personality traits. Both coping and personality have been linked to functional outcomes in MS. This study aimed to examine whether coping strategies could mediate previously reported associations between personality and disability in MS. Sixty-eight people with MS were included in this study. Personality and coping were assessed using the NEO Personality Inventory-3 and the Brief COPE, respectively. Disability was evaluated using clinician-rated and self-reported measures (the Expanded Disability Status Scale and the WHO Disability Assessment Schedule 2.0). Correlational analyses were conducted to identify significant associations among the main variables. Relevant variables were then included in mediation models, which examined whether the relationships between personality traits and disability were mediated by coping strategies. Mediation models indicated that individuals with higher scores on Neuroticism employed more Behavioral Disengagement as a coping strategy, which was associated with higher self-reported disability. Conversely, individuals with higher scores on Extraversion used less Behavioral Disengagement, which was associated with lower self-reported disability. Overall, our findings refine our understanding of the relationship between personality traits and disability, suggesting that this association may be mediated by the coping strategies individuals employ to manage stressful situations. This deeper understanding may guide clinical support, notably by helping to identify persons with potential vulnerabilities and encouraging the use of tailored psychological interventions.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233780/"
+  },
+  {
+    "pmid": "43233482",
+    "title": "Brain Network and Connectivity Approaches to Gray Matter Atrophy in Multiple Sclerosis: Protocol for a Scoping Review.",
+    "date": "2026 Dec 23",
+    "journal": "JMIR research protocols",
+    "authors": [
+      "Khodakhah D",
+      "Rashid E",
+      "Kouyialis T",
+      "Rupakheti M"
+    ],
+    "abstract": "Gray matter atrophy is a strong correlate of clinical and cognitive disability in multiple sclerosis (MS), and its distribution appears shaped by brain network architecture. A growing literature applies connectivity- and network-based approaches to gray matter atrophy in MS, including structural and functional connectomics, lesion-derived disconnection, and generative network spread models. However, no review has yet mapped their breadth. This scoping review will identify and characterize the brain network and connectivity approaches used to study gray matter atrophy and regional neurodegeneration in people with MS or related syndromes, namely clinically isolated syndrome and radiologically isolated syndrome, and map how these approaches are applied. The review will follow Joanna Briggs Institute methodology for scoping reviews and be reported according to PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews). Studies of people with MS of any phenotype, clinically isolated syndrome, or radiologically isolated syndrome that relate an explicit network or connectivity construct to longitudinal gray matter atrophy or cross-sectional gray matter morphometry measured on in vivo magnetic resonance imaging are eligible, while those reporting only volumetric or morphometric measures without a network component are not. The MEDLINE (Ovid), Embase (Ovid), Scopus, Web of Science Core Collection, and IEEE Xplore databases were searched on July 13, 2026, and preprint sources were searched via the Europe PMC database on July 24, 2026. Backward and forward citation searching will be conducted subsequently. Screening and data extraction are conducted in duplicate by independent reviewers using a pilot-tested extraction tool. In keeping with the Joanna Briggs Institute guidance, no formal risk-of-bias or quality appraisal will be undertaken. Extracted data will be mapped by network approach, model class, gray matter measure, and diagnostic category using frequency counts and cross-tabulations and summarized in tables, figures, and a narrative synthesis to identify gaps and opportunities for future work. As of November 2026, screening of the database and preprint search results is complete, while citation searching, the search update, data extraction, and synthesis remain outstanding. The search retrieved 3249 records after duplicate removal. The full review is anticipated to be submitted by March 2027. This review will map the range of network and connectivity approaches that have been applied to gray matter atrophy in MS. By identifying gaps apparent from the mapped literature, it will provide a foundation for future network-based modeling of neurodegeneration in MS. OSF 10.17605/OSF.IO/7V5PY; https://doi.org/10.17605/OSF.IO/7V5PY. DERR1-10.2196/107733.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233482/"
+  },
+  {
+    "pmid": "43233398",
+    "title": "Impact of Treadmill Training on Cortical Activity, Dual-Task Performance, and Fatigue in Multiple Sclerosis.",
+    "date": "2026 Dec 23",
+    "journal": "Journal of neurologic physical therapy : JNPT",
+    "authors": [
+      "Galperin I",
+      "Mirelman A",
+      "Gazit E",
+      "Regev K",
+      "Karni A",
+      "Devos H",
+      "Sosnoff J",
+      "Hausdorff JM",
+      "Maidan I"
+    ],
+    "abstract": "People with multiple sclerosis often exhibit altered prefrontal cortex (PFC) hemodynamic responses during walking, representing either compensatory recruitment or resource exhaustion. We evaluated whether structured 6-week treadmill training modifies these patterns and how they relate to motor-cognitive performance and fatigue. Thirty people with multiple sclerosis (mean age 47.9 years; Expanded Disability Status Scale score 2-6) were assessed; 21 completed 6 weeks of supervised treadmill training allocated either to treadmill training alone (n = 10) or treadmill training combined with virtual reality (n = 11). Assessments involved 3 repeated bouts of single-task usual walking and dual-task walking (DTW; serial subtractions). PFC response (ΔHbO2) was measured via portable functional near-infrared spectroscopy. Gait (inertial sensors) and trait fatigue (modified Fatigue Impact Scale) were also recorded. At baseline, a significant task × bout interaction (P < 0.001) showed ΔHbO2 rising during usual walking but falling across DTW bouts. After training, ΔHbO2 increased across all bouts (P < 0.001) and the third-bout DTW decline was no longer evident. Although this study was not powered to detect the incremental benefits of VR, robust cortical and behavioral gains were observed across the pooled cohort. Improvements occurred in gait speed (P = 0.002), double-support time (P = 0.014), and cognitive performance (P < 0.001). Posttraining, higher ΔHbO2 was associated with greater reductions in total (ρ = 0.647, P = 0.008) and physical fatigue (ρ = 0.752, P = 0.001). Structured treadmill training shifts the PFC hemodynamic trajectory during DTW toward patterns observed in less demanding conditions, while improving motor-cognitive performance and reducing fatigue. Larger controlled trials should determine the disability subgroups most likely to benefit and whether VR-based cognitive enrichment augments these neural and behavioral gains.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233398/"
+  },
+  {
+    "pmid": "43230702",
+    "title": "Rehabilitation in Paediatric-Onset Multiple Sclerosis: A Scoping Review and Conceptual Rehabilitation Framework.",
+    "date": "2026 Dec 23",
+    "journal": "NeuroRehabilitation",
+    "authors": [
+      "Mohammed O",
+      "Samy H",
+      "Sameer Y",
+      "El Sheikh E",
+      "Al Jabry LK"
+    ],
+    "abstract": "BackgroundPediatric-onset multiple sclerosis (POMS) disrupts critical neurodevelopmental processes, resulting in cumulative cognitive, physical, and psychosocial impairment. Evidence-based, developmentally tailored rehabilitation is essential, yet its scope and quality remain unclear.MethodsPubMed, Scopus, Web of Science, and Physiotherapy Evidence Database (PEDro) were searched (2010-2025) for randomized and non-randomized primary studies involving individuals with POMS receiving physical, cognitive, psychological, or supportive rehabilitation. Data were synthesized descriptively.ResultsEleven full-texts integrating cognitive, physical, and psychosocial rehabilitation were eligible and, in turn, used to support the conceptual framework. Cognitive training demonstrated improvements in attention, planning, and visuospatial memory, while structured exercise interventions improved fatigue, mobility, and quality of life (QoL), with some effects sustained over time. Psychological interventions showed preliminary anxiety reduction.ConclusionsRehabilitation in POMS shows emerging but methodologically constrained evidence. Rigorous and pediatric-specific trials with ecologically validated outcomes are urgently needed to establish standardized, multidisciplinary rehabilitation. Findings from the current scoping review and proposed framework may guide future research and rehabilitation endeavors.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230702/"
+  },
+  {
+    "pmid": "43230691",
+    "title": "Prognostic Factors for Disease Course and Clinical and Functional Outcomes in Multiple Sclerosis: A Narrative Review.",
+    "date": "2026 Dec 23",
+    "journal": "NeuroRehabilitation",
+    "authors": [
+      "Hou G",
+      "Simmons SB"
+    ],
+    "abstract": "Purpose of researchThe objective of this narrative review is to survey and synthesize the existing information available on prognostic factors influencing outcomes in multiple sclerosis, with consideration not just for neurological outcome prognostication but also for functional outcomes. Pre-diagnosis, time of diagnosis, and post diagnosis prognostic factors were considered, including modifiable variables such as medications, neurorehabilitation interventions, and lifestyle factors. Prognostic factors associated with multiple sclerosis relapse and progression as well as those associated with more specific functional outcomes (e.g. cognition, mobility, employment, institutionalization, and quality of life) are summarized in this review.Major findingsA range of factors, including magnetic resonance imaging and optical coherence tomography findings, serum and cerebrospinal fluid biomarkers, clinical characteristics and co-morbidities, disease-modifying therapies, and modifiable lifestyle factors, have been identified as valuable predictors of global and functional outcomes in multiple sclerosis. Multiple neurorehabilitation interventions have also been identified as potentially influencing specific functional outcomes after a diagnosis of multiple sclerosis.ConclusionsDisability progression in multiple sclerosis is determined clinically and may be influenced by rehabilitation interventions. Although high-quality evidence is lacking, existing studies suggest that rehabilitation team involvement may improve outcomes related to cognition, mobility, employment, and quality of life. A better understanding of prognostic factors associated with both global and specific functional impairments may support earlier assessment, more individualized interventions, and a more comprehensive approach to multiple sclerosis care.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230691/"
   },
   {
     "pmid": "43105776",
@@ -19824,5 +20020,49 @@
     "abstract": "Sodium-glucose cotransporter-2 inhibitors (SGLT2is) exert anti-inflammatory effects, but their association with multiple sclerosis (MS) is unclear. We compared incident MS in patients with type 2 diabetes initiating SGLT2is vs dipeptidyl peptidase-4 inhibitors (DPP-4is). Using the TriNetX US Collaborative Network (2015-2024), we emulated a target trial. Adults aged ≥20 years with type 2 diabetes and no prior autoimmune disease who newly initiated SGLT2is or DPP-4is were propensity score-matched 1:1 and followed for up to 5 years. The primary outcome was incident MS; hazard ratios (HRs) with 95% confidence intervals (CIs) were estimated. After matching, 205,704 patients per group were included. SGLT2i users had 137 MS cases (0.067%) vs 230 (0.112%) in DPP-4i users. SGLT2i initiation was associated with a lower risk of incident MS (HR 0.78; 95% CI 0.63-0.97) and lower cumulative incidence (log-rank p=0.025). The inverse association was consistent across subgroups and most sensitivity analyses, including a definition requiring ≥2 MS diagnoses on separate dates (risk ratio 0.63; 95% CI 0.44-0.90) and a 2-year equal follow-up analysis (HR 0.66; 95% CI 0.46-0.93). No significant differences were seen for most secondary neurological autoimmune outcomes. In this large emulated target trial, SGLT2i use was associated with a significantly lower risk of incident MS than DPP-4i use in type 2 diabetes. This observational association does not establish causality or a direct neuroimmune mechanism; prospective studies and randomized trials are warranted to confirm it.",
     "category": "Причины и механизмы РС",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43230157/"
+  },
+  {
+    "pmid": "43236730",
+    "title": "Consanguineous marriage is a risk factor for earlier onset and susceptibility to multiple sclerosis: A case-control study.",
+    "date": "2026",
+    "journal": "Qatar medical journal",
+    "authors": [
+      "Akbari N",
+      "Saadat M"
+    ],
+    "abstract": "Consanguineous marriage, defined as a union between second cousins or closer relatives, is highly prevalent in many Asian and African populations, including Iran. The scientific literature shows inconsistent findings regarding the association between parental consanguineous marriage and the risk of multiple sclerosis (MS), ranging from increased or reduced risk to no association. Moreover, no study has examined the effect of consanguinity on the age at diagnosis (AAD) of MS. This study aimed to evaluate the association of parental consanguinity with both the risk and AAD of MS. This hospital-based case-control study included 321 patients and 329 controls, frequency-matched for age and sex. MS diagnosis was confirmed using the McDonald Diagnostic Criteria. Data on parental consanguinity, family history, smoking status, and second-hand smoke exposure were collected through direct interviews. The strength of an association was assessed by calculating odds ratio (OR) and 95% confidence intervals (CIs). The log-rank test and multivariable Cox proportional hazards analysis were used to examine potential factors associated with AAD. First-cousin marriage was associated with a higher risk of MS (OR = 1.69, 95% CI: 1.14-2.52, First-cousin marriage is associated with both increased susceptibility to MS and an earlier AAD, suggesting that increased homozygosity for rare recessive alleles may influence both disease risk and age at onset. Further studies in diverse populations are needed to confirm these associations.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236730/"
+  },
+  {
+    "pmid": "43236100",
+    "title": "Assessment of the use of MRI recommendations in monitoring MS activity: an observational study.",
+    "date": "2026",
+    "journal": "BMJ neurology open",
+    "authors": [
+      "Piotto A",
+      "Leroy M",
+      "Lafontaine JC",
+      "Alberto T",
+      "Lemarchant B",
+      "Duhamel A",
+      "Outteryck O",
+      "Zephir H"
+    ],
+    "abstract": "To describe the use of brain and spinal cord (SC) MRI in accordance with MRI monitoring guidelines for multiple sclerosis (MS) in the assessment of activity according to the Lublin criteria. We conducted an observational retrospective study to describe the use of SC and brain MRIs before and after published guidelines and its influence on the treatment strategies. A total of 1030 patients were included; most had relapsing-remitting MS (88.2%), 6% secondary progressive MS and 5.8% primary progressive MS. Almost 90% of them were treated and half had highly effective treatment. We identified 6197 brain and 3449 SC MRI scans. The number of brain and SC MRIs increased significantly, with one brain MRI and 0.66 SC MRIs per year per patient. We identified 741 (12.8%) active brain MRIs and 331 (10.4%) active SC MRIs performed during the two periods. In paired brain and SC MRIs, treatment strategies were modified more frequently when both were active compared with only one active MRI out of two (p=0.003). However, treatment changes occurred more often when having an active brain MRI only than when having an active SC MRI only (p<0.001). Approximately 10% of all brain and SC MRI scans were active in MS. When SC activity complements brain activity, more frequent treatment strategies occurred. It might suggest that SC should be monitored in the same way as brain MRI, despite the technical challenges. Moreover, clinicians and radiologists need to update MS activity definition, integrating different types of treatment use and new MRI recommendations.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236100/"
+  },
+  {
+    "pmid": "43234375",
+    "title": "[Inflammasome Activation by Oral Bacteria and Its Impact on Systemic Diseases].",
+    "date": "2026",
+    "journal": "Nihon saikingaku zasshi. Japanese journal of bacteriology",
+    "authors": [
+      "Okano T"
+    ],
+    "abstract": "Periodontitis is a chronic inflammatory disease of the periodontal tissues, and bacterial biofilms (dental plaque) formed within periodontal pockets play a crucial role in its pathogenesis and progression. Recent research has revealed that periodontitis is associated not only with periodontal tissues but also with various systemic diseases, such as multiple sclerosis, rheumatoid arthritis, and ulcerative colitis. Although the disease is thought to cause systemic effects by allowing inflammatory cytokines-such as IL-6 and IL-1β-to spread from periodontal tissues into the bloodstream, the precise mechanisms remain unclear. We were the first to show that oral bacteria activate inflammasomes and exacerbate systemic diseases. This article provides an overview of how periodontitis-associated bacteria activate inflammasomes and how this activation exacerbates systemic diseases.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43234375/"
   }
 ]
