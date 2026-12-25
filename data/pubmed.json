@@ -804,6 +804,29 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198014/"
   },
   {
+    "pmid": "43237173",
+    "title": "Engineered microbiota‑based interventions for multiple sclerosis (Review).",
+    "date": "2027 Feb",
+    "journal": "International journal of molecular medicine",
+    "authors": [
+      "Cai X",
+      "Fu Q",
+      "Yan J",
+      "Bai Q",
+      "Tang W",
+      "Liu F",
+      "Zhang S",
+      "Guo Y",
+      "Ma X",
+      "Pan S",
+      "Wang M",
+      "Fan H"
+    ],
+    "abstract": "Multiple sclerosis (MS) constitutes a chronic immune‑mediated disease of the central nervous system. While disease‑modifying therapies can mitigate inflammatory activity, preventing disability progression in some patients remains challenging. The gut microbiota may modulate neuroimmune responses through microbial metabolites, intestinal barrier function and mucosal immune regulation. Notably, altered microbial profiles have been observed in certain subsets of patients with MS. Synthetic biology facilitates the use of selected bacterial strains to deliver specific antigens (such as myelin‑derived peptides), immunoregulatory molecules (such as IL‑10) or metabolites (such as D‑lactate) in the gut. The feasibility of engineered bacteria, including strains that deliver myelin‑derived antigens, has been demonstrated in experimental autoimmune encephalomyelitis. The present review outlines the rationale, preclinical evidence and translational challenges associated with engineered microbiota‑based interventions for MS, indicating that these strategies should be considered as investigational approaches with potential adjunctive roles.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237173/"
+  },
+  {
     "pmid": "42965793",
     "title": "Cuprizone-Induced Demyelination and Remyelination Models of Multiple Sclerosis.",
     "date": "2027",
@@ -6902,6 +6925,23 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43173636/"
   },
   {
+    "pmid": "43238287",
+    "title": "Artificial Intelligence for Neuroimaging in Saudi Arabia: A Rapid Scoping Review of Deep Learning, Multimodal Fusion and Vision-Language Models.",
+    "date": "2026 Nov 27",
+    "journal": "Journal of imaging",
+    "authors": [
+      "Chihaoui N",
+      "Alhammad S",
+      "Bayahya AY",
+      "Alajmi LHR",
+      "Waleed A",
+      "Mufleh ASS"
+    ],
+    "abstract": "Artificial intelligence (AI) is increasingly tested on brain scans, but it is unclear how much of this work involves Saudi Arabia and how it has been evaluated. We conducted a rapid scoping review in two parts. A web and citation search (9 October 2026) gave an in-depth set of 22 primary studies. Four databases (PubMed/MEDLINE, 594 records; Scopus, 1513; IEEE Xplore, 450; Web of Science, 1382; 12-13 November 2026) returned 3939 records (2066 after de-duplication), which an AI assistant classified by title (and by abstract where the export contained one), without human verification, to give an approximate map of the wider field. In the in-depth set, only three model studies used Saudi patient data; public-data studies reported 92.3-99.9% accuracy, mostly on internal image-level splits, and none tested on an independent clinical site. The AI assistant classified 777 records as likely eligible; by title, 59% concerned a brain tumour, 16% concerned Alzheimer's disease and 71% concerned classification or detection, and epilepsy (seven), psychiatric conditions (16) and uncertainty estimation (two) were rare. Because these labels were not verified by a human reviewer, they indicate only the possible size and topic spread of the field. Within the verified in-depth set, the evidence is concentrated on a few conditions and public datasets, and little of it describes Saudi patients.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238287/"
+  },
+  {
     "pmid": "43099867",
     "title": "Microstructural MRI characteristics of white matter lesions are associated with clinical disability and retinal layer thicknesses in people with multiple sclerosis.",
     "date": "2026 Nov 26",
@@ -7403,6 +7443,28 @@
     "abstract": "Central nervous system (CNS) disorders, including traumatic and ischemic injuries, multiple sclerosis, Alzheimer's disease, and Parkinson's disease, are shaped by coordinated, often maladaptive, interactions among microglia, astrocytes, oligodendrocyte lineage cells, neurons, and infiltrating peripheral immune cells. Since many of these responses are restricted to specific cell states or disease stages, bulk assays can miss important sources of heterogeneity. Single-cell RNA sequencing (scRNA-seq) and related technologies, including single-nucleus RNA sequencing (snRNA-seq) and spatial transcriptomics, now enable CNS pathologies to be investigated at single-cell resolution. These approaches reveal disease-associated microglial states, reactive astrocyte programs, oligodendrocyte lineage remodeling, neuronal stress and vulnerability signatures, and peripheral immune-cell infiltration. We review scRNA-seq and snRNA-seq studies of acute CNS injury, demyelinating disease, and neurodegeneration. We compare disease-associated cellular states across cell types, disease stages, and microenvironments, examining how local responses relate to broader changes in neuroimmune interactions. This perspective connects findings from studies of individual disease stages and distinguishes shared cellular responses from those specific to pathological contexts. Together, these studies extend cell-type-based descriptions of CNS pathology by revealing disease-associated changes in cellular states and interactions. These insights may help identify stage-specific vulnerability and potential therapeutic targets.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43176583/"
+  },
+  {
+    "pmid": "43237937",
+    "title": "Flammer Syndrome-Related Symptoms in Multiple Sclerosis: A Case Control Exploratory Study.",
+    "date": "2026 Nov 25",
+    "journal": "Diseases (Basel, Switzerland)",
+    "authors": [
+      "Matys-Pogłód P",
+      "Smusz J",
+      "Bargielski M",
+      "Mirończuk A",
+      "Tarasiuk J",
+      "Czarnowska A",
+      "Jakubowicz-Lachowska D",
+      "Chorąży M",
+      "Kochanowicz J",
+      "Kułakowska A",
+      "Kapica-Topczewska K"
+    ],
+    "abstract": "Autonomic, sensory and vasoregulatory disturbances are reported in multiple sclerosis (MS) and overlap with several features of Flammer syndrome (FS). The extent and significance of this overlap remain uncertain. This study investigated whether MS patients exhibit a distinct pattern of FS-related symptoms compared with controls and explored demographic and disease-related factors. In this exploratory case-control study, 151 MS patients and 142 controls completed a 17-item questionnaire assessing FS-related symptoms. Symptom frequencies were compared between groups. Secondary analyses examined associations with sex, body mass index (BMI), MS phenotype and antioxidant diet. Paraesthesia, dizziness, and exercise intolerance were more prevalent in MS patients than in controls. Women more frequently reported cold extremities, cold sensitivity, low blood pressure, exercise intolerance and migraine. BMI showed symptom-specific associations. Reduced thirst perception was more common in progressive forms of MS than in relapsing-remitting MS. Several self-reported symptoms were more prevalent in MS patients than in controls; however, their overlap with established MS manifestations does not provide evidence of a distinct FS phenotype in this population. Further studies using validated assessment instruments, objective measures and adjustments for potential confounding comorbidities are needed to better characterize these clinically meaningful symptoms.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237937/"
   },
   {
     "pmid": "42956390",
@@ -10100,6 +10162,28 @@
     "abstract": "Autophagic dysfunction is a recurrent feature of neurodegenerative disease, but increased pathway activity does not necessarily indicate effective cargo clearance. This review examines autophagic flux as a multistep quality-control process in which cargo recognition, autophagosome formation, intracellular transport, lysosomal fusion, degradation, and metabolite recovery must remain functionally coupled. We discuss how bottlenecks at different stages generate distinct consequences across neurons, microglia, astrocytes, oligodendrocyte-lineage cells, and neural stem or progenitor cells, and compare disease-specific patterns in Alzheimer's disease, Parkinson's disease, amyotrophic lateral sclerosis/frontotemporal dementia, Huntington's disease, and multiple sclerosis. These disorders exhibit overlapping but context-dependent autophagy-lysosomal defects, including impaired cargo recognition, mitochondrial turnover, autophagosome transport, lysosomal degradation, and cell-specific cargo processing. These mechanistic differences support defect-directed therapeutic strategies, although evidence that correcting individual bottlenecks restores autophagic flux and improves clinical outcomes remains limited. Upstream induction may be ineffective when downstream transport, fusion, or lysosomal degradation is impaired. Therapeutic strategies should therefore be evaluated using mechanism-appropriate measures of target engagement and downstream cargo degradation. Defining autophagic flux at cell- and compartment-specific resolution may help distinguish productive clearance from nonspecific pathway activation across disease stages, genotypes, and clinically distinct patient populations.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43088506/"
+  },
+  {
+    "pmid": "43237360",
+    "title": "Cannabis-based product use in multiple sclerosis: a Swiss nationwide, registry-based observational study.",
+    "date": "2026 Nov 12",
+    "journal": "Swiss medical weekly",
+    "authors": [
+      "Horváth G",
+      "Stanikic M",
+      "Vaney C",
+      "Ammann S",
+      "Baum C",
+      "Calabrese P",
+      "Chan A",
+      "Kamm CP",
+      "Roth P",
+      "Zecca C",
+      "Von Wyl V"
+    ],
+    "abstract": "Cannabis-based products are commonly used to manage multiple sclerosis (MS) symptoms such as spasticity and pain. However, the prevalence of cannabis-based product use, types of products used and factors associated with use remain unexplored in the Swiss MS population. To estimate the prevalence of cannabis-based product use, identify factors associated with use and characterise use patterns among people with MS enrolled in the Swiss Multiple Sclerosis Registry (SMSR). Additionally, we explored trends in cannabis-based product types, prescription status and insurance reimbursement over time. This exploratory observational study analysed self-reported data collected between 2016 and 2024. Prevalence estimates and associated factors were assessed using descriptive statistics and multivariable logistic regression on participants' baseline responses. Follow-up data from cannabis-based product users were analysed descriptively to evaluate temporal trends. Of the 2193 participants, 330 (14.4%) reported current cannabis-based product use at baseline. Use varied by year of baseline questionnaire completion, ranging from 12.2% in 2016 to 25.6% in 2022. Cannabis-based product use was positively associated with reporting five or more symptoms (odds ratio [OR]:  2.41, 95% confidence interval [CI]: 1.19-5.24), presence of dysphagia (OR:  2.02, 95% CI: 1.27-3.17), spasms (OR: 1.59, 95% CI: 1.13-2.23), pain (OR:  1.48, 95% CI: 1.07-2.05) and greater gait disability (OR:  2.05, 95% CI: 1.39-3.01 for moderate; OR:  2.76, 95% CI: 1.56-4.85 for severe vs mild). Male sex (OR:  1.44, 95% CI: 1.06-1.96) was associated with higher odds of cannabis-based product use, while older age (OR:  0.98 per year, 95% CI: 0.96-0.99) and use of disease-modifying therapies (OR:  0.68, 95% CI: 0.49-0.95) were associated with lower odds. Follow-up data from 469 cannabis-based product users, providing 876 responses, showed cannabidiol was the most frequently used product between 2018 and 2022 but declined from 40% of reported use in 2019-2020 to 25% in 2023. In contrast, nabiximols use increased from 20% in 2018 to 30% in 2023, becoming the most commonly used product. The proportion of prescribed cannabis-based products rose from approximately 30% to 40%, while insurance reimbursement increased from 76% to 93% over the follow-up period. Cannabis-based product use among people with MS exceeded rates seen in the general population in Switzerland. Higher symptom burden and greater disability may be key drivers of use. Increasing prescription and reimbursement rates over time suggest a shift towards more regulated, medically supervised use, likely influenced by evolving policy.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237360/"
   },
   {
     "pmid": "43015945",
@@ -13239,6 +13323,79 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43176389/"
   },
   {
+    "pmid": "43241134",
+    "title": "Documented shared agreements in healthcare: a mixed-methods study with perspectives from patients and professionals in the context of multiple sclerosis care.",
+    "date": "2026 Dec 24",
+    "journal": "BMJ open quality",
+    "authors": [
+      "Persson S",
+      "Andersson AC",
+      "Lind J",
+      "Andersson BG"
+    ],
+    "abstract": "The need for person-centred and coordinated healthcare has been increasingly emphasised. In Sweden, the national initiative Documented Shared Agreement (DSA) was introduced to support patient participation and continuity by documenting agreed decisions between patients and healthcare professionals. In Region Jönköping County, the documenting term 'agreement' was developed to operationalise DSA in clinical practice. However, little is known about whether this term reflects the original intentions of DSA. This study explored the use of the documenting term agreement in relation to DSA intentions in multiple sclerosis (MS) care. A parallel mixed-methods design was used, with separate quantitative and qualitative data collection and analysis followed by merged interpretation. Quantitative data included healthcare contacts and documented agreements. Qualitative data comprised interviews with patients and healthcare professionals, together with document analysis of agreements in medical records. A total of 608 agreements were documented for 83 patients, increasing from none in 2021 to 190 in 2022 and 418 in 2023. Agreements were documented in primary care and hospital-based rehabilitation and were more common among patients with frequent healthcare contacts. Despite extensive documentation, patients were unaware that agreements existed. The analysed agreements content addressed patient responsibility, healthcare responsibility and next steps, often using standardised, vague formulations with limited variation between patient segments. No agreements included care contacts, coordinated plans or named contacts. Professionals described limited introduction to DSA, uncertainty about subheadings, time and system constraints and concerns about duplicate documentation and metric-driven overproduction. Among the included patients, agreements were documented across multiple healthcare settings, particularly in primary care and hospital-based rehabilitation, but only partly reflect DSA intentions. Improving patient awareness, clarifying roles and supporting co-produced, individualised documentation through better organisational conditions are needed to strengthen person-centred, coordinated MS care.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241134/"
+  },
+  {
+    "pmid": "43241099",
+    "title": "Disease-specific retinal signatures in MOGAD, AQP4+NMOSD and MS: regional analysis of post-inflammatory and subclinical damage.",
+    "date": "2026 Dec 24",
+    "journal": "Journal of neurology, neurosurgery, and psychiatry",
+    "authors": [
+      "Greco G",
+      "Bianchi A",
+      "Cortese R",
+      "De Angelis F",
+      "Magnollay L",
+      "Giglhuber K",
+      "Olivieri E",
+      "Jacob A",
+      "Brownlee WJ",
+      "Trip SA",
+      "Nicholas RS",
+      "Hacohen Y",
+      "Thompson AJ",
+      "Ciccarelli O",
+      "Collorone S",
+      "Toosy AT"
+    ],
+    "abstract": "Optical coherence tomography (OCT) is helpful for the diagnosis of multiple sclerosis (MS), myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD) and aquaporin-4 antibody-positive neuromyelitis optica spectrum disorder (AQP4+NMOSD) although standard grids reduce the retina to global averages, assuming uniform pathology. We characterised disease-specific retinal profiles in post-inflammatory and asymptomatic eyes through enhanced grids and statistical modelling. 259 eyes from 138 participants (MS=118, MOGAD=52, AQP4+NMOSD=43, healthy control=46 eyes) underwent macular OCT. Retinal thicknesses were extracted across four concentric zones (C0, 0-1 mm; C1, 1-2 mm; C2, 2-3 mm; C3, 3-6 mm). Linear mixed models with participant and eye random intercepts and unstructured zone covariance were fitted per layer, adjusted for age, sex and optic neuritis (ON) history. Structure-visual function associations were assessed using linear mixed-effects models, and the standard 6 mm grid analysed for comparison. MOGAD and AQP4+NMOSD ON eyes showed marked inner retinal thinning versus MS (GCIPL at C1: -11.1 µm (95% CI -16.6 to -5.6) and -13.8 µm (-20.5 to -7.0); both p<0.001). Inner nuclear layer (INL) thickening was greater in AQP4+NMOSD ON eyes than in both MS-ON (C2+3.7 µm (+1.5 to +5.9), p=0.001) and MOGAD-ON (C2+4.2 µm (+1.7 to +6.6), p<0.001) and associated with worse low-contrast acuity (C1: β=-0.28 (-0.50 to -0.06), p=0.013). In non-ON eyes, enhanced foveal analysis revealed an exploratory ganglion cell layer (GCL) thinning in AQP4+NMOSD (C1 -4.2 µm, p=0.017). Zone-resolved OCT reveals greater INL thickening in AQP4+NMOSD and exploratory evidence of GCL thinning in eyes without ON, consistent with retinal astrocytopathy-related foveal deformation.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241099/"
+  },
+  {
+    "pmid": "43240689",
+    "title": "Protocol for a functional balance intervention targeting physical and cognitive symptoms of multiple sclerosis: A phase-I randomized controlled trial.",
+    "date": "2026 Dec 24",
+    "journal": "Contemporary clinical trials",
+    "authors": [
+      "Bhatt TS",
+      "Purohit RM",
+      "Master M",
+      "Pitts J",
+      "Sahu U",
+      "McLean GA",
+      "Jawad T",
+      "Motl RW"
+    ],
+    "abstract": "Multiple sclerosis (MS) affects over one million adults in the United States, with the majority experiencing significant physical and cognitive impairments. While rehabilitation strategies targeting physical function have shown consistent benefits, effective interventions for cognitive dysfunction remain underdeveloped, particularly those that concurrently address both domains. This Phase-I randomized controlled trial (RCT) introduces the Functional Balance Intervention (FBI), a novel multicomponent exercise program designed to improve physical and cognitive performance among people with MS (PwMS). Approximately 120 individuals will be assessed for eligibility by telephone. Participants will be included if they demonstrate moderate-to-advanced mobility disability (EDSS 4.0-6.5), mild-to-moderate cognitive impairment (MoCA 18-25), and physical inactivity on screening, after which they will be randomized 1:1 to the FBI group or the stretching group and 54 participants are expected to complete the post-training assessment. The FBI protocol includes domains of functional agility, strength, dual-task, and vestibular training components, and will be delivered twice weekly in 1-h sessions for 32 sessions over 4-months. The primary outcomes will be feasibility (i.e., recruitment, retention, and adherence) and safety. Secondary outcomes will assess changes in physical function (1. Short Physical Performance Battery 2. Dynamic Gait Index and Timed-25 Foot Walk), cognitive function (1. Brief International Cognitive Assessment for Multiple Sclerosis), and measures of daily living (1. Dual-Task Performance 2. Community Mobility 3. Quality of Life). Results from these trials will guide the development of larger-scale RCTs and inform rehabilitation strategies for PwMS. This trial is registered at ClinicalTrials.gov (NCT06341023).",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240689/"
+  },
+  {
+    "pmid": "43237527",
+    "title": "Serious infection risk during prolonged anti-CD20 therapy in multiple sclerosis.",
+    "date": "2026 Dec 24",
+    "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+    "authors": [
+      "Prosperini L"
+    ],
+    "abstract": "",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237527/"
+  },
+  {
     "pmid": "43229480",
     "title": "Pre-diagnostic Epstein-Barr virus DNA detection and risk of multiple sclerosis.",
     "date": "2026 Dec 23",
@@ -13393,6 +13550,20 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43230691/"
   },
   {
+    "pmid": "43240194",
+    "title": "Chronic lesion expansion persists in secondary progressive multiple sclerosis and is associated with neurodegeneration.",
+    "date": "2026 Dec 23",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Klistorner S",
+      "Barnett MH",
+      "Klistorner A"
+    ],
+    "abstract": "Secondary progressive multiple sclerosis (SPMS) is traditionally viewed as predominantly neurodegenerative, with limited inflammatory activity. However, chronic lesions may continue to expand gradually over time and contribute to ongoing tissue injury. To characterise chronic lesion dynamics in SPMS and determine whether chronic lesion expansion contributes to tissue damage and neurodegeneration. Thirty-one patients with SPMS underwent longitudinal MRI including T1-weighted, FLAIR and diffusion imaging. White matter lesions were manually segmented and chronic lesion tissue expansion (CLTE) was quantified as annualised percentage change. Associations between lesion expansion, mean diffusivity (MD) changes and brain atrophy were assessed using correlation, regression and mixed-effects modelling. CLTE remained prominent, with a mean annual expansion rate of 7.1 ± 4.1%. Expansion substantially exceeded the contribution of newly formed lesions and occurred at rates broadly similar to those previously reported in relapsing multiple sclerosis. CLTE demonstrated moderate intra-patient clustering (ICC = 0.23). MD increased significantly within lesions during follow-up and was associated with lesion expansion. Chronic lesion expansion was also strongly associated with ventricular enlargement after adjustment for demographic factors and baseline lesion volume (partial r = 0.60, p = 0.001). Chronic lesion expansion persists in SPMS, accounts for most of the increase in lesion volume, and is associated with microstructural tissue damage and central brain atrophy.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240194/"
+  },
+  {
     "pmid": "43105776",
     "title": "Exposome-guided precision neurorehabilitation: A scoping review of biology, circuits, exposure, and recovery.",
     "date": "2026 Dec 22",
@@ -13541,6 +13712,19 @@
     "abstract": "Multiple sclerosis (MS) is characterized by inflammatory demyelination and progressive neurological decline, yet current therapies do not directly preserve oligodendrocyte density and myelin integrity. Here, we developed a systemic gene delivery strategy to target oligodendrocytes in experimental autoimmune encephalomyelitis (EAE). Using the engineered AAV-PHP.eB capsid, which enables efficient central nervous system transduction following intravenous administration in rodents, together with the myelin-associated glycoprotein 2.2 (MAG2.2) promoter, we achieved oligodendrocyte-directed expression of a constitutively active TrkB variant (iTrkB). Systemic administration of AAV-PHP.eB-MAG2.2-iTrkB resulted in robust oligodendrocyte transduction in the spinal cord and optic nerve. This minimally invasive approach significantly reduced clinical severity and cumulative disease burden in EAE mice. Histological analyses demonstrated preservation of oligodendrocytes and myelin integrity, reduced axonal injury, and attenuated neuroinflammation, accompanied by decreased microglial and astrocytic activation. Retinal ganglion cell survival and retinal function were also improved. Detection of pS6, pAKT, and pERK in iTrkB-expressing oligodendrocytes supported activation of canonical TrkB downstream signaling in vivo. Together, these findings demonstrate that systemic oligodendrocyte-selective AAV gene delivery can attenuate inflammatory demyelination and highlight the potential of cell-targeted gene therapy for inflammatory demyelinating disease.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43229561/"
+  },
+  {
+    "pmid": "43240195",
+    "title": "Facial emotion recognition, alexithymia and empathy in relapsing-remitting multiple sclerosis: the role of difficulty identifying feelings.",
+    "date": "2026 Dec 22",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Yıldoğan AT",
+      "İşcan D"
+    ],
+    "abstract": "This study aimed to compare facial emotion recognition, alexithymia and empathy between patients with relapsing-remitting multiple sclerosis (RRMS) and healthy controls, and to examine the relationships of facial emotion recognition with alexithymia and empathy. Seventy patients with RRMS diagnosed according to the 2017 McDonald criteria (age 35.7 ± 7.9 years; 68.6% female; disease duration 8.0 ± 3.0 years; median EDSS 2.0, Q1-Q3 1.5-2.5) and 70 age- and sex-matched healthy controls (age 34.2 ± 7.5 years; 71.4% female) were included. Facial emotion recognition, alexithymia and empathy were assessed using the Ekman test, TAS-20 and Basic Empathy Scale, with alexithymia examined at both total-score and subscale levels. Group differences and, within the RRMS group, partial correlations accounting for demographic, cognitive, mood and disease-related variables were evaluated. The Ekman total score was lower in the MS group (48.1 ± 3.7 vs 51.0 ± 3.5; rb=-0.50, p < 0.001); recognition was lower for sadness, fear, anger and disgust, with no significant group differences for happiness or surprise. Cognitive empathy was lower in the MS group (33.9 ± 3.9 vs 36.8 ± 4.5; d = 0.69, p < 0.001), whereas affective empathy did not differ (39.2 ± 3.7 vs 39.7 ± 3.3). The TAS-20 total score was not associated with Ekman performance, whereas the difficulty identifying feelings subscale was (TAS-F1, 15.8 ± 3.7 vs 14.0 ± 3.4; rs=-0.303, p < 0.05). This association persisted after adjustment (partial r=-0.279, p < 0.05), as did that between cognitive empathy and Ekman performance (partial r=+0.345, p < 0.01). These findings suggest that difficulty identifying feelings and cognitive empathy are associated with facial emotion recognition performance in RRMS, with both associations persisting after adjustment for measured covariates.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240195/"
   },
   {
     "pmid": "43219139",
@@ -14976,6 +15160,50 @@
     "abstract": "The optimal management of pediatric splenic cysts remains unsettled. Minimally invasive approaches aim to relieve symptoms and prevent recurrence while preserving splenic function. We examined the reported outcomes of laparoscopic surgery and percutaneous sclerotherapy in children. A systematic search of PubMed, Scopus, Embase, and the Cochrane Library was summarized according to PRISMA 2020. Clinical reports describing laparoscopic treatment or image-guided sclerotherapy were assessed. The primary outcome was reported cyst recurrence or persistence after treatment; secondary outcomes were additional intervention, adverse events, and length of hospital stay. Given the heterogeneity in design, follow-up, and endpoint definitions, results were summarized descriptively. The search identified 1868 records, of which 31 publications were included after screening. Twenty-six reports addressed laparoscopic surgery and five percutaneous sclerotherapy. The extracted cohorts comprised 205 laparoscopic and 72 sclerotherapy treatment records. Following laparoscopic unroofing, 37 recurrences were recorded among 103 patients (35.9%), compared with two among 102 patients undergoing partial or total splenectomy (2.0%). For sclerotherapy, 30 of 72 treatment records (41.7%) were classified as persistent or recurrent disease after initial treatment. Definitions of response and recurrence differed markedly between interventions, particularly when multiple sclerosis sessions were planned. Laparoscopic unroofing preserves splenic tissue but is followed by appreciable cyst recurrence in several pediatric series. Partial splenectomy offers more definitive cyst removal while retaining splenic parenchyma. Sclerotherapy avoids resection and remains an option in selected patients, although its course frequently entails repeated treatment. Differences in patient selection and outcome ascertainment preclude an unqualified ranking of these approaches.",
     "category": "Безопасность лечения",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43216845/"
+  },
+  {
+    "pmid": "43239173",
+    "title": "Efficacy, Safety, and Feasibility of Upper-Limb Low-Load Blood Flow Restriction Training in Multiple Sclerosis: A Pilot Randomized Controlled Trial.",
+    "date": "2026 Dec 14",
+    "journal": "Neurology international",
+    "authors": [
+      "Blázquez-Fernández A",
+      "Marcos-Antón S",
+      "González-Iglesias M",
+      "Cano-de-la-Cuerda R"
+    ],
+    "abstract": "",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239173/"
+  },
+  {
+    "pmid": "43238873",
+    "title": "High-Dose Vitamin D in Multiple Sclerosis Despite Recorded Mineral Findings: Probable Iatrogenic Hypercalciuria and Renal Injury; A 30-Year Case Report.",
+    "date": "2026 Dec 14",
+    "journal": "Journal of personalized medicine",
+    "authors": [
+      "Kistenmacher A",
+      "Lenz C"
+    ],
+    "abstract": "",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238873/"
+  },
+  {
+    "pmid": "43238328",
+    "title": "A Late-Fusion Framework for the Longitudinal Detection of Spinal Cord MS Lesions from Heterogeneous Combinations of MRI Sequences.",
+    "date": "2026 Dec 14",
+    "journal": "Journal of imaging",
+    "authors": [
+      "Padé L",
+      "Walsh R",
+      "Hussein BR",
+      "Kerbrat A",
+      "Combès B"
+    ],
+    "abstract": "Detecting new multiple sclerosis (MS) lesions between consecutive spinal cord (SC) magnetic resonance imaging (MRI) examinations is challenging, particularly when the availability of MRI sequences varies between examinations. We developed a framework for detecting new SC MS lesions using longitudinal T2-weighted (T2w) and short-tau inversion recovery (STIR) MRI. Four pair-wise classifiers, trained on each possible baseline-follow-up sequence pair, enable different combinations of these sequences to be processed at inference without requiring a separate model for each sequence-availability pattern. On the cross-validation dataset (N = 63), using an intersection over union (IoU) threshold of 10% to define lesion detection, the method achieved a free-response receiver operating characteristic (FROC) score of 0.81, with lesion-wise sensitivities of 71.5% and 92.7% at 0.5 and 2.0 false positives per image (FPPI), respectively. On the independent evaluation dataset (N = 44), the FROC score was 0.73, with sensitivities of 60.5% and 81.6%, respectively. The method generates lesion candidates independently of baseline sequence availability and combines predictions from classifiers trained on available longitudinal sequence pairs. This enables the framework to accommodate different combinations of MRI sequences. Feature-based classification outperformed conventional lesion-overlap approaches, while fusion of all available classifiers achieved competitive performance without prior selection of available sequences.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238328/"
   },
   {
     "pmid": "43182040",
