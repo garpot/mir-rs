@@ -540,6 +540,19 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43217080/"
   },
   {
+    "pmid": "43241944",
+    "title": "Mesenchymal Stromal Cells in Multiple Sclerosis Beyond the Clinical Endpoint.",
+    "date": "2027 Jan",
+    "journal": "Transplantation and cellular therapy",
+    "authors": [
+      "Rozenberg A",
+      "Ganelin-Cohen E"
+    ],
+    "abstract": "",
+    "category": "Другие исследования",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241944/"
+  },
+  {
     "pmid": "43197976",
     "title": "Burden of Multiple Sclerosis Across the United States, 1990-2021: A Systematic Analysis for the Global Burden of Disease Study 2021.",
     "date": "2027 Feb 9",
@@ -825,6 +838,26 @@
     "abstract": "Multiple sclerosis (MS) constitutes a chronic immune‑mediated disease of the central nervous system. While disease‑modifying therapies can mitigate inflammatory activity, preventing disability progression in some patients remains challenging. The gut microbiota may modulate neuroimmune responses through microbial metabolites, intestinal barrier function and mucosal immune regulation. Notably, altered microbial profiles have been observed in certain subsets of patients with MS. Synthetic biology facilitates the use of selected bacterial strains to deliver specific antigens (such as myelin‑derived peptides), immunoregulatory molecules (such as IL‑10) or metabolites (such as D‑lactate) in the gut. The feasibility of engineered bacteria, including strains that deliver myelin‑derived antigens, has been demonstrated in experimental autoimmune encephalomyelitis. The present review outlines the rationale, preclinical evidence and translational challenges associated with engineered microbiota‑based interventions for MS, indicating that these strategies should be considered as investigational approaches with potential adjunctive roles.",
     "category": "Симптомы и прогрессирование",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43237173/"
+  },
+  {
+    "pmid": "43242287",
+    "title": "Oligodendrocyte Connexin47 Is Involved in Regulation of CNS Inflammation and Demyelination.",
+    "date": "2027 Feb",
+    "journal": "Glia",
+    "authors": [
+      "Theophanous S",
+      "Zachariou M",
+      "Pettas S",
+      "Potamiti L",
+      "Mpekris F",
+      "Spyrou GM",
+      "Dafou D",
+      "Sargiannidou I",
+      "Kleopa KA"
+    ],
+    "abstract": "Multiple sclerosis (MS) is the most common immune-mediated demyelinating disease, marked by chronic inflammation, neurodegeneration and axonal loss, resulting from complex glial-immune cells interactions. The oligodendrocytic gap junction protein Cx47 was previously found to be dysregulated in post-mortem MS brain samples, as well as in the experimental autoimmune encephalomyelitis mouse model of MS. Here, we investigated the role of Cx47 in immune regulation and demyelination using the toxin-induced cuprizone (CPZ) mouse model. Cx47 knockout (Cx47KO) mice were relatively resistant to CPZ-induced demyelination, especially at the level of the corpus callosum, where inflammation was minimal, whereas in the cortex they showed earlier demyelination than wild-type littermates, along with earlier inflammation. Proteomic profiling revealed that CPZ-treated Cx47KO mice exhibited exacerbated immune reaction in the CNS with early inflammatory and tissue wounding responses, as well as decreased oxidative phosphorylation and mitochondria-related processes. Baseline comparison of Cx47KO with wild-type littermates revealed ultrastructural morphological abnormalities in Cx47KO oligodendrocytic mitochondria. Moreover, in our proteomics analysis we observed decreased classical complement activation in Cx47KO mice at baseline, suggesting possible interaction with Cx47 regulatory pathways. RNA-sequencing analysis of MS brain lesions confirmed that complement proteins are increased in white matter active lesions, where Cx47 is reduced, supporting that complement modulation may be key in regulating inflammation in MS. Together, these results indicate a crucial role for Cx47 in coordinating inflammatory and demyelinating processes, through possible interaction with mitochondrial proteins and components of the classical complement cascade. Further investigation of these interactions may provide new insights into MS pathophysiology.",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242287/"
   },
   {
     "pmid": "42965793",
@@ -13321,6 +13354,85 @@
     "abstract": "Alzheimer's disease (AD), Parkinson's disease (PD), amyotrophic lateral sclerosis (ALS), Huntington's disease (HD), and multiple sclerosis (MS) are major neurodegenerative diseases. These diseases are characterized mainly by progressive neuronal dysfunction and irreversible loss of neural tissue, affecting cognitive, motor, and functional abilities in older adults. Recent studies indicate that vitamin D, besides calcium homeostasis and skeletal health, also exerts diverse neuroprotective effects. Vitamin D modulates oxidative stress, immune and inflammatory responses, and neuronal survival and signaling. The central nervous system has vitamin D receptors and enzymes involved in vitamin D metabolism, which help maintain homeostasis and normal brain function. Epidemiological studies have linked vitamin D deficiency with an increased risk and progression of neurodegenerative disorders. Several preclinical studies also identified the molecular mechanisms through which vitamin D regulates neurodegeneration. Although current preclinical findings are promising, clinical trials have produced mixed results. Thus, recent studies highlight the need for standardized dosing strategies, improved formulations to enhance bioavailability, and well-designed randomized controlled trials. Preclinical and clinical evidence also suggests that vitamin D may influence molecular pathways implicated in neurodegeneration. However, its clinical efficacy as an adjunctive therapeutic intervention remains uncertain and requires further evaluation in well-designed randomized controlled trials. This review discusses the current understanding of vitamin D's biological functions in the nervous system and explores its mechanistic role in major neurodegenerative diseases.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43176389/"
+  },
+  {
+    "pmid": "43242290",
+    "title": "Revisiting IL2 for multiple sclerosis: from peripheral regulatory T cell expansion to CNS-targeted therapy.",
+    "date": "2026 Dec 26",
+    "journal": "Brain : a journal of neurology",
+    "authors": [
+      "Dooley J",
+      "Palios K",
+      "Jones JL",
+      "Liston A"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a complex neuroinflammatory disease with both peripheral and central immune components. Control over peripheral immunity and cellular migration to the central nervous system (CNS) has proven increasingly achievable in MS, providing improved therapeutic control over the relapsing-remitting form of disease. However physical disability can continue to accumulate in patients even when relapses are controlled, with current therapeutic approaches proving largely disappointing in the progressive forms of disease, highlighting a treatment challenge distinct from relapse prevention. Here we revisit Interleukin 2 (IL2) for its potential incorporation into MS therapeutic strategies. Multiple low-dose IL2 treatment drives the expansion of regulatory T cells, with ongoing trials suggesting an efficacy signature across systemic autoimmune and inflammatory diseases. The utility of IL2 treatment in MS is currently unknown, with potential for MS patient Tregs to be refractory to IL2 treatment and the CNS-centric disease process potentially resistant to systemic control mechanisms. Advances in treatment regimen and delivery modalities may provide new avenues for harnessing the immunoregulatory capacity of IL2 in MS, by incorporating an understanding of cellular selectivity, tissue access, and differing needs across evolving disease stages.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242290/"
+  },
+  {
+    "pmid": "43242285",
+    "title": "Multimodal ageing signatures identify prediagnostic brain ageing and proteomic biomarkers in multiple sclerosis.",
+    "date": "2026 Dec 26",
+    "journal": "Brain : a journal of neurology",
+    "authors": [
+      "Hamitouche D",
+      "Mejia-Garcia A",
+      "Ding Y",
+      "Rajabli R",
+      "Zimianiti I",
+      "Jacobs B",
+      "Thebault S",
+      "Zandee S",
+      "Falet JP",
+      "Collins L",
+      "Abdelhak A",
+      "Zhou S",
+      "Harroud A"
+    ],
+    "abstract": "Chronological age is among the strongest predictors of disability progression and diminished therapeutic response in multiple sclerosis (MS), yet it is a static measure that does not capture the heterogeneity of biological decline among individuals of the same age. While evidence suggests premature aging phenotypes in MS, including on brain MRI, their biological basis remains unclear. Here, we quantified multimodal and organ-specific biological aging to determine how these measures relate to MS disease status, including the prediagnostic phase. We developed proteomic aging models trained on 2,919 plasma proteins measured in 40,467 UK Biobank participants without MS. Global and organ-specific (18 organs) proteomic age models, MRI-derived brain age models, and leukocyte telomere length were evaluated in 451 MS cases and 4,510 age- and sex-matched controls. Prediagnostic trajectories were modelled using restricted cubic splines and 111 incident cases. Findings were replicated in the Department of Defense Serum Repository (314 samples, 213 participants) with paired pre- and post-diagnosis samples. Differentially expressed proteins were identified and validated using two independent single-nucleus RNA sequencing datasets. Proteomic aging was accelerated in MS, most pronounced in the brain (+2.54 years, 95% CI 2.05-3.02, P = 1.7 × 10-24) and in MRI-derived brain age (+3.51, 95% CI 3.05-3.98, P = 2.4 × 10-48). Uncorrelated in controls, brain proteomic and MRI-derived brain aging were correlated in MS (r = 0.46, P = 8.60 × 10-7). Telomere length showed the weakest association with chronological age and with MS. Brain proteomic aging diverged from controls approximately 11 years before diagnosis, persisting after exclusion of neurofilament light chain and glial fibrillary acidic protein. Accelerated brain proteomic aging was replicated in the independent cohort, including within individuals sampled before diagnosis. Aging-associated proteins differentially expressed in MS converged on axonal development, integrin-mediated cell adhesion, and extracellular matrix remodeling. Proteomic aging predicted mortality and prospectively measured brain and thalamic volume and white matter hyperintensity burden. Brain proteomic aging was accelerated in MS, correlated with yet complementary to MRI-derived brain aging, and detectable over a decade before diagnosis. These findings support proteomic aging as a quantifiable and potentially modifiable dimension of aging in MS, and point to extracellular matrix disruption as an early feature of MS.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242285/"
+  },
+  {
+    "pmid": "43242194",
+    "title": "Generative artificial intelligence in multiple sclerosis neuroimaging.",
+    "date": "2026 Dec 25",
+    "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
+    "authors": [
+      "Ponti LG",
+      "Montobbio N",
+      "Pineda MO",
+      "Kappos L",
+      "Sormani MP",
+      "Granziera C",
+      "Cagol A"
+    ],
+    "abstract": "Generative artificial intelligence has emerged as a powerful complement to conventional deep learning in multiple sclerosis neuroimaging. By learning the underlying data distribution rather than focusing solely on prediction, generative artificial intelligence enables realistic image synthesis, reconstruction of missing or low-quality data, harmonization across scanners and protocols, and controlled manipulation of pathological features. These capabilities directly address key challenges in multiple sclerosis imaging, including limited and heterogeneous datasets, incomplete multimodal acquisitions, and variability across centers. This topical review summarizes major generative artificial intelligence architectures and critically discusses their current and emerging applications in multiple sclerosis neuroimaging. Recent applications span data augmentation, image quality enhancement, cross-modality synthesis, and longitudinal disease modeling, with growing interest in patient-specific simulations and privacy-preserving synthetic data. We highlight methodological limitations, validation gaps, and regulatory considerations, and outline future directions needed to translate generative artificial intelligence from promising research tools into robust clinical and research workflows in multiple sclerosis.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242194/"
+  },
+  {
+    "pmid": "43241907",
+    "title": "Sodium MRI in central nervous system disorders: a scoping review and evidence map.",
+    "date": "2026 Dec 25",
+    "journal": "NeuroImage",
+    "authors": [
+      "Long C",
+      "Sun H",
+      "Xing T",
+      "Ma Y",
+      "Cui Y",
+      "Yan X",
+      "Liao J",
+      "Chen R",
+      "Duan G",
+      "Xiao Y",
+      "Liu S"
+    ],
+    "abstract": "Sodium magnetic resonance imaging (²³Na MRI) may reveal ionic and microenvironmental abnormalities beyond conventional proton MRI. This review mapped its applications, methods, sodium-related findings, translational progress, and evidence gaps in central nervous system (CNS) disorders. PubMed and Embase were searched for studies published between 1 January 2010 and 5 November 2026. In vivo human studies applying ²³Na MRI in CNS disorders were included. Animal studies, reviews, conference abstracts, and purely technical studies were excluded. Two reviewers independently screened studies and extracted data. Because of heterogeneity, findings were synthesized descriptively and presented as an evidence map. 74 studies were included comprising 39 case-control, 14 single-group cross-sectional, 12 cohort, 6 methodological validation, 2 diagnostic accuracy studies and 1 case series. Evidence centred on multiple sclerosis (n = 23), brain tumours (n = 20), and neurodegenerative disorders (n = 10). 50 studies used 3T and 17 used 7T or higher. Approximately half used density-adapted radial acquisition, and most quantified tissue sodium concentration (TSC) using external calibration phantoms. Direction was conditional on comparison type: increases predominated in patient-versus-control comparisons, whereas lesion-versus-normal-appearing white matter (NAWM) and longitudinal comparisons were largely region-, metric- or time-dependent. Clear reductions occurred mainly in mild traumatic brain injury. Treatment monitoring, prognostic prediction, and multicentre validation remained limited in ²³Na MRI. ²³Na MRI shows potential for characterizing ionic and microenvironmental abnormalities across CNS disorders. However, increased TSC is mechanistically non-specific, and evidence remains concentrated in few diseases and single-centre studies. Standardized methods, compartment-sensitive imaging, and multicentre longitudinal validation are required to establish incremental value over conventional imaging and clinical measures.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241907/"
   },
   {
     "pmid": "43241134",
