@@ -13395,6 +13395,30 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43242285/"
   },
   {
+    "pmid": "43243447",
+    "title": "Correspondence: Reaching the edge in exercise dosing for multiple sclerosis (reply to Mitma).",
+    "date": "2026 Dec 26",
+    "journal": "Journal of physiotherapy",
+    "authors": [
+      "Learmonth YC"
+    ],
+    "abstract": "",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243447/"
+  },
+  {
+    "pmid": "43243445",
+    "title": "Correspondence: Adapting exercise prescription to fluctuating fatigue and individual patient tolerance in people with multiple sclerosis.",
+    "date": "2026 Dec 26",
+    "journal": "Journal of physiotherapy",
+    "authors": [
+      "Mitma Ramos LA"
+    ],
+    "abstract": "",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243445/"
+  },
+  {
     "pmid": "43242194",
     "title": "Generative artificial intelligence in multiple sclerosis neuroimaging.",
     "date": "2026 Dec 25",
@@ -13628,7 +13652,7 @@
       "Hausdorff JM",
       "Maidan I"
     ],
-    "abstract": "People with multiple sclerosis often exhibit altered prefrontal cortex (PFC) hemodynamic responses during walking, representing either compensatory recruitment or resource exhaustion. We evaluated whether structured 6-week treadmill training modifies these patterns and how they relate to motor-cognitive performance and fatigue. Thirty people with multiple sclerosis (mean age 47.9 years; Expanded Disability Status Scale score 2-6) were assessed; 21 completed 6 weeks of supervised treadmill training allocated either to treadmill training alone (n = 10) or treadmill training combined with virtual reality (n = 11). Assessments involved 3 repeated bouts of single-task usual walking and dual-task walking (DTW; serial subtractions). PFC response (ΔHbO2) was measured via portable functional near-infrared spectroscopy. Gait (inertial sensors) and trait fatigue (modified Fatigue Impact Scale) were also recorded. At baseline, a significant task × bout interaction (P < 0.001) showed ΔHbO2 rising during usual walking but falling across DTW bouts. After training, ΔHbO2 increased across all bouts (P < 0.001) and the third-bout DTW decline was no longer evident. Although this study was not powered to detect the incremental benefits of VR, robust cortical and behavioral gains were observed across the pooled cohort. Improvements occurred in gait speed (P = 0.002), double-support time (P = 0.014), and cognitive performance (P < 0.001). Posttraining, higher ΔHbO2 was associated with greater reductions in total (ρ = 0.647, P = 0.008) and physical fatigue (ρ = 0.752, P = 0.001). Structured treadmill training shifts the PFC hemodynamic trajectory during DTW toward patterns observed in less demanding conditions, while improving motor-cognitive performance and reducing fatigue. Larger controlled trials should determine the disability subgroups most likely to benefit and whether VR-based cognitive enrichment augments these neural and behavioral gains.",
+    "abstract": "People with multiple sclerosis often exhibit altered prefrontal cortex (PFC) hemodynamic responses during walking, representing either compensatory recruitment or resource exhaustion. We evaluated whether structured 6-week treadmill training modifies these patterns and how they relate to motor-cognitive performance and fatigue. Thirty people with multiple sclerosis (mean age 47.9 years; Expanded Disability Status Scale score 2-6) were assessed; 21 completed 6 weeks of supervised treadmill training allocated either to treadmill training alone (n = 10) or treadmill training combined with virtual reality (n = 11). Assessments involved 3 repeated bouts of single-task usual walking and dual-task walking (DTW; serial subtractions). PFC response (ΔHbO 2 ) was measured via portable functional near-infrared spectroscopy. Gait (inertial sensors) and trait fatigue (modified Fatigue Impact Scale) were also recorded. At baseline, a significant task × bout interaction ( P < 0.001) showed ΔHbO 2 rising during usual walking but falling across DTW bouts. After training, ΔHbO 2 increased across all bouts ( P < 0.001) and the third-bout DTW decline was no longer evident. Although this study was not powered to detect the incremental benefits of VR, robust cortical and behavioral gains were observed across the pooled cohort. Improvements occurred in gait speed ( P = 0.002), double-support time ( P = 0.014), and cognitive performance ( P < 0.001). Posttraining, higher ΔHbO 2 was associated with greater reductions in total ( ρ = 0.647, P = 0.008) and physical fatigue ( ρ = 0.752, P = 0.001). Structured treadmill training shifts the PFC hemodynamic trajectory during DTW toward patterns observed in less demanding conditions, while improving motor-cognitive performance and reducing fatigue. Larger controlled trials should determine the disability subgroups most likely to benefit and whether VR-based cognitive enrichment augments these neural and behavioral gains.",
     "category": "Реабилитация и мобильность",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43233398/"
   },
@@ -13674,6 +13698,28 @@
     "abstract": "Secondary progressive multiple sclerosis (SPMS) is traditionally viewed as predominantly neurodegenerative, with limited inflammatory activity. However, chronic lesions may continue to expand gradually over time and contribute to ongoing tissue injury. To characterise chronic lesion dynamics in SPMS and determine whether chronic lesion expansion contributes to tissue damage and neurodegeneration. Thirty-one patients with SPMS underwent longitudinal MRI including T1-weighted, FLAIR and diffusion imaging. White matter lesions were manually segmented and chronic lesion tissue expansion (CLTE) was quantified as annualised percentage change. Associations between lesion expansion, mean diffusivity (MD) changes and brain atrophy were assessed using correlation, regression and mixed-effects modelling. CLTE remained prominent, with a mean annual expansion rate of 7.1 ± 4.1%. Expansion substantially exceeded the contribution of newly formed lesions and occurred at rates broadly similar to those previously reported in relapsing multiple sclerosis. CLTE demonstrated moderate intra-patient clustering (ICC = 0.23). MD increased significantly within lesions during follow-up and was associated with lesion expansion. Chronic lesion expansion was also strongly associated with ventricular enlargement after adjustment for demographic factors and baseline lesion volume (partial r = 0.60, p = 0.001). Chronic lesion expansion persists in SPMS, accounts for most of the increase in lesion volume, and is associated with microstructural tissue damage and central brain atrophy.",
     "category": "Диагностика и биомаркеры",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240194/"
+  },
+  {
+    "pmid": "43242887",
+    "title": "Toward a biological classification of multiple sclerosis: integrating blood biomarkers, imaging, and clinical phenotypes.",
+    "date": "2026 Dec 23",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Abbasi Kasbi N",
+      "Elkhooly M",
+      "Hussain RZ",
+      "Maltos MAT",
+      "Bazzi S",
+      "Okuda DT",
+      "Stogbauer J",
+      "Groppa S",
+      "Manouchehri N",
+      "Shirani A",
+      "Stüve O"
+    ],
+    "abstract": "Multiple sclerosis (MS) is still classified primarily by clinical course, yet conventional phenotypes incompletely represent the biological processes that determine disease activity and disability. Relapses, progression independent of relapse activity (PIRA), focal inflammatory lesions, chronic active lesions, glial activation, and neuroaxonal injury may coexist within the same patient and vary over time. Consequently, no single serum biomarker, imaging measure, or clinical outcome can adequately define an individual biological disease state. This review proposes a multimodal framework in which blood biomarkers are interpreted according to the biological processes they most closely reflect and are integrated with imaging surrogates and longitudinal clinical observations. Serum neurofilament light chain (sNfL) provides a sensitive measure of neuroaxonal injury and is strongly influenced by acute inflammatory activity; glial fibrillary acidic protein (GFAP) appears to provide complementary information about astroglial activation and disability progression; chitinase-3-like-protein-1 (CHI3L1) may capture aspects of glial and myeloid inflammatory biology; and tau-related measures may help distinguish MS-associated neurodegeneration from age-related or comorbid proteinopathies. Multiprotein panels illustrate how complementary signals can be combined, but serum profiles gain biological specificity when interpreted alongside MRI measures of focal inflammation, chronic lesion activity and tissue loss, and alongside longitudinal measures of relapse activity, disability, cognition, and function. We argue that this approach could shift MS assessment from retrospective assignment of clinical phenotype toward prospective characterization of biological state. In clinical trials, multimodal signatures could also separate target engagement from suppression of acute inflammation, modification of compartmentalized disease, and prevention of irreversible tissue injury, thereby providing mechanistic context for treatment effects that may otherwise appear discordant.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242887/"
   },
   {
     "pmid": "43105776",
@@ -13837,6 +13883,21 @@
     "abstract": "This study aimed to compare facial emotion recognition, alexithymia and empathy between patients with relapsing-remitting multiple sclerosis (RRMS) and healthy controls, and to examine the relationships of facial emotion recognition with alexithymia and empathy. Seventy patients with RRMS diagnosed according to the 2017 McDonald criteria (age 35.7 ± 7.9 years; 68.6% female; disease duration 8.0 ± 3.0 years; median EDSS 2.0, Q1-Q3 1.5-2.5) and 70 age- and sex-matched healthy controls (age 34.2 ± 7.5 years; 71.4% female) were included. Facial emotion recognition, alexithymia and empathy were assessed using the Ekman test, TAS-20 and Basic Empathy Scale, with alexithymia examined at both total-score and subscale levels. Group differences and, within the RRMS group, partial correlations accounting for demographic, cognitive, mood and disease-related variables were evaluated. The Ekman total score was lower in the MS group (48.1 ± 3.7 vs 51.0 ± 3.5; rb=-0.50, p < 0.001); recognition was lower for sadness, fear, anger and disgust, with no significant group differences for happiness or surprise. Cognitive empathy was lower in the MS group (33.9 ± 3.9 vs 36.8 ± 4.5; d = 0.69, p < 0.001), whereas affective empathy did not differ (39.2 ± 3.7 vs 39.7 ± 3.3). The TAS-20 total score was not associated with Ekman performance, whereas the difficulty identifying feelings subscale was (TAS-F1, 15.8 ± 3.7 vs 14.0 ± 3.4; rs=-0.303, p < 0.05). This association persisted after adjustment (partial r=-0.279, p < 0.05), as did that between cognitive empathy and Ekman performance (partial r=+0.345, p < 0.01). These findings suggest that difficulty identifying feelings and cognitive empathy are associated with facial emotion recognition performance in RRMS, with both associations persisting after adjustment for measured covariates.",
     "category": "Симптомы и прогрессирование",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43240195/"
+  },
+  {
+    "pmid": "43242886",
+    "title": "When itch signals neuroinflammation: a systematic review of neuropathic pruritus in central nervous system demyelinating disorders.",
+    "date": "2026 Dec 22",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Dhawan A",
+      "Dhawan J",
+      "Alhusayen R",
+      "Rotstein DL"
+    ],
+    "abstract": "Neuropathic pruritus is an underrecognized manifestation of inflammatory demyelinating disorders of the central nervous system (CNS). Although reported in multiple sclerosis (MS), neuromyelitis optica spectrum disorder (NMOSD), and other demyelinating diseases, its neurologic origin may be overlooked, particularly when pruritus precedes neurological manifestations. Patients may be referred to dermatology for a presumed primary skin disorder, delaying recognition of the underlying CNS disease. To characterize the clinical presentation, lesion localization, treatment strategies, and clinical outcomes of neuropathic pruritus in CNS demyelinating disorders. A systematic review was conducted in accordance with PRISMA guidelines. MEDLINE and EMBASE were searched from inception to July 2026 for studies reporting neuropathic pruritus in patients with inflammatory CNS demyelinating disorders. Data were extracted on patient demographics, pruritus characteristics, lesion localization, treatment, and outcomes. Fourteen studies comprising 121 patients were included. Most patients had NMOSD (72.7%), followed by MS (25.6%) and transverse myelitis (1.7%); 83.5% were female. Persistent pruritus was more common than paroxysmal pruritus (73.6%vs. 31.4%), and pruritus preceded neurological manifestations in 34.7%. Cervical dermatomes (56.2%) and upper limbs (39.7%) were most affected, corresponding with frequent cervical spinal cord lesions (69.4%) and longitudinally extensive transverse myelitis (59.5%). Systemic corticosteroids were the most reported treatment (62.8%), with complete or marked symptom improvement in 37.2% of patients. Neuropathic pruritus is a distinct manifestation of inflammatory CNS demyelination and may herald an incipient attack. Recognition, particularly in the absence of primary cutaneous disease, may facilitate earlier identification of an underlying neurological etiology.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242886/"
   },
   {
     "pmid": "43219139",
