@@ -13356,6 +13356,60 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43176389/"
   },
   {
+    "pmid": "43244341",
+    "title": "Real-World Clinician Experience with Serum Neurofilament Light Chain in Multiple Sclerosis: A 2-Year Survey from the Largest Canadian MS Centre.",
+    "date": "2026 Dec 28",
+    "journal": "The Canadian journal of neurological sciences. Le journal canadien des sciences neurologiques",
+    "authors": [
+      "Schneider R",
+      "AlOhaly N",
+      "Chu L",
+      "Chivukula P",
+      "Krysko KM",
+      "Marriott JJ",
+      "Momen AI",
+      "Muccilli A",
+      "Oh J",
+      "Rotstein D",
+      "Selchen D",
+      "Beriault D",
+      "Bohn MK"
+    ],
+    "abstract": "Serum neurofilament light chain (sNfL) is a fluid biomarker of neuroaxonal injury in multiple sclerosis (MS), but its routine integration into Canadian clinical practice remains limited. We surveyed neurologists at the BARLO MS Centre in Toronto who had received no-cost access to sNfL testing through a two-year quality-improvement (QI) initiative. At the end of the program, participating MS neurologists completed a web-based survey combining agreement statements, single-choice items and free-text questions. Quantitative responses were summarized descriptively; free-text responses underwent thematic analysis. Over the program, 535 sNfL results were generated across 419 patients (16% above the upper limit of normal). 12 out of 13 surveyed neurologists completed the survey. Agreement was highest for the intention to integrate sNfL into practice if routinely available (mean 8.0, median 9, 10/12 rated ≥ 7). Most respondents reported some change in management attributable to sNfL (9/12) and/or superior conversations with patients about disease activity (10/12), both attributed to sNfL. 4/12 reported increased use of high-efficacy therapy at diagnosis, and 3/12 reported more treatment switches. Free-text themes identified greatest value in distinguishing relapse from pseudo-relapse, monitoring subclinical activity and monitoring patients not on or discontinuing disease-modifying therapy. Reported barriers were high costs and uncertain future funding and assay reference-range standardization. In this QI initiative, neurologists expressed strong willingness to adopt sNfL testing, with perceived value in specific clinical scenarios and patient communication. Further standardization of reference ranges and sustainable funding were identified as prerequisites for broader implementation.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244341/"
+  },
+  {
+    "pmid": "43243854",
+    "title": "GluN2B-associated signalling and tau contribute to NMDA-induced dendritic syntaphilin intrusion in cultured hippocampal neurons.",
+    "date": "2026 Dec 27",
+    "journal": "Neuroscience letters",
+    "authors": [
+      "Mathur D"
+    ],
+    "abstract": "The link between excitotoxic NMDAR signalling, tau-related cytoskeletal alterations, and neurodegeneration is well established, but the cellular mechanisms connecting these factors remain poorly understood. We examined whether excitotoxic GluN2B-NMDAR signalling and tau contribute to Dendritic Syntaphilin Intrusion (DSI), the abnormal presence of the axonal mitochondrial-anchoring protein syntaphilin (SNPH) in dendrites, previously observed in a mouse model of progressive multiple sclerosis (MS). Primary hippocampal neurons from both wild-type and tau-knockout mice were treated with NMDA or amyloid-β42 (Aβ42). DSI levels were quantified using SNPH/MAP2 immunofluorescence and confocal microscopy. NMDA increased DSI, but this effect was significantly reduced by the GluN2B-containing NMDAR antagonist Ro25-6981. Lentiviral overexpression of GluN2B also increased DSI, whereas GluN2A did not. Inhibitors of CaMKII, GSK-3β, CDK5, MARKs, or DAPK1 all decreased NMDA-induced DSI. Notably, neurons lacking tau showed no significant NMDA-induced increase in DSI, highlighting tau's contribution in this process. Aβ42 similarly increased DSI, and Ro25-6981 diminished this effect, indicating involvement of GluN2B signalling. These findings define tau's contribution to the GluN2B-associated pathway for DSI in cultured hippocampal neurons. Future steps include examining the direct role of tau hyperphosphorylation in triggering DSI, mitochondrial health, and neuronal degeneration, as well as validating the findings in MS or Alzheimer's disease tissues.",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243854/"
+  },
+  {
+    "pmid": "43243743",
+    "title": "Liquorilactobacillus nagelii AGA58, a novel probiotic strain, attenuates experimental autoimmune encephalomyelitis through modulation of pathogenic T-cell responses and neuroinflammation.",
+    "date": "2026 Dec 27",
+    "journal": "International immunopharmacology",
+    "authors": [
+      "Ozgun-Acar O",
+      "Barut MB",
+      "Ortakci F",
+      "Guner H",
+      "Eken A",
+      "Bozkurt EB",
+      "Sen A"
+    ],
+    "abstract": "Multiple sclerosis (MS) is a chronic autoimmune disease characterised by neuroinflammation, demyelination, and immune cell infiltration into the central nervous system (CNS). Increasing evidence suggests that probiotic interventions may influence disease progression through the modulation of immune responses and gut-brain communication. In this study, the therapeutic and prophylactic effects of the food-derived probiotic Liquorilactobacillus nagelii AGA58 (Ln-AGA58) were investigated in an experimental autoimmune encephalomyelitis (EAE) model and compared with those of the clinically approved MS drug dimethyl fumarate (DMF). The induction of EAE resulted in marked increases in clinical disease severity, CNS accumulation of pathogenic CD4",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243743/"
+  },
+  {
     "pmid": "43242290",
     "title": "Revisiting IL2 for multiple sclerosis: from peripheral regulatory T cell expansion to CNS-targeted therapy.",
     "date": "2026 Dec 26",
