@@ -1,5 +1,34 @@
 [
   {
+    "nct_id": "NCT07831928",
+    "title": "Evaluation of an Online, On Demand Multimodal Wellness Program to Reduce Fatigue and Improve Quality of Life in Progressive Multiple Sclerosis.",
+    "status": "RECRUITING",
+    "phase": [
+      "NA"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2027-01-15",
+    "last_update": "2026-12-29",
+    "interventions": [
+      "Online wellness course and online exercise platform",
+      "Usual Care Group"
+    ],
+    "summary": "See if you are eligible\n\nLink to DEW Screening Survey:\n\nhttps://redcap.icts.uiowa.edu/redcap/surveys/?s=PT4LNNFXHW8D7W8A\n\nThe goal of this clinical trial is to learn if an online wellness program can lower fatigue and improve mood and quality of life in people with progressive multiple sclerosis who are 45 to 70 years old and are experiencing significant fatigue disability.\n\nThe main questions it aims to answer are:\n\n* Does the online wellness program lower fatigue after 3 months and further lower fatigue after 6 months?\n* Does the online wellness program improve anxiety, depression, and quality of life after 3 months and lead to additional improvements after 6 months? Researchers will compare participants who receive immediate access to the online wellness program with participants who continue their usual care and receive access to the program after the study ends.\n\nParticipants will:\n\n* Complete online surveys at the start of the study, at 3 months, and at 6 months. Each survey session takes less than 1 hour.\n* Complete a 7-day run-in period before randomization to confirm their interest and ability to complete study activities.\n* Be assigned by chance to either the online wellness program group or the wait-list control group.\n\nParticipants in the online wellness program group will:\n\n* Receive access to the \"Creating Health\" online course through the University of Iowa Canvas platform.\n* Work through five self-paced education modules over 6 months. Topics include nutrition, stress management, and physical activity.\n* Have access to monthly group coaching calls by Zoom.\n* Have access to an online exercise platform.\n* Have access to email and text support from the study team.\n\nParticipants in the wait-list control group will:\n\n* Continue their usual diet, lifestyle, and medical care during the 6-month study period.\n* Complete the same study surveys as the intervention group.\n* Receive full access to the online wellness program, online exercise platform and support materials after completing their final 6-month surveys.\n\nAt the end of the study, all participants will complete final surveys about their symptoms, quality of life, and their experience with the program. Active study participation ends after the 6-month assessments are completed.\n\nSee if you are eligible\n\nLink to DEW Screening Survey:\n\nhttps://redcap.icts.uiowa.edu/redcap/surveys/?s=PT4LNNFXHW8D7W8A",
+    "url": "https://clinicaltrials.gov/study/NCT07831928"
+  },
+  {
+    "nct_id": "NCT07360886",
+    "title": "Driving-Related Performance in Active Drivers With Multiple Sclerosis and Parkinson's Disease",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2026-05-01",
+    "last_update": "2026-12-29",
+    "interventions": [],
+    "summary": "This prospective observational study aims to examine associations between routinely available clinical, cognitive, motor, and selected self-reported measures and standardized computerized driving-related performance in active drivers with multiple sclerosis and Parkinson's disease. Driving-related cognitive and psychomotor performance will be assessed using the Vienna Test System (VTS). The findings may guide the selection of clinical measures for future studies of referral for specialized driving assessment.",
+    "url": "https://clinicaltrials.gov/study/NCT07360886"
+  },
+  {
     "nct_id": "NCT06433752",
     "title": "A Study Evaluating the Real World Experience of Participants Treated With BRIUMVI® (Ublituximab-xiiy) for Relapsing Multiple Sclerosis (RMS)",
     "status": "RECRUITING",
@@ -174,6 +203,35 @@
     ],
     "summary": "This is a randomized, parallel group, double-blind, active-controlled, clinical pharmacology study to compare Pharmacokinetics, Pharmacodynamics and safety of Subcutaneous PB018 versus Ocrevus in patients with Multiple Sclerosis.",
     "url": "https://clinicaltrials.gov/study/NCT08016060"
+  },
+  {
+    "nct_id": "NCT00001465",
+    "title": "Study of the Disease Process of Lymphangioleiomyomatosis",
+    "status": "RECRUITING",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "1995-12-18",
+    "last_update": "2026-12-28",
+    "interventions": [
+      "Toshibia Aquilion One CT"
+    ],
+    "summary": "Pulmonary lymphangioleiomyomatosis (LAM) is a destructive lung disease typically affecting women of childbearing age. Currently, there is no effective therapy for the disease and the prognosis is poor.\n\nThis study is designed to determine the disease processes involved at the level of cells and molecules, in order to develop more effective therapy.\n\nResearchers intend to identify the proteins and genes that contribute to the process of lung destruction in affected individuals.",
+    "url": "https://clinicaltrials.gov/study/NCT00001465"
+  },
+  {
+    "nct_id": "NCT06121349",
+    "title": "WOE of Anti-CD20 Therapies",
+    "status": "COMPLETED",
+    "phase": [],
+    "study_type": "OBSERVATIONAL",
+    "start_date": "2023-12-04",
+    "last_update": "2026-12-28",
+    "interventions": [
+      "ocrelizumab",
+      "ofatumumab"
+    ],
+    "summary": "The nature, intensity, and prevalence of this wearing-off effect remain poorly understood. To our knowledge, there is no consensus in the literature on what symptoms constitute a wearing-off effect, nor is there a single validated scale that measures wearing-off effect. The current study will explore the wearing-off effect associated with OCR and OMB, using a variety of validated scales assessing MS symptoms (i.e., fatigue, mobility, pain, depression, cognition), as well as some global questions on wearing-off. In addition, impact of worsening of MS symptoms on patients' health-related quality of life (HRQoL) and their work productivity will be assessed using relevant MS-specific validated scales",
+    "url": "https://clinicaltrials.gov/study/NCT06121349"
   },
   {
     "nct_id": "NCT07067463",
@@ -490,6 +548,24 @@
     ],
     "summary": "SEPROS is a non-interventional study, based on primary data collection of MS adult patients who initiated ofatumumab as per neurologist practice and regardless of the study protocol.",
     "url": "https://clinicaltrials.gov/study/NCT06157086"
+  },
+  {
+    "nct_id": "NCT07282574",
+    "title": "A Study to Evaluate the Safety, Pharmacokinetics, Pharmacodynamics, and Efficacy of RO7268489 as Add-on Therapy to Ocrelizumab, in Participants With Progressive Forms of Multiple Sclerosis (MS)",
+    "status": "RECRUITING",
+    "phase": [
+      "PHASE2"
+    ],
+    "study_type": "INTERVENTIONAL",
+    "start_date": "2026-03-10",
+    "last_update": "2026-12-18",
+    "interventions": [
+      "RO7268489",
+      "Ocrelizumab",
+      "Placebo"
+    ],
+    "summary": "The main purpose of this study is to assess the efficacy of RO7268489 in adults with progressive multiple sclerosis (PMS) receiving ocrelizumab. After the end of the double-blind period, an open-label (OL) extension may allow eligible participants to receive open-label RO7268489.",
+    "url": "https://clinicaltrials.gov/study/NCT07282574"
   },
   {
     "nct_id": "NCT07211633",
@@ -3160,23 +3236,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07930663"
   },
   {
-    "nct_id": "NCT07831928",
-    "title": "Evaluation of an Online, On Demand Multimodal Wellness Program to Reduce Fatigue and Improve Quality of Life in Progressive Multiple Sclerosis.",
-    "status": "RECRUITING",
-    "phase": [
-      "NA"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-12-15",
-    "last_update": "2026-11-12",
-    "interventions": [
-      "Online wellness course and online exercise platform",
-      "Usual Care Group"
-    ],
-    "summary": "The goal of this clinical trial is to learn if an online wellness program can lower fatigue and improve mood and quality of life in people with progressive multiple sclerosis who are 45 to 70 years old and are experiencing significant fatigue disability.\n\nThe main questions it aims to answer are:\n\n* Does the online wellness program lower fatigue after 3 months and further lower fatigue after 6 months?\n* Does the online wellness program improve anxiety, depression, and quality of life after 3 months and lead to additional improvements after 6 months? Researchers will compare participants who receive immediate access to the online wellness program with participants who continue their usual care and receive access to the program after the study ends.\n\nParticipants will:\n\n* Complete online surveys at the start of the study, at 3 months, and at 6 months. Each survey session takes less than 1 hour.\n* Complete a 7-day run-in period before randomization to confirm their interest and ability to complete study activities.\n* Be assigned by chance to either the online wellness program group or the wait-list control group.\n\nParticipants in the online wellness program group will:\n\n* Receive access to the \"Creating Health\" online course through the University of Iowa Canvas platform.\n* Work through five self-paced education modules over 6 months. Topics include nutrition, stress management, and physical activity.\n* Have access to monthly group coaching calls by Zoom.\n* Have access to an online exercise platform.\n* Have access to email and text support from the study team.\n\nParticipants in the wait-list control group will:\n\n* Continue their usual diet, lifestyle, and medical care during the 6-month study period.\n* Complete the same study surveys as the intervention group.\n* Receive full access to the online wellness program, online exercise platform and support materials after completing their final 6-month surveys.\n\nAt the end of the study, all participants will complete final surveys about their symptoms, quality of life, and their experience with the program. Active study participation ends after the 6-month assessments are completed.",
-    "url": "https://clinicaltrials.gov/study/NCT07831928"
-  },
-  {
     "nct_id": "NCT07500727",
     "title": "Skeletal Muscle Aging and Responsiveness in Aged People With MS",
     "status": "RECRUITING",
@@ -3613,20 +3672,6 @@
     ],
     "summary": "Spasticity affects \\>80% of MS patients, with 35-54% experiencing moderate-to-severe symptoms, impairing mobility and sleep. Electrical stimulation parameters (e.g., high vs. low frequency) for spasticity management remain debated. The EXOPULSE Mollii Suit uses non-invasive, low-frequency stimulation to induce reciprocal inhibition and modulate spinal interneuron activity, potentially reducing spasticity. This study aims to compare EXOPULSE Mollii + exercise vs. EXOPULSE Mollii alone in improving spasticity and function in MS.",
     "url": "https://clinicaltrials.gov/study/NCT07126730"
-  },
-  {
-    "nct_id": "NCT00001465",
-    "title": "Study of the Disease Process of Lymphangioleiomyomatosis",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "1995-12-18",
-    "last_update": "2026-11-05",
-    "interventions": [
-      "Toshibia Aquilion One CT"
-    ],
-    "summary": "Pulmonary lymphangioleiomyomatosis (LAM) is a destructive lung disease typically affecting women of childbearing age. Currently, there is no effective therapy for the disease and the prognosis is poor.\n\nThis study is designed to determine the disease processes involved at the level of cells and molecules, in order to develop more effective therapy.\n\nResearchers intend to identify the proteins and genes that contribute to the process of lung destruction in affected individuals.",
-    "url": "https://clinicaltrials.gov/study/NCT00001465"
   },
   {
     "nct_id": "NCT07360977",
@@ -5134,24 +5179,6 @@
     "url": "https://clinicaltrials.gov/study/NCT07849816"
   },
   {
-    "nct_id": "NCT07282574",
-    "title": "A Study to Evaluate the Safety, Pharmacokinetics, Pharmacodynamics, and Efficacy of RO7268489 as Add-on Therapy to Ocrelizumab, in Participants With Progressive Forms of Multiple Sclerosis (MS)",
-    "status": "RECRUITING",
-    "phase": [
-      "PHASE2"
-    ],
-    "study_type": "INTERVENTIONAL",
-    "start_date": "2026-03-10",
-    "last_update": "2026-10-07",
-    "interventions": [
-      "RO7268489",
-      "Ocrelizumab",
-      "Placebo"
-    ],
-    "summary": "The main purpose of this study is to assess the efficacy of RO7268489 in adults with progressive multiple sclerosis (PMS) receiving ocrelizumab. After the end of the double-blind period, an open-label (OL) extension may allow eligible participants to receive open-label RO7268489.",
-    "url": "https://clinicaltrials.gov/study/NCT07282574"
-  },
-  {
     "nct_id": "NCT04699747",
     "title": "Investigating the Utility of Demyelination Tracer [18F]3F4AP in Controls and Multiple Sclerosis Subjects",
     "status": "RECRUITING",
@@ -6547,18 +6574,6 @@
     ],
     "summary": "The primary objective of this study is to validate the safety and clinical performance of the ABLE Exoskeleton with integrated Functional Electrical Stimulation (ABLE FES) in individuals with neurological conditions that impair gait, including spinal cord injury, acquired brain injury, and multiple sclerosis.\n\nThe secondary objective is to collect preliminary data on the potential clinical and psychosocial benefits of combining robotic gait assistance with electrical stimulation.",
     "url": "https://clinicaltrials.gov/study/NCT07550699"
-  },
-  {
-    "nct_id": "NCT07360886",
-    "title": "Early Detection of Selected Neuropathologies in Motor Vehicle Drivers",
-    "status": "RECRUITING",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2026-05-01",
-    "last_update": "2026-09-08",
-    "interventions": [],
-    "summary": "This study aims to develop accessible methods for the early detection of selected neuropathologies in drivers, focusing on multiple sclerosis and Parkinson's disease. The primary objective is to identify clinical tests that correlate with outcomes from the Vienna Test System (VTS), thereby enabling early diagnosis without the need for complex neurological or neuropsychological assessments. Findings could improve the effectiveness of routine driver medical check-ups and inform future modifications to Czech traffic law to enhance road safety.",
-    "url": "https://clinicaltrials.gov/study/NCT07360886"
   },
   {
     "nct_id": "NCT03783416",
@@ -17338,21 +17353,6 @@
     ],
     "summary": "Exploratory evaluation of pharmacokinetics and safety of KHK4827 in subjects with systemic sclerosis",
     "url": "https://clinicaltrials.gov/study/NCT04368403"
-  },
-  {
-    "nct_id": "NCT06121349",
-    "title": "WOE of Anti-CD20 Therapies",
-    "status": "COMPLETED",
-    "phase": [],
-    "study_type": "OBSERVATIONAL",
-    "start_date": "2023-12-04",
-    "last_update": "2025-07-11",
-    "interventions": [
-      "ocrelizumab",
-      "ofatumumab"
-    ],
-    "summary": "The nature, intensity, and prevalence of this wearing-off effect remain poorly understood. To our knowledge, there is no consensus in the literature on what symptoms constitute a wearing-off effect, nor is there a single validated scale that measures wearing-off effect. The current study will explore the wearing-off effect associated with OCR and OMB, using a variety of validated scales assessing MS symptoms (i.e., fatigue, mobility, pain, depression, cognition), as well as some global questions on wearing-off. In addition, impact of worsening of MS symptoms on patients' health-related quality of life (HRQoL) and their work productivity will be assessed using relevant MS-specific validated scales",
-    "url": "https://clinicaltrials.gov/study/NCT06121349"
   },
   {
     "nct_id": "NCT06312046",
