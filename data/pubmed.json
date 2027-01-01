@@ -56,6 +56,29 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43211150/"
   },
   {
+    "pmid": "43260670",
+    "title": "Visual cortex measures and optical coherence tomography as correlates of disability in multiple sclerosis and neuromyelitis optica spectrum disorder without prior optic neuritis.",
+    "date": "2027 Mar",
+    "journal": "Neuroimage. Reports",
+    "authors": [
+      "Sarattha S",
+      "Padee P",
+      "Rattanathamsakul N",
+      "Keawsawat A",
+      "Jitprapaikulsan J",
+      "Siritho S",
+      "Prayoonwiwat N",
+      "Ongphichetmetha T",
+      "Pornpunyawut P",
+      "Charnchaowanish P",
+      "Chawalparit O",
+      "Ngamsombat C"
+    ],
+    "abstract": "Multiple sclerosis (MS) and neuromyelitis optica spectrum disorder (NMOSD) are demyelinating diseases affecting the visual pathway, with structural changes possible even without optic neuritis (ON). Optical coherence tomography (OCT) and quantitative MRI provide complementary measures of retinal and cerebral integrity. To compare brain MRI and OCT parameters in MS and NMOSD patients without ON and evaluate associations with visual and disability outcomes. This retrospective study included 29 MS patients, 33 NMOSD patients, and 30 healthy controls (HCs). MRI metrics included thickness and volume of visual cortices (V1, V2, V5) and total gray and white matter volumes (TGMV, TWMV). OCT metrics included retinal nerve fiber layer (RNFL) and ganglion cell/inner plexiform layer (GCL/IPL) thickness. Comparisons and correlations used ANOVA, Mann-Whitney U, and Pearson's tests. No significant group differences were found in visual cortex measures or TGMV. Both MS and NMOSD showed significantly reduced TWMV versus HCs ( MRI and OCT measures were not significantly associated in MS and NMOSD without ON. A negative, uncorrected V5 volume-EDSS correlation was observed consistently in both groups; although it did not survive multiple-comparison correction, this consistency suggests the association warrants confirmation in larger, adequately powered studies rather than representing confirmed evidence of V5 involvement in disability.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43260670/"
+  },
+  {
     "pmid": "43249415",
     "title": "A systematic review of the role of body mass index in cognitive function in multiple sclerosis.",
     "date": "2027 Jun",
@@ -12798,6 +12821,37 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43211424/"
   },
   {
+    "pmid": "43259680",
+    "title": "Discovery of Cell-Intrinsic Regulators of Epstein-Barr Virus Infection via Targeted CRISPR Screening.",
+    "date": "2026 Dec 7",
+    "journal": "medRxiv : the preprint server for health sciences",
+    "authors": [
+      "Reinoso-Vizcaino NM",
+      "Lim JQ",
+      "Grabowski JC",
+      "Berkman A",
+      "Zhang Y",
+      "Karakoc-Aydiner E",
+      "Ertem D",
+      "Xiong J",
+      "Zhao WL",
+      "Ong CK",
+      "NIAID Centralized Sequencing Program",
+      "Melani C",
+      "Roschewski M",
+      "Su HC",
+      "Ozen A",
+      "Freeman AF",
+      "Dowdell K",
+      "Durkee-Shock J",
+      "Cohen JI",
+      "Luftig MA"
+    ],
+    "abstract": "Epstein-Barr Virus (EBV) is a ubiquitous B-lymphotropic human herpesvirus linked to numerous malignancies and, more recently, multiple sclerosis. Human genetic variation leading to inborn errors of immunity has explained cell-extrinsic control of EBV infection",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259680/"
+  },
+  {
     "pmid": "43144781",
     "title": "When walking wears you down: the impact of motor fatigability on cognition and balance in people with Multiple Sclerosis.",
     "date": "2026 Dec 6",
@@ -13156,6 +13210,177 @@
     "abstract": "Regulatory T cell (Treg) dysfunction and pathogenic reprogramming are central to the breakdown of peripheral tolerance in multiple sclerosis (MS). While the transcription factor FOXP3 dictates Treg identity, the molecular switches governing its epigenetic stability in inflammatory microenvironments remain incompletely understood. Emerging evidence positions long non-coding RNAs (lncRNAs) as critical epigenetic sentinels orchestrating the lncRNA-FOXP3 axis. This review critically examines how lncRNAs mediate Treg plasticity in response to neuroinflammatory cues. We dissect the context-dependent roles of specific transcripts - such as",
     "category": "Причины и механизмы РС",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43196570/"
+  },
+  {
+    "pmid": "43262228",
+    "title": "Utilization of Teleneurology Improves New Patient Access in a Neuroimmunology Subspecialty Clinic in the State of Ohio.",
+    "date": "2026 Dec 31",
+    "journal": "Telemedicine journal and e-health : the official journal of the American Telemedicine Association",
+    "authors": [
+      "Havard-Coiro K",
+      "Du M",
+      "O'Mahony J",
+      "Cohen JA",
+      "McGinley M"
+    ],
+    "abstract": "To characterize the impact of teleneurology versus in-person visits on initial evaluation of multiple sclerosis and related conditions. We included patients who completed a new visit at a single neuroimmunology center. A multivariable linear regression model was used to assess the association between visit type and log-transformed time to visit completion, adjusting for covariates. Additional data, including reason for visit, recommended workup, final diagnosis, and follow-up recommendations, were summarized for out-of-state teleneurology visits. A total of 4,198 patients were included; 79% did not have a definitive diagnosis prior to the new patient visit. Patients seen via teleneurology had a 45% shorter time to visit completion compared with in-person (median days [interquartile range] 5 [2-11] vs. 8 [4-18], 95% confidence interval [CI]: -50.42 to -39.51, Teleneurology visits were associated with shorter wait times and allowed for diagnostic resolution in a substantial proportion of patients after a single visit. This health care delivery model has the potential to improve access to subspecialty care in underserved areas, which may ultimately improve outcomes.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262228/"
+  },
+  {
+    "pmid": "43262055",
+    "title": "Device-based Peak Cadence Metrics Capture Real-world Walking Dysfunction in Older Adults with Multiple Sclerosis.",
+    "date": "2026 Dec 31",
+    "journal": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+    "authors": [
+      "Motl RW",
+      "Huynh TLT",
+      "Holtzer R",
+      "Zheng P"
+    ],
+    "abstract": "Walking dysfunction in older adults with multiple sclerosis (MS) is often measured in the laboratory using performance tests such as the Timed 25-Foot Walk (T25FW) and Six-Minute Walk (6MW). This paper reports on a novel and timely examination of peak 30-minute cadence (Peak-30CAD) and peak 1-minute cadence (Peak-1CAD) as device-based measures of walking dysfunction under real-world conditions in older adults with MS. Participants with MS (N = 139) classified as young (20-39 years of age; n = 34), middle-aged (40-59 years of age; n = 55), or older (60-79 years of age; n = 50) adults completed the T25FW and 6MW, and wore an accelerometer on a belt around the waist during the waking hours over a 7-day period. The accelerometer data were processed into Peak-30CAD and Peak-1CAD. Peak-30CAD and Peak-1CAD, along with T25FW and 6MW, were significantly (p<.05) and moderately (|d|>0.5) worse in older than both young and middle-aged adults with MS. Peak-30CAD and Peak-1CAD had significant (p<.05) and strong (|r|>0.5) correlations with T25FW and 6MW in older as well as young and middle-aged adults with MS. Peak-30CAD and Peak-1CAD represent novel, device-based measurements of walking dysfunction collected under real-world conditions in older adults with MS. This extends the measurement of walking dysfunction from the laboratory into everyday life among older adults with MS.",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262055/"
+  },
+  {
+    "pmid": "43261656",
+    "title": "sCD40L Decreases After Autologous Hematopoietic Stem Cell Transplantation for Multiple Sclerosis.",
+    "date": "2026 Dec 31",
+    "journal": "Annals of clinical and translational neurology",
+    "authors": [
+      "Rostami J",
+      "Noui Y",
+      "Hultman N",
+      "Sreenivasan AP",
+      "Pavlovic I",
+      "Kultima K",
+      "Erngren I",
+      "Burman J"
+    ],
+    "abstract": "Autologous hematopoietic stem cell transplantation (AHSCT) is a highly effective treatment for relapsing-remitting multiple sclerosis (RRMS), inducing long-term remission in a substantial proportion of patients. The CD40-CD40L pathway is implicated in MS pathophysiology and has recently emerged as a therapeutic target. Soluble CD40L (sCD40L) reflects intrathecal inflammation and is elevated in the cerebrospinal fluid (CSF) of RRMS patients. This study aimed to determine whether AHSCT alters CSF sCD40L concentrations in RRMS and whether baseline levels predict post-transplant inflammatory disease activity (EIDA). In this longitudinal cohort study, 44 RRMS patients undergoing AHSCT at Uppsala University Hospital (2011-2020) and 32 healthy controls were included. CSF sCD40L was measured by electrochemiluminescence. Baseline CSF sCD40L was significantly higher in RRMS patients than controls (median 1.0, 95% CI 0.77-1.3 vs. 0.56 pg/mL, 95% CI 0.47-0.72; p < 0.0001), and highest in patients with gadolinium-enhancing lesions and those previously treated with moderate-efficacy DMTs. sCD40L concentrations decreased significantly one year after AHSCT (median 0.83 pg/mL, 95% CI 0.61-0.96; p = 0.03) and remained stable thereafter. Higher baseline sCD40L was associated with increased hazard of EIDA (HR 2.5, 95% CI 1.2-5.2; p = 0.023). CSF sCD40L is elevated in RRMS and decreases following AHSCT. Higher pre-treatment sCD40L levels predict subsequent inflammatory disease activity, supporting its role as a potential prognostic biomarker and further implicating the CD40-CD40L pathway in MS.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261656/"
+  },
+  {
+    "pmid": "43259463",
+    "title": "Changes in Astrocyte-Associated Metabolism After Natalizumab Treatment in Multiple Sclerosis.",
+    "date": "2026 Dec 31",
+    "journal": "Annals of clinical and translational neurology",
+    "authors": [
+      "Kato H",
+      "Koda T",
+      "Takahashi H",
+      "Kurimoto K",
+      "Kinoshita M",
+      "Shimizu M",
+      "Yamamura R",
+      "Koizumi N",
+      "Sano I",
+      "Suzuki Y",
+      "Tanaka A",
+      "Isohashi K",
+      "Tomiyama N",
+      "Okuno T"
+    ],
+    "abstract": "Brain metabolic imaging can provide in vivo measures of glial activity in neuroinflammatory disease. Astrocytes are increasingly implicated in multiple sclerosis pathology. However, longitudinal changes in astrocyte-associated oxidative metabolism during disease control remain unclear. We investigated changes in 1- Patients with relapsing-remitting multiple sclerosis and a clinical and/or a radiological relapse within the previous year were prospectively enrolled at The University of Osaka Hospital between 2015 and 2023 and underwent 1- Seven patients were analyzed. After natalizumab initiation, k2 decreased in all patients in both gray matter (mean change, -23.3%) and white matter (-25.0%; both p = 0.016). Voxel-based analysis demonstrated widespread decreases across cortical and subcortical regions of the cerebrum and cerebellum, with no significant post-treatment increases. Magnetic resonance imaging showed no worsening, Expanded Disability Status Scale scores were stable or improved, and cognitive test scores remained stable or tended to improve. Reductions in astrocyte-associated acetate metabolism accompanied disease control after natalizumab initiation. Although post-relapse recovery and regression to the mean cannot be excluded in this uncontrolled study, quantitative 1-",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259463/"
+  },
+  {
+    "pmid": "43262777",
+    "title": "Secondary progression in familial versus sporadic multiple sclerosis: a retrospective cohort study.",
+    "date": "2026 Dec 30",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Hussein F",
+      "Balal M"
+    ],
+    "abstract": "Family history increases susceptibility to multiple sclerosis (MS), but its influence on secondary progression remains uncertain. To compare secondary progression and disability in familial and sporadic MS. This retrospective single-centre cohort included 57 familial and 100 non-randomly selected sporadic patients. Secondary progressive MS (SPMS) required an increase of at least 1 point in the Expanded Disability Status Scale (EDSS) score independent of relapses, sustained for ≥6 months. Kaplan-Meier and Cox analyses assessed time to confirmed SPMS, excluding primary progressive MS (PPMS). Among patients with relapsing-onset MS, 12/53 familial (22.6%) and 8/96 sporadic patients (8.3%) developed SPMS (odds ratio [OR] 3.22, 95% confidence interval [CI] 1.22-8.48; p = 0.022). The unadjusted hazard ratio (HR) was 3.81 (95% CI 1.55-9.35; p = 0.0035; 20 events). Counting five disputed sporadic cases as SPMS attenuated the difference in conversion proportions, which was no longer statistically significant (OR 1.87, 95% CI 0.78-4.46; p = 0.174). In patients with an affected first-degree relative, the HR was 2.70 (95% CI 0.88-8.28). Median last available EDSS was 2.0 in familial MS and 1.5 in sporadic MS (p = 0.074). After adjustment for baseline EDSS and disease duration, the estimated mean EDSS was 0.99 points higher in familial MS (95% CI 0.34-1.63). Familial MS was associated with a higher SPMS hazard in the primary analysis. However, the difference in conversion proportions lost statistical significance under alternative classification. The findings remain exploratory given classification sensitivity and unavailable treatment timing data; an independent prognostic role for family history is unestablished.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262777/"
+  },
+  {
+    "pmid": "43259135",
+    "title": "Smoking, Disability Progression, and Brain Atrophy in Rituximab-Treated Multiple Sclerosis.",
+    "date": "2026 Dec 30",
+    "journal": "Annals of clinical and translational neurology",
+    "authors": [
+      "El Ayoubi NK",
+      "Najjar N",
+      "Siddik MA",
+      "Hannoun S",
+      "Dagher J",
+      "Massoud C",
+      "Semaan M",
+      "Khoury SJ"
+    ],
+    "abstract": "Smoking is a known risk factor for the development of multiple sclerosis. However, its longitudinal effects in people with multiple sclerosis treated with high-efficacy B-cell depleting therapies such as rituximab remain insufficiently characterized. To determine whether smoking is associated with worsening disability or worse MRI volumetric trajectories in rituximab-treated people with multiple sclerosis. We performed a retrospective longitudinal cohort study comparing smokers with nonsmokers. Longitudinal clinical and MRI outcomes were analyzed using linear mixed-effects models across all visits, adjusting for relevant covariates. Exploratory analyses evaluated outcomes according to baseline multiple sclerosis phenotypes and smoking burden. Among 184 participants (97 smokers and 87 nonsmokers), median follow-up time of 4.4 years. Smokers had a faster Expanded Disability Status Scale progression than nonsmokers (0.073 vs. 0.013 points/year, smoking-by-time interaction p = 0.023) and accelerated normalized gray matter volume loss (-5.596 vs. -2.391 cm In this longitudinal rituximab-treated multiple sclerosis cohort, smoking was associated with faster disability progression and accelerated gray matter volume loss, particularly in cases with relapsing-remitting multiple sclerosis. These findings support smoking cessation counseling as an important component of comprehensive MS care, even among patients receiving high-efficacy therapy.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259135/"
+  },
+  {
+    "pmid": "43256954",
+    "title": "Evaluating natalizumab as a treatment option for relapsing-remitting multiple sclerosis: an update of the literature.",
+    "date": "2026 Dec 30",
+    "journal": "Expert review of neurotherapeutics",
+    "authors": [
+      "Sredanović M",
+      "Krbot Skoric M",
+      "Habek M"
+    ],
+    "abstract": "Management of relapsing-remitting multiple sclerosis (RRMS) is shifting from escalation to early use of high-efficacy therapy (HET). Natalizumab is a rapidly acting HET with two decades of clinical experience, and recent changes to its dosing, administration, availability, and safety monitoring warrant an updated appraisal. In this review, the authors evaluate long-term effectiveness, comparisons with anti-CD20 and other HETs, intravenous versus subcutaneous administration, extended-interval dosing, home administration, the first natalizumab biosimilar and the accompanying second anti-JC virus (JCV) antibody assay, risk of progressive multifocal leukoencephalopathy (PML) and its mitigation, other infections and malignancy, pregnancy and lactation, comorbidities, and treatment discontinuation. The literature was identified through a PubMed search of English-language publications up to October 2026. Natalizumab is an appropriate first HET for people with highly active RRMS who are at low risk of PML. Its safe use requires longitudinal PML risk stratification with assay-specific interpretation of anti-JCV serology, risk-adapted MRI surveillance, and a planned, rapid transition to another HET when it is stopped.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256954/"
+  },
+  {
+    "pmid": "43256889",
+    "title": "Cognitive Rehabilitation and Exercise Modulate Insular Functional Connectivity in Progressive Multiple Sclerosis: Insights From the CogEx Trial.",
+    "date": "2026 Dec 30",
+    "journal": "Neurorehabilitation and neural repair",
+    "authors": [
+      "Albergoni M",
+      "Romanò F",
+      "Valsasina P",
+      "Amato MP",
+      "Brichetto G",
+      "Chataway J",
+      "Chiaravalloti ND",
+      "Cutter G",
+      "Dalgas U",
+      "DeLuca J",
+      "Farrell R",
+      "Feys P",
+      "Freeman J",
+      "Inglese M",
+      "Cipriano E",
+      "Meza C",
+      "Motl RW",
+      "Salter A",
+      "Sandroff BM",
+      "Feinstein A",
+      "Filippi M",
+      "Rocca MA",
+      "CogEx Research Team"
+    ],
+    "abstract": "The anterior insula (AI) supports cognition, whereas the posterior insula (PI) supports somatosensory integration. The CogEx trial investigated the effects of aerobic exercise (EX) and cognitive rehabilitation (CR) on cognitive impairment in progressive multiple sclerosis (PMS), using stretching and balance training for the sham-EX group (EX-S). Here, we examined how these interventions modulated resting-state functional connectivity (RS FC) of the AI and PI. Eighty-seven patients were randomized into 4 groups receiving a combination of CR and EX or their sham versions: 'CR + EX', 'CR + EX-S', 'EX + CR-sham' (CR-S) and 'CR-S + EX-S'. All patients completed a 12-week intervention. Assessments were performed at baseline and after 12 weeks post-baseline. RS FC of the bilateral AI and PI was evaluated using a seed-based approach. No between-group differences were found for longitudinal changes in cognitive outcomes; with within-group improvements at week-12 in the California Verbal Learning Test-II (CVLT-II). Distinct within-group longitudinal RS FC changes also emerged. At week-12 versus baseline, patients performing CR showed increased AI RS FC with the left temporal pole ( Both CR and exercise modulated AI and PI RS FC in progressive MS, with connectivity changes partially associated with verbal memory performance. gov:NCT03679468 (https://clinicaltrials.gov/study/NCT03679468).",
+    "category": "Реабилитация и мобильность",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256889/"
+  },
+  {
+    "pmid": "43256751",
+    "title": "Changes in physical, psychological and contextual factors and quality of life in people with advanced multiple sclerosis: A longitudinal study.",
+    "date": "2026 Dec 30",
+    "journal": "Clinical rehabilitation",
+    "authors": [
+      "Ouwerkerk M",
+      "Rietberg MB",
+      "Twisk JW",
+      "Uitdehaag BM",
+      "de Groot V"
+    ],
+    "abstract": "ObjectiveTo examine whether within-person changes in physical, psychological and contextual factors were associated with changes in quality of life over 18 months in persons with advanced multiple sclerosis.DesignProspective longitudinal cohort study with five measurements over 18 months.SettingA specialised residential and outpatient care centre in the Netherlands.SubjectsSeventy-seven persons with advanced multiple sclerosis (mean age 56.4 years; median Expanded Disability Status Scale score 7).Main measuresHealth-related quality of life (EQ-5D-5L), self-rated health (EQ-visual analogue scale) and social care-related quality of life (Adult Social Care Outcomes Toolkit), alongside physical, psychological and contextual factors.ResultsWithin-person increases in pain (",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256751/"
   },
   {
     "pmid": "43132333",
@@ -13569,6 +13794,34 @@
     "abstract": "Genetic studies implicate immune-related tissues and myeloid cells in Alzheimer's disease (AD), but the broader tissue contexts of inherited susceptibility remain incompletely resolved. Here we examined AD-associated tissues and prioritized candidate genes and proteins. We applied Driver-tissue Estimation by Selective Expression (DESE) and Multi-marker Analysis of GenoMic Annotation (MAGMA) across 54 tissues to three AD susceptibility genome-wide association studies (n=63,926-487,511), three neuropathological endophenotypes (n=6,363-7,786), and seven comparator phenotypes (n=41,505-482,730). Selected tissue associations were conditioned separately on peripheral myeloid and microglial profiles. Mendelian randomization and colocalization prioritized molecular candidates using peripheral and brain expression and protein quantitative trait loci. DESE and MAGMA provided convergent support for non-brain tissue associations with AD genetic susceptibility. Multiple sclerosis showed a similar pattern, whereas most other comparator phenotypes showed predominantly brain tissue associations. MAGMA-identified AD-tissue associations persisted in 27/30 peripheral myeloid and 19/20 microglial conditioning comparisons. Functional analyses of DESE- and colocalization-identified genes in AD highlighted immune and complement processes and amyloid-β processing. Mendelian randomization and colocalization prioritized seven AD-associated plasma proteins: CR1, C1R, C1S, CTSH, GRN, LGALS3, and SIGLEC9. Selected proteins also showed supporting brain molecular associations. Among the analyzed comparators, AD-associated plasma proteins showed the greatest similarity in immune, lysosomal, and phagocytic annotations to proteins associated with multiple sclerosis and Parkinson's disease. AD susceptibility shows prominent non-brain tissue associations that largely persist after conditioning on measured myeloid profiles, alongside genetically supported molecular candidates for mechanistic investigation.",
     "category": "Причины и механизмы РС",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43251042/"
+  },
+  {
+    "pmid": "43262776",
+    "title": "Red blood cell-derived extracellular vesicles in multiple sclerosis: A mechanistic bridge between genetic-environmental interactions, peripheral immune dysregulation, and neuroinflammation.",
+    "date": "2026 Dec 28",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Sen B",
+      "Khan H",
+      "Grewal AK"
+    ],
+    "abstract": "As the landscape of multiple sclerosis research evolves, introducing biomarkers is crucial to reveal what is happening beyond visible clinical symptoms. Among the many biological messengers circulating through the blood, red blood cell-derived extracellular vesicles are emerging as a potent candidate for exploring their benefits that remain unexplored. Erythrocytes, considered oxygen carriers, play an important role in intercellular communication through the release of extracellular vesicles containing miRNAs, proteins, and other bioactive molecules. This review brings out the emerging role of red blood cell-derived extracellular vesicles (RBC-EVs) as potential liquid-biopsy biomarkers linking peripheral immune dysregulation with neuroinflammation in MS. It discusses how oxidative stress, systemic inflammation, and altered erythrocyte physiology may influence the abundance and molecular cargo of RBC-EVs. Particular attention is drawn to selective mRNA packaging, which includes disease-associated erythrocyte miRNA signatures and their potential relevance to MS pathophysiology. Comparative assessments are done with circulating EVs and RBC-EVs, showing how cellular enrichment may reduce source ambiguity and provide greater biological resolution while acknowledging the additional technical requirements for reliable isolation and characterization. Additionally, potential applications of RBC-EVs include disease activity assessment, monitoring of therapeutic responses, and disease-stage discrimination. Their accessibility through peripheral blood sampling, stability of vesicle-associated cargo, cellular-source information, and capacity to carry multiple molecular classes make RBC-EVs attractive candidates for longitudinal biomarker development. In contrast, there is a limitation regarding methodological heterogeneity in the clinical transition, which includes differences in isolation strategies, contamination control, erythrocyte-origin confirmation, sample handling, and cargo normalization. Overall, RBC-EVs represent a promising but still emerging biomarker platform that may complement conventional clinical, MRI, and established blood-based markers such as neurofilament light chain. Future longitudinal and multicenter studies are required to determine whether RBC-EVs can provide reproducible, clinically meaningful molecular signatures of MS disease activity, progression, and treatment response.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262776/"
+  },
+  {
+    "pmid": "43261264",
+    "title": "Quantitative Semisolid Magnetization Transfer and Relayed Nuclear Overhauser Effect Imaging in a Multiple Sclerosis Mouse Model Using Deep Magnetic Resonance Fingerprinting.",
+    "date": "2026 Dec 28",
+    "journal": "Chemical & biomedical imaging",
+    "authors": [
+      "Ben Chaim R",
+      "Rivlin M",
+      "Perlman O"
+    ],
+    "abstract": "Magnetic resonance imaging (MRI) is the imaging modality of choice for the diagnosis, characterization, and monitoring of multiple sclerosis (MS). Nevertheless, the contrasts manifested by MS lesions often overlap with those of other pathological conditions, highlighting the need for additional disease biomarkers. In addition, while saturation transfer (ST) MRI provides molecular information associated with myelin, proteins, and lipids, quantifying the underlying proton exchange parameters remains challenging. Here, we describe a strategy that extends and modifies AI-boosted ST magnetic resonance fingerprinting (MRF) imaging at 7T. This approach was used to quantify the dynamics of the semisolid magnetization transfer (MT) and the aliphatic relayed nuclear Overhauser effect (rNOE at -3.5 ppm and -1.6 ppm relative to water) in a longitudinal cuprizone MS mouse model (n = 12). In lipid phantoms, the reconstructed proton volume fractions were strongly correlated with known lipid concentrations across all three proton pools (",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261264/"
   },
   {
     "pmid": "43243854",
@@ -14003,6 +14256,47 @@
     "abstract": "Epidemiological studies link inflammatory bowel disease (IBD) and multiple sclerosis (MS), but it remains unclear whether genetic liability to IBD alters MS susceptibility or whether the two disorders share reproducible transcriptional changes. We re-examined both questions using genome-wide reference-panel Mendelian randomization (MR) and descriptive cross-tissue transcriptomics. IBD variants from IEU OpenGWAS (ieu-a-292; p<5 × 10 Of 3,061 eligible IBD variants, 3,045 mapped to the 1000 Genomes European panel and yielded 114 independent index variants, with 112 harmonized to MS (all F>30.2, median 54.1; 0 in extended MHC). The primary IVW estimate was nominally positive (OR 1.092, 95% CI 1.016-1.174; p=0.017) with extreme heterogeneity (Q=603.0, df=111; p=1.1 × 10 Reference-panel MR estimators leave causal evidence for IBD liability on MS susceptibility uncertain because of extreme heterogeneity, possible pleiotropy and limited precision. Cross-tissue overlap of HPA-annotated genes did not exceed chance expectation or non-secreted background and lacked directional stability across MS cohorts, with four genes replicating in both MS datasets. No statistically significant PROK2 expression differences were detected in the four MS brain contrasts; confidence intervals bound compatible bulk-tissue effects without excluding smaller, cell-type-specific or protein-level effects.",
     "category": "Причины и механизмы РС",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43250649/"
+  },
+  {
+    "pmid": "43258266",
+    "title": "Cognitive behavioral therapy for fatigue in people with multiple sclerosis: A systematic review and meta-analysis.",
+    "date": "2026 Dec 23",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Alizadeh A",
+      "Lu A",
+      "Chertcoff AS",
+      "Marrie RA",
+      "Varela LB"
+    ],
+    "abstract": "Fatigue is a common and disabling symptom in multiple sclerosis (MS). Cognitive behavioral therapy (CBT) is a non-pharmacological approach used to manage MS-related fatigue. To evaluate the effects and safety of CBT and its derivatives for fatigue in people with MS. We searched Medline, Embase, Web of Science, CENTRAL, and ClinicalTrials.gov from inception to September 27, 2026, for randomized controlled trials comparing CBT with pharmacological or non-pharmacological interventions and control groups. Outcomes included short- and long-term fatigue, adverse events, and quality of life (QoL). We assessed risk of bias with the Cochrane risk-of-bias tool (RoB 2), performed a random-effects meta-analysis, and rated certainty using GRADE. We included 22 studies enrolling 2787 participants; 20 contributed to the CBT-versus-control comparisons. Most studies were at high risk of bias. CBT may reduce short-term fatigue (standardized mean difference [SMD] -0.54, 95% CI: -0.87 to -0.20; very low certainty), with probably a non-clinically meaningful reduction in long-term fatigue (SMD -0.22, 95% CI: -0.32 to -0.12; moderate certainty). There may be no clear difference in adverse events (risk ratio [RR] 0.75, 95% CI, 0.43 to 1.32; very low certainty), or QoL (SMD 0.24, 95% CI 0.03 to 0.46; very low certainty). CBT may reduce short-term fatigue, but the evidence is very uncertain. Effects on long-term fatigue are probably limited, and effects on adverse events and QoL remain uncertain.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258266/"
+  },
+  {
+    "pmid": "43258265",
+    "title": "Peri-partum MRI activity in Multiple Sclerosis: Prospective imaging findings from the PREG-MS registry.",
+    "date": "2026 Dec 23",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Houtchens M",
+      "Gupta S",
+      "Kukreja P",
+      "Manieri MC",
+      "Mahlanza T",
+      "Klawiter EC",
+      "Solomon AJ",
+      "Katz J",
+      "Ionete C",
+      "Morales IB",
+      "Cabot A",
+      "Severson CA",
+      "Zurawski J",
+      "Sadovnick AD"
+    ],
+    "abstract": "Magnetic resonance imaging (MRI) is a sensitive marker of postpartum inflammation in multiple sclerosis (MS), yet prospective MRI data from US MS pregnancy registries remain limited. We characterize peri‑partum MRI outcomes and their predictors in the prospective, multicenter peripartum MS cohort (PREG-MS). Women with MS (WwMS) enrolled in the PREG-MS registry at 11 New England sites who had paired pre-pregnancy and post-partum brain and cervical spine MRI were included (MRI1, median 20.4 weeks before conception; and MRI2, median 9.6 weeks after delivery). \"New MRI activity\" was defined as new or enlarging T2-hyperintense or gadolinium-enhancing (Gd+) lesions. Activity detected on MRI1 and MRI2 was compared using the exact McNemar test, and predictors of new activity detected on the postpartum scan were assessed using Firth penalized logistic regression with four pre-specified predictors. Of 106 WwMS with paired MRI (mean age 33.2 years; median EDSS 1.0), 36 (34.0%) were untreated at conception, 39 (36.8%) had received lower- or intermediate-efficacy DMT and 31 (29.2%) high-efficacy DMT. New brain or cervical spine MRI activity was detected on the pre-pregnancy scan in 28 women (26.4%) and on the postpartum scan in 28 (26.4%) (p = 1.00); only 8 subjects (7.5%) had activity at both time points. Gd+ lesions occurred in 14.2% and 12.3% of women, respectively (p = 0.81). Of the 28 women with new activity on the postpartum scan, 19 had no postpartum relapse. Relapse during pregnancy (11.3%) was the only independent predictor of new activity on the postpartum scan (OR 5.73, 95% CI 1.66-22.28; p = 0.006). In this prospective WwMS cohort, predominantly on no, or lower-efficacy therapies, new MRI activity was common on scans obtained before and after pregnancy, occurred largely independent from clinical activity, and was not more frequent on the postpartum scan than on the pre-pregnancy scan. Relapse during pregnancy identifies women at increased risk of new inflammatory activity on the postpartum scan. Routine MRI surveillance during the peri‑partum period is warranted, even in women without clinical relapses.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258265/"
   },
   {
     "pmid": "43105776",
@@ -14998,7 +15292,6 @@
     "date": "2026 Dec 17",
     "journal": "Research square",
     "authors": [
-      "Giri S",
       "Fatma M",
       "Nematullah M",
       "Mummaneni S",
@@ -15011,9 +15304,10 @@
       "Desai S",
       "Cerghet M",
       "Ahmad A",
-      "Rattan R"
+      "Rattan R",
+      "Giri S"
     ],
-    "abstract": "Depression is one of the most common and disabling neuropsychiatric comorbidities in multiple sclerosis (MS), affecting nearly half of patients and often emerging before motor dysfunction. These affective disturbances are increasingly linked to neuroinflammation and metabolic impairment in cortico-accumbal circuits, particularly within the nucleus accumbens (NAc), a key hub for reward and motivation. Conventional antidepressants offer limited benefit in MS, underscoring the need for therapies that address inflammation-driven mood pathology. We examined Maresin 1 (MaR1), a docosahexaenoic acid-derived specialized pro-resolving mediator, during remyelination after cuprizone-induced demyelination. Adult female mice received 0.3% cuprizone for six weeks, followed by alternate-day intraperitoneal MaR1 or vehicle for two weeks. Behavioral measures alongwith RNA sequencing of nucleus accumbens (NAc) and prefrontal cortex (PFC), myelin histology and ultrastructure, mitochondrial reactive oxygen species measurements in NAc O4⁺ oligodendrocyte-lineage cells, and SCENITH profiling of whole-brain O4⁺ cells were performed. MaR1-treated mice showed improvement across several anxiety-, motivation-, social interaction- and despair-related assays. Transcriptional remodeling was more pronounced in the NAc, involving inflammatory, mitochondrial respiration and myelin-associated programs. Histological and ultrastructural findings were consistent with improved myelin organization, while O4⁺ cells showed reduced mitochondrial oxidative stress and altered relative metabolic dependencies. These convergent results associate MaR1 administration with behavioral, structural and glial metabolic changes during remyelination. These findings identify MaR1 as a novel lipid mediator capable of reprogramming glial metabolism, promoting myelin repair, and restoring mood-related behavioral function. This work highlights a therapeutic avenue for demyelination induced depression.",
+    "abstract": "Depression is one of the most common and disabling neuropsychiatric comorbidities in multiple sclerosis (MS), affecting nearly half of patients and often emerging before motor dysfunction. These affective disturbances are increasingly linked to neuroinflammation and metabolic impairment in cortico-accumbal circuits, particularly within the nucleus accumbens (NAc), a key hub for reward and motivation. Conventional antidepressants offer limited benefit in MS, underscoring the need for therapies that address inflammation-driven mood pathology. We examined Maresin 1 (MaR1), a docosahexaenoic acid-derived specialized pro-resolving mediator, during remyelination after cuprizone-induced demyelination. Adult female mice received 0.3% cuprizone for six weeks, followed by alternate-day intraperitoneal MaR1 or vehicle for two weeks. Behavioral measures alongwith RNA sequencing of nucleus accumbens (NAc) and prefrontal cortex (PFC), myelin histology and ultrastructure, mitochondrial reactive oxygen species measurements in NAc O4",
     "category": "Ремиелинизация и восстановление",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43255370/"
   },
@@ -17498,6 +17792,20 @@
     "abstract": "Myocardial infarction in patients with multiple sclerosis (MS) may present atypically, as autonomic dysfunction may alter how cardiac ischaemic pain is perceived and referred. We report a large anterior ST-elevation myocardial infarction (STEMI) that masqueraded as a neurological emergency. A 62-year-old man with secondary progressive MS and no known cardiac history presented with sudden, severe pain beginning in the front of his head and radiating through his neck into his chest, accompanied by mild neck pain and photophobia. Neurological examination showed no new deficit, and subarachnoid haemorrhage, meningitis, and MS relapse were considered. Computed tomography (CT) of the head performed within six hours of symptom onset was normal. His pain improved only partially with paracetamol and morphine in the emergency department (ED), and the persistent chest pain was attributed to an MS hug, which he had experienced previously. An electrocardiogram (ECG) obtained 14 hours after arrival revealed anterior ST-segment elevation with pathological Q waves in leads V1 to V4 and T-wave inversion in I and aVL. Troponin was 4752 ng/L, and bedside echocardiography demonstrated anterior, anteroseptal, and anterolateral wall motion abnormalities. Coronary angiography, performed approximately 16 hours after symptom onset, showed an acute, calcified culprit lesion in the proximal left anterior descending (LAD) artery, treated with percutaneous coronary intervention (PCI) and a single drug-eluting stent. His chest pain resolved after revascularisation. Echocardiography the following day showed a left ventricular ejection fraction (LVEF) of 35% to 40% and a suspected apical thrombus, and triple antithrombotic therapy was commenced. This case demonstrates how diagnostic anchoring to a known neurological condition can delay recognition of an evolving anterior STEMI, and highlights the need for an early ECG and troponin in any patient with MS presenting with acute severe pain, including chest pain presumed to be an MS hug.",
     "category": "Лечение и препараты",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43229974/"
+  },
+  {
+    "pmid": "43263837",
+    "title": "The potential of transcranial sonography in assessing disease severity in multiple sclerosis: A systematic review and meta-analysis.",
+    "date": "2026 Dec",
+    "journal": "JPMA. The Journal of the Pakistan Medical Association",
+    "authors": [
+      "Iftikhar S",
+      "Qayyum Z",
+      "Fatima N"
+    ],
+    "abstract": "To determine whether third ventricle diameter measured by transcranial sonography can reliably indicate disease severity in multiple sclerosis, and to quantify its correlation with disability levels in order to evaluate its potential as a biomarker for disease progression. The systematic review and meta-analysis was conducted in line with Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines in May and June 2024, and comprised search on MEDical Literature Analysis and Retrieval System ONLinE (via PubMed), Cochrane Library, Google Scholar, Europe PubMed Central and Clinical Trials for case-control studies having adult multiple sclerosis patients, and the intervention being the measurement of 3rd ventricle width by transcranial sonography, and the outcome being disease severity as assessed by the Expanded Disability Status Scale. The search terms included \"transcranial sonography\", \"transcranial ultrasound\", \"transcranial ultrasonography\", \"TCS\" and \"Multiple sclerosis\". Risk of bias was assessed using the Newcastle- Ottawa Scale adapted for case-control studies. Disease severity and its correlation with disability levels were explored. Data was analysed using RevMan 5.4. Of the 405 studies identified initially, 5(1.2%) were analysed. The patients showed significantly greater third ventricle diameter than healthy controls (p=0.005). Sensitivity analysis resolved heterogeneity by excluding one outlier study (I²=0%). A moderate positive correlation was found between third ventricle diameter and disability scores (r=0.41; 95% confidence interval: 0.34-0.47), with no significant heterogeneity across studies (I²=0.0%, p=0.558). Transcranial sonography could be a reliable method for detecting third ventricle enlargement in multiple sclerosis, and the ventricle size was moderately associated with disease severity.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263837/"
   },
   {
     "pmid": "42983836",
@@ -20999,5 +21307,81 @@
     "abstract": "Falls are common in persons with multiple sclerosis (PwMS), and their consequences further undermine quality of life. Current fall prevention interventions fail to address real-time stability challenges that may occur during cognitively complex daily activities. This need may be fulfilled by means of just-in-time interventions that leverage prompts delivered via a mobile app, having the aim of producing beneficial targeted biomechanical changes. Fourteen ambulatory PwMS completed multiple Timed Up-and-Go tests under cognitive load across two different visits. Two visual feedback prompts targeting trunk flexion during sit-to-stand transitions (STS-TF) and stance width (SW) during gait were delivered terminally via the Just in Time Fall Prevention app. Linear mixed-effects models with Dunnett's correction were implemented to evaluate prompt-induced changes relative to baseline. Prompts were successfully able to systematically reduce STS-TF by 7.1° (p < 0.001, d = - 0.483) and to increase SW by 8.1 mm (p = 0.021, d = 0.259). The majority of participants reported willingness to use the app with and without physician prescription (95% and 68%, respectively). This study demonstrated for the first time that PwMS can produce targeted biomechanical adaptations in response to point-of-choice visual feedback prompts delivered by a mobile app, supporting just-in-time mobile interventions as a proactive fall prevention strategy.",
     "category": "Симптомы и прогрессирование",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43252762/"
+  },
+  {
+    "pmid": "43261551",
+    "title": "Evaluating the role of intravenous immunoglobulin in prolonged coronavirus disease 2019 among rituximab-treated multiple sclerosis patients: A narrative review.",
+    "date": "2026",
+    "journal": "Journal of research in medical sciences : the official journal of Isfahan University of Medical Sciences",
+    "authors": [
+      "Shirani K",
+      "Khorvash F",
+      "Deyhimi MS",
+      "Mortazavi A",
+      "Assadi A",
+      "Kamalian S",
+      "Pourahmad M",
+      "Ashtari F",
+      "Shaygannejad V"
+    ],
+    "abstract": "According to recent studies, patients with multiple sclerosis (MS) who are receiving rituximab (RTX) faced challenges during the coronavirus disease 2019 (COVID-19) pandemic. RTX depletes B-cells and weakens humoral immunity, increasing the risk of severe, prolonged infections, poor vaccine response, and complications including long-lasting active infection and pseudorelapses that can mimic disease exacerbations. This study evaluates current evidence on COVID-19 management in RTX-treated MS patients, with a particular focus on the efficacy of intravenous immunoglobulin (IVIG) in cases that have not benefited from standard therapies. Standard COVID-19 treatments have shown mixed results in RTX-treated patients. This is due to persistent B-cell depletion and impaired immune responses. IVIG has been mentioned as a supportive therapy based on its ability to restore IgG levels, regulate excessive inflammation, and maintain immune response. Early observational data and small case series suggest that IVIG may help shorten disease duration, improve respiratory symptoms, and reduce systemic inflammation, especially when other approaches failed. Clinical observations from a case series at Al-Zahra Hospital, Isfahan, Iran, involving RTX-treated MS patients with prolonged COVID-19 symptoms showed notable improvement following IVIG therapy, including fever alleviation, improvement of oxygenation, and normalization of inflammatory markers, supporting its potential utility in these patients. Although there are limited clinical studies, IVIG appears to be effective as an adjunctive COVID-19 therapy in MS patients receiving RTX.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261551/"
+  },
+  {
+    "pmid": "43260217",
+    "title": "Three-year real-world effectiveness of ofatumumab in relapsing-remitting multiple sclerosis: PIRA/PIRMA and clinical outcomes.",
+    "date": "2026",
+    "journal": "Frontiers in neurology",
+    "authors": [
+      "Stępień A",
+      "Pogoda-Wesołowska A",
+      "Brola W",
+      "Kania K",
+      "Krzystanek E",
+      "Rusek S",
+      "Hałas M",
+      "Szukało P",
+      "Brzostowski J",
+      "Karaszewski B"
+    ],
+    "abstract": "Ofatumumab (OFA) is a high-efficacy anti-CD20 therapy for relapsing-remitting multiple sclerosis (RRMS), but data up to 3 years on progression independent of relapse activity (PIRA) and progression independent of relapse and magnetic resonance imaging (MRI) activity (PIRMA) remain limited. We evaluated the effectiveness, disability outcomes, safety, and treatment persistence of OFA over up to 36 months. This multicenter, ambispective observational study included 438 patients with RRMS treated at six Polish MS centers. Annualized relapse rate (ARR), Expanded Disability Status Scale (EDSS) scores, MRI activity, lymphocyte counts, adverse events, and treatment persistence were assessed for up to three treatment years. PIRA was defined as EDSS worsening without relapse during the interval; PIRMA additionally required the absence of MRI activity. No evidence of disease activity-3 (NEDA-3) was defined operationally as no relapse, no EDSS worsening at the annual assessment, and no new or enlarging T2 or contrast enhancing (Gd+) lesions. Outcomes were compared between treatment-naive patients and switchers. ARR decreased from 0.50 before OFA initiation to 0.09 in year 1, 0.06 in year 2, and 0.10 in year 3 ( Up to 3 years of OFA treatment were associated with sustained relapse and MRI control, high treatment persistence, and low PIRA/PIRMA rates. NEDA-3 was achieved by 76.7%, 80.9%, and 75.4% of patients in years 1-3. Longer follow-up with confirmed disability outcomes and systematic safety monitoring is warranted.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43260217/"
+  },
+  {
+    "pmid": "43259937",
+    "title": "Real-world pharmacovigilance of alemtuzumab in multiple sclerosis: a disproportionality analysis of the FDA adverse event reporting system.",
+    "date": "2026",
+    "journal": "Frontiers in immunology",
+    "authors": [
+      "Wang J",
+      "Zhao Y",
+      "Zhang H",
+      "Wang J",
+      "Wang S"
+    ],
+    "abstract": "Alemtuzumab is a highly potent monoclonal antibody approved for relapsing-remitting multiple sclerosis (MS), but its clinical application is limited by safety concerns. Comprehensive real-world safety data are required to fully delineate its risk profile. A retrospective disproportionality analysis was conducted using the FDA Adverse Event Reporting System (FAERS) from 2014 Q4 to 2025 Q4. Reports with alemtuzumab as primary suspect for MS were included. Signals were detected using reporting odds ratio (ROR), proportional reporting ratio (PRR), Bayesian confidence propagation neural network (BCPNN), and multi-item gamma Poisson shrinker (MGPS), with sex-stratified and time-to-onset analyses also performed. A total of 5,547 alemtuzumab-associated reports were included, and overall, 495 positive signals were detected. Well-established adverse events (AEs) included pyrexia (n=1,503), rash (n=1,222), and immune thrombocytopenia (ITP) (n=706). Unexpected signals comprised Evans syndrome, Löfgren's syndrome, autoimmune pancreatitis, gastroenteritis eosinophilic, cardiac sarcoidosis, and pericarditis. Sex-stratified analysis identified 39 events with significant differences, with higher risks in males for albuminuria, Evans syndrome, thrombocytopenic purpura, and hematuria, while females had higher risks for hypothyroidism and urinary sediment present. Median time-to-onset was 46.5 days (interquartile range [IQR] 3.0-373.0), reflecting a bimodal distribution in which acute reactions (e.g., chest discomfort) occurred at 2 days and delayed autoimmune complications (ITP, Graves' disease) emerged at 373.0 and 481.5 days. This study verifies established safety risks and uncovers novel potential signals, highlighting a broad temporal spectrum of toxicities and reinforcing the need for prolonged, sex-tailored monitoring. These findings provide real-world pharmacovigilance evidence to optimize the safe clinical use of alemtuzumab.",
+    "category": "Безопасность лечения",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259937/"
+  },
+  {
+    "pmid": "43256432",
+    "title": "Same Inputs, Different EDSS: Measuring Specification Drift in Clinical Scoring Pipelines.",
+    "date": "2026",
+    "journal": "AMIA ... Annual Symposium proceedings. AMIA Symposium",
+    "authors": [
+      "Hwang S",
+      "Thomas S",
+      "Williams H",
+      "Bar-Or A",
+      "Sharma V",
+      "Buijs F",
+      "Perrone C",
+      "Mowery D"
+    ],
+    "abstract": "Clinical informatics pipelines increasingly compute validated clinical endpoints from upstream NLP outputs. Even when the endpoint is defined by an established rubric, translating that rubric across representations - natural language instructions, program logic, and reference implementations - can introduce specification drift, where ostensibly equivalent calculators yield meaningfully different scores. We study this phenomenon for the Expanded Disability Status Scale (EDSS), a standard measure of disability in multiple sclerosis. Holding constant a shared set of functional-system (FS) subscores extracted by a large language model (LLM), we compare EDSS values computed across three representations of the same scoring rubric: prompt-executed natural language, LLM-generated code, and a canonical reference implementation. We characterize disagreement structure, distributional shifts, and clinically salient boundary flips, and we propose an audit workflow that treats endpoint computation as a first-class verification target in clinical NLP systems.",
+    "category": "Симптомы и прогрессирование",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43256432/"
   }
 ]
