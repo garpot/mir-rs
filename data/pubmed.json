@@ -13287,6 +13287,29 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43259463/"
   },
   {
+    "pmid": "43265622",
+    "title": "Ovarian reserve and brain atrophy in women with multiple sclerosis: a cross-sectional analysis.",
+    "date": "2026 Dec 31",
+    "journal": "Multiple sclerosis and related disorders",
+    "authors": [
+      "Pelayo C",
+      "Ciampi E",
+      "Leon BS",
+      "Garcia L",
+      "Del Canto A",
+      "Carvajal A",
+      "Troncoso C",
+      "Carvajal R",
+      "Karachon L",
+      "Bravo S",
+      "Cruz JP",
+      "Carcamo C"
+    ],
+    "abstract": "Multiple sclerosis (MS) predominantly affects women of reproductive age; ovarian ageing has been linked to neurodegeneration and disability. To examine the relationship between anti-Müllerian hormone (AMH) and brain volumetric measures in women of reproductive age with MS. Seventy-five women with relapsing MS (mean age 31.8 ± 4.7 years; mean EDSS 1.30 ± 1.17) underwent serum AMH measurement and brain MRI volumetry (SIENAX). Brain parenchymal (BPF), grey matter (GMF) and white matter (WMF) fractions were analysed with Spearman correlations and multivariable regression. AMH was analysed as a continuous variable adjusted for age and as an age-adjusted measure. In multivariable models, AMH was not associated with BPF (standardised β = 0.03; 95% CI -0.21 to 0.28), GMF (β = -0.03; 95% CI -0.29 to 0.22) or WMF (β = 0.05; 95% CI -0.20 to 0.29); bivariate, age-adjusted and age-adjusted-AMH analyses were also non-significant. Disease duration was the strongest predictor of BPF (β = -0.41; 95% CI -0.67 to -0.15; p = 0.003). GMF showed an inverse correlation with EDSS (ρ = -0.279, p = 0.023). AMH and brain volumes did not differ significantly between patients with and without MRI activity. In young women with MS and low disability, AMH was not associated with brain volume measures once age was taken into account. These findings do not exclude an association between diminished ovarian reserve relative to age and brain atrophy at later disease stages.",
+    "category": "Диагностика и биомаркеры",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265622/"
+  },
+  {
     "pmid": "43262777",
     "title": "Secondary progression in familial versus sporadic multiple sclerosis: a retrospective cohort study.",
     "date": "2026 Dec 30",
@@ -21383,5 +21406,35 @@
     "abstract": "Clinical informatics pipelines increasingly compute validated clinical endpoints from upstream NLP outputs. Even when the endpoint is defined by an established rubric, translating that rubric across representations - natural language instructions, program logic, and reference implementations - can introduce specification drift, where ostensibly equivalent calculators yield meaningfully different scores. We study this phenomenon for the Expanded Disability Status Scale (EDSS), a standard measure of disability in multiple sclerosis. Holding constant a shared set of functional-system (FS) subscores extracted by a large language model (LLM), we compare EDSS values computed across three representations of the same scoring rubric: prompt-executed natural language, LLM-generated code, and a canonical reference implementation. We characterize disagreement structure, distributional shifts, and clinically salient boundary flips, and we propose an audit workflow that treats endpoint computation as a first-class verification target in clinical NLP systems.",
     "category": "Симптомы и прогрессирование",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43256432/"
+  },
+  {
+    "pmid": "43266097",
+    "title": "A multi-database bibliometric and scientometric analysis of single-cell sequencing research in neuroscience: trends and frontiers.",
+    "date": "2026",
+    "journal": "Frontiers in neuroscience",
+    "authors": [
+      "Ni Y",
+      "Mao Y",
+      "Gao Q"
+    ],
+    "abstract": "We aimed to explore the research hotspots and frontiers of single-cell sequencing (SCS) technologies in neuroscience using a multi-database bibliometric and scientometric analysis. Relevant publications from Web of Science Core Collection (WoSCC) and Scopus were merged and deduplicated using Python. A total of 5,644 publications were included. The merged dataset was analyzed using BICOMB, UCINET 6, VOSviewer, gCLUTO, and Microsoft Excel. WoSCC cited-reference data were analyzed using VOSviewer and CiteSpace. PubMed was used to assess the consistency of annual publication trends and thematic rankings. Among the 49 high-frequency keywords, \"single-cell RNA sequencing,\" \"microglia,\" \"Alzheimer's disease,\" and \"neuroinflammation\" were central nodes in the social network. \"Neuroinflammation,\" \"astrocyte,\" and \"ischemic stroke\" showed relatively recent average publication years. The 49 high-frequency keywords formed 5 clusters. A strategic diagram was used to characterize the relative centrality and internal cohesion of the five keyword clusters. Topics related to single-cell RNA sequencing in neurodegenerative diseases and neuroinflammation remained important, alongside applications in ischemic stroke and spinal cord injury. A total of 165 cited references were grouped into four clusters, and 9 influential publications were selected. Microglia and astrocytes are prominent themes. Alzheimer's and Parkinson's diseases remain important research topics, alongside ischemic stroke, multiple sclerosis, and spinal cord injury. Applications of single-cell RNA sequencing in gliomas, especially glioblastoma, also represent an active research area.",
+    "category": "Причины и механизмы РС",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43266097/"
+  },
+  {
+    "pmid": "43264677",
+    "title": "Disease-specific mechanisms of regulatory T-cell dysfunction and therapeutic targeting in autoimmune diseases.",
+    "date": "2026",
+    "journal": "Frontiers in immunology",
+    "authors": [
+      "Abd El-Fattah EE",
+      "Salem ESB",
+      "Hamdy R",
+      "Soliman SSM",
+      "Husseiny MI"
+    ],
+    "abstract": "Regulatory T-cells (Tregs) are essential for maintaining immune tolerance, but their dysfunction contributes to the pathogenesis of autoimmune diseases. Importantly, Treg defects are shaped by disease-specific inflammatory environments and may involve impaired stability, suppressive function, cytokine responsiveness, trafficking, or metabolic fitness. This review examines how Treg dysfunction and therapeutic barriers across four major autoimmune diseases: rheumatoid arthritis (RA), systemic lupus erythematosus (SLE), multiple sclerosis (MS), and type 1 diabetes mellitus (T1DM). We highlight how distinct inflammatory and tissue-specific environments include cytokine dysregulation, altered IL-2 availability, hypoxia, metabolic stress, and limited access to target tissues, constrain Treg function and therapeutic efficacy. We then discuss current and emerging therapeutic approaches to restore immune regulation, including low-dose IL-2 therapy, mTOR and metabolic modulation, epigenetic stabilization, and antigen-specific strategies using chimeric antigen receptor (CAR)-Treg and T-cell receptor (TCR)-engineered Tregs. Attention is given to the challenges of achieving Treg stability, antigen specificity, tissue localization, persistence, and sustained suppressive function. Understanding disease-specific Treg biology may enable more precise and durable Treg-based therapies for autoimmune diseases.",
+    "category": "Лечение и препараты",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264677/"
   }
 ]
